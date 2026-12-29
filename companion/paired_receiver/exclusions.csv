@@ -1,0 +1,11 @@
+pair,position,mode,attempt,cause,C_verified
+3,2,AP,1,incomplete_receiver_logs,2
+5,2,AP,1,counter_outside_window,2
+5,2,AP,2,startup_adc_endpoint,not_offered
+6,2,AP,1,startup_adc_endpoint,not_offered
+7,1,AP,1,repeat_outside_window,2
+8,1,AP,1,repeats_and_ambiguous_markers,unconfirmed
+14,1,O,1,repeat_outside_window,2
+17,2,O,1,counter_outside_window,2
+18,1,AP,1,repeats_and_ambiguous_markers,unconfirmed
+19,2,O,1,repeats_and_ambiguous_markers,unconfirmed

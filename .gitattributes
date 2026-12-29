@@ -1,0 +1,3 @@
+# Preserve experiment digests across operating systems.
+* -text
+*.zip binary

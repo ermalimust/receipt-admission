@@ -1,0 +1,29 @@
+# Paired receiver measurements
+
+Run `python -B reproduce.py` in this folder with Python 3.10 or later and NumPy 1.22 or later. The script only reads the five CSV files here. It reconstructs the charge integrals, checks them against the episode table, and prints the paired estimates and sensitivity analyses.
+
+## Design and data
+
+One gateway served four receivers in two waves. Each receiver had one receipt per wave and was scheduled to change listening windows. O denotes ordinary proofs and AP all-parity proofs. The same receiver C was powered separately by a PPK2 for both modes. The 20 pairs contain ten O-first and ten AP-first assignments in randomized order. A replacement retains the original mode and position. Two preliminary acceptance episodes are outside this series.
+
+- `rounds.csv` contains the 40 retained episodes. The pair number and position within that pair identify one episode. The attempt number starts at one for each position. C's offered and verified counts refer to this board alone. The group count includes C. Each service window starts at the rising gateway marker and ends 100 ms after C's service marker falls. The sample count includes both endpoints. The integral retains background current within this window. Initial connection, mode selection and the later status report fall outside it.
+- `timings.csv` gives C's application marker widths in microseconds at 10 µs resolution and the four receivers' verification counts. The two verification markers refer to the old and next waves. The other markers cover the acknowledgment, installation and restoration API calls. These widths do not isolate individual radio or energy costs. Verification counts come from the receiver outcomes, independently of gateway acknowledgment reception.
+- `exclusions.csv` identifies the preceding attempts by pair, position, mode and attempt. Of 50 attempts, two ended before radio service with an isolated lowest-range ADC endpoint. Eight served episodes were excluded for an incomplete log, a counter anomaly outside the window, repeated segments, or ambiguous marker edges with repeated segments. An unconfirmed count remains unknown. Excluded attempts contribute neither charge nor receipts. The sensitivity analysis removes both positions of any affected pair, including startup stops.
+- `transfer.csv` and `moments.csv` contain the current conversion coefficients and aggregated ADC data for each used range of each retained service window. These summaries reproduce the integrals. Independent redetection of counter errors, GPIO edges or receiver status would require the original time series and logs.
+
+## Acquisition checks
+
+The full stream was checked for repeated runs of at least 32 identical 32-bit words at a lag of 512 samples. The retained episodes passed that check and had directly decoded receiver status, consistent markers and complete logs. An isolated counter mismatch was flagged if it occurred at an odd sample index, the neighboring counters had the expected phase modulo 64, the counter equaled the bitwise OR of the preceding and expected values, the ADC code and range matched the preceding word, the range changed at the next word, and the three marker levels were stable. All retained windows contain such flags. A modulo-64 test cannot detect every loss of a whole counter cycle.
+
+After an early interruption, the host collected the full setup log to check recovery of a failed connection to the same peer before service. The `reconnections` column counts these recoveries. From the retry at position 2 of pair 6 onward, a single lowest-range ADC endpoint within the first 50 ms after enabling power was logged as `startup_code=1` if it preceded listening, had two near-zero neighbors on each side, and passed the counter and block-current checks. This change only concerned startup. The service-window tests were unchanged.
+
+## Charge reconstruction
+
+For raw 14-bit code d, the current in µA is a + b d + c d² using the offset, linear and quadratic terms for the observed range at the 5 V setpoint. For each range, the three corresponding moment columns are sums of w, w d and w d². The `all` weights are 1 at the two endpoints and 2 elsewhere. Multiply each sum by its coefficient, sum over all ranges, then divide by 200,000 to obtain the trapezoidal charge in µC at 100 kS/s. The script checks agreement with the CSV within 10⁻⁸ µC, a numerical tolerance only.
+
+- `Q_uC` retains all raw readings. The `flag` columns use the same weights restricted to flagged samples. Subtracting this charge gives `Q_0A_uC`. Adding 5 µC per unit of flagged weight to that result gives `Q_1A_uC`. These scenarios assume each interior sample still represents 10 µs. Swapping the assignments between formats gives the two contrast extremes. They are sensitivity scenarios, independent of the bootstrap intervals.
+- For `Q_adjacent_uC`, the `switch_delta` weights add 1 at the two neighbors and subtract 2 at the first sample after each range change with two neighbors in the window. Adding the resulting charge correction to the raw integral tests substitution by the mean of the original adjacent samples.
+
+## Estimator
+
+For each format divide total charge over the retained episodes by C's total successful verifications. The numerator includes the full window even if a verification fails. Compute AP minus O and the percentage relative to O. Resample whole pairs with replacement 20,000 times using NumPy PCG64 with seed 340021 and linear 2.5th and 97.5th percentiles. Reinitialize the generator for the analysis omitting nine pairs. A zero aggregate denominator stops the calculation. The intervals describe variation across repeated pairs with one board. No simultaneous board-voltage trace was collected. Multiplication by a constant 5 V gives nominal energy estimates in µJ.

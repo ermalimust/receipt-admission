@@ -1,0 +1,5 @@
+id,board,phase,seq,code,detail,ticks,barrier_seq
+45000004,D,before_registry_barrier,2,-10,2,211684,21
+4501000b,D,before_registry_barrier,2,-10,2,213938,21
+45010024,D,before_registry_barrier,10,-10,2,296133,21
+4501002f,D,before_registry_barrier,2,-10,2,212276,21

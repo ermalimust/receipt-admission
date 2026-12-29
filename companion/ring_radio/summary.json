@@ -1,0 +1,262 @@
+{
+  "G2": {
+    "verifications": [
+      120,
+      120
+    ],
+    "full_episodes": [
+      30,
+      30
+    ],
+    "full_episodes_95_pct": [
+      88.6487,
+      100
+    ],
+    "attempted": 120,
+    "assembly_complete": 120,
+    "verification_us": {
+      "n": 120,
+      "p25": 915.53,
+      "median": 915.53,
+      "p75": 915.53
+    },
+    "assembly_us": {
+      "n": 120,
+      "p25": 122.07,
+      "median": 152.59,
+      "p75": 160.22
+    },
+    "misses_by_slot": {
+      "0": [
+        0,
+        120
+      ],
+      "2": [
+        0,
+        60
+      ],
+      "4": [
+        0,
+        60
+      ]
+    },
+    "setup_with_errors": 3,
+    "leaf": {
+      "10": [
+        30,
+        30
+      ],
+      "11": [
+        30,
+        30
+      ],
+      "30": [
+        30,
+        30
+      ],
+      "31": [
+        30,
+        30
+      ]
+    },
+    "board": {
+      "C": [
+        30,
+        30
+      ],
+      "E": [
+        30,
+        30
+      ],
+      "F": [
+        30,
+        30
+      ],
+      "G": [
+        30,
+        30
+      ]
+    },
+    "cohort": {
+      "01": [
+        60,
+        60
+      ],
+      "02": [
+        60,
+        60
+      ]
+    },
+    "owner11": {
+      "attempted": 30,
+      "complete_context": 30,
+      "split26_135": 0,
+      "verified": [
+        30,
+        30
+      ],
+      "verify_us": {
+        "n": 30,
+        "p25": 915.53,
+        "median": 915.53,
+        "p75": 915.53
+      },
+      "packet_processing_us": {
+        "n": 30,
+        "p25": 122.07,
+        "median": 122.07,
+        "p75": 122.07
+      },
+      "first_record_to_verify_us": {
+        "n": 30,
+        "p25": 101013.18,
+        "median": 101013.18,
+        "p75": 101013.18
+      }
+    }
+  },
+  "G3": {
+    "verifications": [
+      118,
+      120
+    ],
+    "full_episodes": [
+      28,
+      30
+    ],
+    "full_episodes_95_pct": [
+      78.6765,
+      98.1523
+    ],
+    "attempted": 118,
+    "assembly_complete": 119,
+    "verification_us": {
+      "n": 118,
+      "p25": 915.53,
+      "median": 915.53,
+      "p75": 915.53
+    },
+    "assembly_us": {
+      "n": 118,
+      "p25": 122.07,
+      "median": 122.07,
+      "p75": 152.59
+    },
+    "misses_by_slot": {
+      "0": [
+        0,
+        90
+      ],
+      "2": [
+        2,
+        60
+      ],
+      "4": [
+        0,
+        90
+      ]
+    },
+    "setup_with_errors": 1,
+    "leaf": {
+      "10": [
+        29,
+        30
+      ],
+      "11": [
+        29,
+        30
+      ],
+      "30": [
+        30,
+        30
+      ],
+      "31": [
+        30,
+        30
+      ]
+    },
+    "board": {
+      "C": [
+        28,
+        30
+      ],
+      "E": [
+        30,
+        30
+      ],
+      "F": [
+        30,
+        30
+      ],
+      "G": [
+        30,
+        30
+      ]
+    },
+    "cohort": {
+      "01": [
+        29,
+        30
+      ],
+      "02": [
+        60,
+        60
+      ],
+      "12": [
+        29,
+        30
+      ]
+    },
+    "owner11": {
+      "attempted": 29,
+      "complete_context": 29,
+      "split26_135": 29,
+      "verified": [
+        29,
+        30
+      ],
+      "verify_us": {
+        "n": 29,
+        "p25": 915.53,
+        "median": 915.53,
+        "p75": 915.53
+      },
+      "packet_processing_us": {
+        "n": 29,
+        "p25": 91.55,
+        "median": 91.55,
+        "p75": 122.07
+      },
+      "first_record_to_verify_us": {
+        "n": 29,
+        "p25": 101104.74,
+        "median": 101104.74,
+        "p75": 101104.74
+      }
+    }
+  },
+  "paired_verifications": {
+    "mean_difference_pp": -1.6667,
+    "g3_better": 0,
+    "equal": 28,
+    "g2_better": 2,
+    "paired_bootstrap_95_pp": [
+      -4.1667,
+      0.0
+    ]
+  },
+  "paired_full_episodes": {
+    "mean_difference_pp": -6.6667,
+    "g3_better": 0,
+    "equal": 28,
+    "g2_better": 2,
+    "paired_bootstrap_95_pp": [
+      -16.6667,
+      0.0
+    ]
+  },
+  "timer_hz": [
+    32768
+  ],
+  "technical_exceptions": []
+}

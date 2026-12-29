@@ -1,0 +1,229 @@
+{
+  "full_context": {
+    "O": {
+      "grid": [
+        "oooooooooooooooo",
+        "oooooooooooooooo",
+        "oooooooooooooooo",
+        "oooooooooooooooo",
+        "oooooooooooooooo",
+        "+++++n+n++nn+nnn",
+        "oooooooooooooooo",
+        "oooooooooooooooo",
+        "oooooooooooooooo",
+        "oooooooooooooooo",
+        "oooooooooooooooo",
+        "oooooooooooooooo",
+        "oooooooooooooooo",
+        "oooooooooooooooo",
+        "oooooooooooooooo",
+        "oooooooooooooooo"
+      ],
+      "counts": {
+        "o": 240,
+        "+": 9,
+        "n": 7
+      },
+      "best": {
+        "keep": {
+          "q": 2,
+          "selected": [
+            0,
+            1
+          ],
+          "labels": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "notice": 0,
+          "ACKs": [],
+          "old": [
+            136,
+            175,
+            136
+          ],
+          "next": [
+            169,
+            180,
+            169
+          ],
+          "total_application_bytes": 1741
+        }
+      }
+    },
+    "OM": {
+      "grid": [
+        "+++++nnn+nnn+nnn",
+        "+++++nnn+++++nnn",
+        "+++++++++nnn+nnn",
+        "++++++++++++++++",
+        "+++++n+n+n+n+n+n",
+        "+++++n+n++nn+nnn",
+        "++++++nn+n+n+nnn",
+        "++++++nn++nn++nn",
+        "++++++nn++nn++nn",
+        "++++++nn+n+n+nnn",
+        "+++++n+n++nn+nnn",
+        "+++++n+n+n+n+n+n",
+        "++++++++++++++++",
+        "+++++++++nnn+nnn",
+        "+++++nnn+++++nnn",
+        "+++++nnn+nnn+nnn"
+      ],
+      "counts": {
+        "+": 162,
+        "n": 94
+      },
+      "best": {
+        "change": {
+          "q": 4,
+          "selected": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "labels": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "notice": 62,
+          "ACKs": [
+            46,
+            46
+          ],
+          "old": [
+            165,
+            180,
+            165
+          ],
+          "next": [
+            169,
+            180,
+            169
+          ],
+          "total_application_bytes": 1896
+        },
+        "keep": {
+          "q": 2,
+          "selected": [
+            0,
+            1
+          ],
+          "labels": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "notice": 0,
+          "ACKs": [],
+          "old": [
+            102,
+            175,
+            102
+          ],
+          "next": [
+            169,
+            180,
+            169
+          ],
+          "total_application_bytes": 1673
+        }
+      }
+    },
+    "AP": {
+      "grid": [
+        "+++++nnn+nnn+nnn",
+        "+++++nnn+++++nnn",
+        "+++++++++nnn+nnn",
+        "++++++++++++++++",
+        "+++++n+n+n+n+n+n",
+        "+++++n+n++nn+nnn",
+        "++++++nn+n+n+nnn",
+        "++++++nn++nn++nn",
+        "++++++nn++nn++nn",
+        "++++++nn+n+n+nnn",
+        "+++++n+n++nn+nnn",
+        "+++++n+n+n+n+n+n",
+        "++++++++++++++++",
+        "+++++++++nnn+nnn",
+        "+++++nnn+++++nnn",
+        "+++++nnn+nnn+nnn"
+      ],
+      "counts": {
+        "+": 162,
+        "n": 94
+      },
+      "best": {
+        "change": {
+          "q": 4,
+          "selected": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "labels": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "notice": 62,
+          "ACKs": [
+            46,
+            46
+          ],
+          "old": [
+            165,
+            180,
+            165
+          ],
+          "next": [
+            169,
+            180,
+            169
+          ],
+          "total_application_bytes": 1896
+        },
+        "keep": {
+          "q": 2,
+          "selected": [
+            0,
+            1
+          ],
+          "labels": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "notice": 0,
+          "ACKs": [],
+          "old": [
+            102,
+            175,
+            102
+          ],
+          "next": [
+            169,
+            180,
+            169
+          ],
+          "total_application_bytes": 1673
+        }
+      }
+    }
+  },
+  "provisioned_root_AP": {
+    "starts": 6,
+    "old_of_4": 24,
+    "next_of_4": 21,
+    "ACK_of_2": 12
+  }
+}

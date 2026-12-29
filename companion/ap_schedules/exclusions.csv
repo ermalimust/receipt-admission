@@ -1,0 +1,9 @@
+block,position,ordinal,trial,mode,replacement,reason
+3,3,9,36000109,S,36000209,216 repeated words at lag 512 after service; sample 1354756; complete USB logs and reset.
+6,2,17,36000117,S,36000217,"Counter mismatch with a digital transition at 942761 after service end 913191. Direct result, USB and reboot confirmed."
+8,1,22,36000122,K,36000222,"Three repeated segments and nonunique GPIO edges; no direct result from C, success unknown. All four USB logs and reset confirmed."
+14,3,42,36000142,K,36000242,"Two repeated segments including one during service, nonunique GPIO edges. C result unknown. All USB logs and reboot confirmed."
+15,1,43,36000143,S,36000243,Counter mismatch on a digital edge at 1027659 after service end 993945. USB complete and reboot confirmed.
+17,2,50,36000150,K,36000250,"Operator clarification prompted deliberate stop; 5.312 seconds of supply, no complete gateway markers or C status. USB reset after trial 48 unconfirmed, trial 49 all four READY. Manual reset requested after trial 50."
+19,2,56,36000156,K,36000256,"Repeated block at sample 1190916 for 395 words after end 952808. USB logs, shutdown and reboot confirmed."
+19,3,57,36000157,S,36000257,"166 repeated words inside service, ambiguous GPIO and C outcome unknown. USB logs complete including 2 peer verifications. Reboot and shutdown confirmed."

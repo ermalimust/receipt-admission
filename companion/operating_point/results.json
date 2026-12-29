@@ -1,0 +1,142 @@
+{
+  "ID1": {
+    "both_fixed_radio": {
+      "completion_ratio_pct_vs_O_OM": [
+        82.01632739867568,
+        91.12925246701369
+      ],
+      "cost_reduction_pct_vs_O_OM": [
+        17.983672601324315,
+        8.870747532986314
+      ],
+      "cost_uJ": {
+        "AP": 125.711127,
+        "O": 153.275733,
+        "OM": 137.94816
+      }
+    },
+    "both_radio": {
+      "completion_ratio_pct_vs_O_OM": [
+        81.45850654625382,
+        91.41804080866581
+      ],
+      "cost_reduction_pct_vs_O_OM": [
+        18.541493453746185,
+        8.581959191334192
+      ],
+      "cost_uJ": {
+        "AP": 54.552436,
+        "O": 66.9696,
+        "OM": 59.6736
+      }
+    },
+    "next_fixed_rx": {
+      "completion_ratio_pct_vs_O_OM": [
+        71.42857153263402,
+        85.71428583916084
+      ],
+      "cost_reduction_pct_vs_O_OM": [
+        28.571428467365976,
+        14.285714160839163
+      ],
+      "cost_uJ": {
+        "AP": 98.057143,
+        "O": 137.28,
+        "OM": 114.4
+      }
+    },
+    "next_rx": {
+      "completion_ratio_pct_vs_O_OM": [
+        71.42857075257419,
+        85.71428490308902
+      ],
+      "cost_reduction_pct_vs_O_OM": [
+        28.57142924742581,
+        14.285715096910977
+      ],
+      "cost_uJ": {
+        "AP": 45.284571,
+        "O": 63.3984,
+        "OM": 52.832
+      }
+    }
+  },
+  "break_even": {
+    "assumed_55_matched_positions": {
+      "S_uC_per_episode": 55.0,
+      "at_most_nine_can_cover": false,
+      "break_even_receipts": 20.63758796422876,
+      "extra_uC_per_episode": 7.51700223862637,
+      "increase_pct": 13.667276797502492,
+      "smallest_integer_gain": 21
+    },
+    "assumed_55_phase": {
+      "S_uC_per_episode": 55.0,
+      "at_most_nine_can_cover": false,
+      "break_even_receipts": 11.275610572013168,
+      "extra_uC_per_episode": 4.107010473249829,
+      "increase_pct": 7.467291769545144,
+      "smallest_integer_gain": 12
+    },
+    "assumed_55_whole": {
+      "S_uC_per_episode": 55.0,
+      "at_most_nine_can_cover": false,
+      "break_even_receipts": 29.01265806977254,
+      "extra_uC_per_episode": 10.567524462499932,
+      "increase_pct": 19.213680840908967,
+      "smallest_integer_gain": 30
+    },
+    "input": {
+      "S_uC_per_episode": 2252.92356657685,
+      "at_most_nine_can_cover": true,
+      "break_even_receipts": 0.7082779982021457,
+      "extra_uC_per_episode": 10.567524462499932,
+      "increase_pct": 0.4690582769550633,
+      "smallest_integer_gain": 1
+    },
+    "ten_positions_only": {
+      "S_uC_per_episode": 48.26079823069221,
+      "at_most_nine_can_cover": false,
+      "break_even_receipts": 27.68174185243685,
+      "extra_uC_per_episode": 8.84730435903684,
+      "increase_pct": 18.332279372474737,
+      "smallest_integer_gain": 28
+    }
+  },
+  "contrasts_uC_per_local_success": {
+    "O-AP": {
+      "matched_positions": 1.3627448983626982,
+      "phase": 0.48600679335004315,
+      "whole": 1.3828556419250617
+    },
+    "P-S": {
+      "matched_positions": 3.758501119313185,
+      "phase": 2.0535052366249147,
+      "whole": 5.283762231249966
+    }
+  },
+  "format_pct_AP_vs_O": -0.12234073215119379,
+  "illustrative_phase_bound_uC": 24.824,
+  "max_extra_pct": 5.960264900662252,
+  "positions": {
+    "P_ten_uC": 57.10810258972905,
+    "S_ten_uC": 48.26079823069221,
+    "five_byte_uC": 2.8266287793605613,
+    "fixed_uC": 5.720000000000001,
+    "packet_uC": 1.7251520000000002,
+    "pooled_uC": 4.984602410157704,
+    "ratio_vs_fixed": 0.8714339877898083,
+    "ratio_vs_packet": 2.8893699860404785
+  },
+  "raw_board_uC_per_success": {
+    "AP": 1128.94848830985,
+    "K": 1122.767084616375,
+    "O": 1130.3313439517751,
+    "P": 1131.745545519675,
+    "S": 1126.461783288425
+  },
+  "ring_all_four_exact_95_pct": [
+    77.92645984770381,
+    99.18218655393436
+  ]
+}

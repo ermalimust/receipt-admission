@@ -1,0 +1,267 @@
+{
+  "draws": 20000,
+  "formats": {
+    "unit": "pair",
+    "seed": 340021,
+    "units": 20,
+    "conditions": {
+      "O": {
+        "monitored_verified": 40,
+        "group_verified": 146,
+        "group_offered": 160,
+        "measured_uC_per_success": {
+          "estimate": 1130.33134395,
+          "low95": 1127.45309757,
+          "high95": 1133.06416256
+        },
+        "group_verification_percent": {
+          "estimate": 91.25,
+          "low95": 82.5,
+          "high95": 97.5
+        },
+        "equal_draw_proxy_uC_per_success": {
+          "estimate": 1238.71928104,
+          "low95": 1157.9391001,
+          "high95": 1369.92910153
+        }
+      },
+      "AP": {
+        "monitored_verified": 40,
+        "group_verified": 150,
+        "group_offered": 160,
+        "measured_uC_per_success": {
+          "estimate": 1128.94848831,
+          "low95": 1126.56713382,
+          "high95": 1131.33832325
+        },
+        "group_verification_percent": {
+          "estimate": 93.75,
+          "low95": 87.5,
+          "high95": 99.375
+        },
+        "equal_draw_proxy_uC_per_success": {
+          "estimate": 1204.21172086,
+          "low95": 1138.11869642,
+          "high95": 1292.17772028
+        }
+      }
+    },
+    "contrasts": {
+      "AP-O": {
+        "group_verification_difference_pp": {
+          "estimate": 2.5,
+          "low95": -3.125,
+          "high95": 8.75
+        },
+        "monitored_uC_per_episode_difference": {
+          "estimate": -2.76571128,
+          "low95": -10.70735065,
+          "high95": 5.0821151
+        },
+        "monitored_difference_uC_per_success": {
+          "estimate": -1.38285564,
+          "low95": -5.35367533,
+          "high95": 2.54105755
+        },
+        "monitored_ratio": {
+          "estimate": 0.99877659,
+          "low95": 0.99527605,
+          "high95": 1.00225349
+        },
+        "monitored_change_percent": {
+          "estimate": -0.12234073,
+          "low95": -0.47239481,
+          "high95": 0.22534897
+        },
+        "equal_draw_proxy_difference_uC_per_success": {
+          "estimate": -34.50756018,
+          "low95": -123.75103152,
+          "high95": 41.73899116
+        },
+        "equal_draw_proxy_ratio": {
+          "estimate": 0.97214255,
+          "low95": 0.90797547,
+          "high95": 1.03467716
+        },
+        "equal_draw_proxy_change_percent": {
+          "estimate": -2.78574498,
+          "low95": -9.20245268,
+          "high95": 3.46771561
+        }
+      }
+    }
+  },
+  "schedules": {
+    "unit": "block",
+    "seed": 360021,
+    "units": 20,
+    "conditions": {
+      "K": {
+        "monitored_verified": 40,
+        "group_verified": 151,
+        "group_offered": 160,
+        "measured_uC_per_success": {
+          "estimate": 1122.76708462,
+          "low95": 1120.67004536,
+          "high95": 1124.83575373
+        },
+        "group_verification_percent": {
+          "estimate": 94.375,
+          "low95": 89.375,
+          "high95": 98.75
+        },
+        "equal_draw_proxy_uC_per_success": {
+          "estimate": 1189.68697708,
+          "low95": 1137.42831941,
+          "high95": 1257.3275343
+        }
+      },
+      "S": {
+        "monitored_verified": 40,
+        "group_verified": 151,
+        "group_offered": 160,
+        "measured_uC_per_success": {
+          "estimate": 1126.46178329,
+          "low95": 1124.08143304,
+          "high95": 1128.75566887
+        },
+        "group_verification_percent": {
+          "estimate": 94.375,
+          "low95": 87.5,
+          "high95": 100.0
+        },
+        "equal_draw_proxy_uC_per_success": {
+          "estimate": 1193.60188958,
+          "low95": 1126.81384581,
+          "high95": 1287.51439669
+        }
+      },
+      "P": {
+        "monitored_verified": 40,
+        "group_verified": 154,
+        "group_offered": 160,
+        "measured_uC_per_success": {
+          "estimate": 1131.74554552,
+          "low95": 1129.49739402,
+          "high95": 1133.86125922
+        },
+        "group_verification_percent": {
+          "estimate": 96.25,
+          "low95": 90.0,
+          "high95": 100.0
+        },
+        "equal_draw_proxy_uC_per_success": {
+          "estimate": 1175.83952781,
+          "low95": 1130.66180631,
+          "high95": 1257.2744302
+        }
+      }
+    },
+    "contrasts": {
+      "S-K": {
+        "group_verification_difference_pp": {
+          "estimate": 0.0,
+          "low95": -8.75,
+          "high95": 8.125
+        },
+        "monitored_uC_per_episode_difference": {
+          "estimate": 7.38939734,
+          "low95": 1.25708256,
+          "high95": 13.08104022
+        },
+        "monitored_difference_uC_per_success": {
+          "estimate": 3.69469867,
+          "low95": 0.62854128,
+          "high95": 6.54052011
+        },
+        "monitored_ratio": {
+          "estimate": 1.00329071,
+          "low95": 1.00055858,
+          "high95": 1.00583108
+        },
+        "monitored_change_percent": {
+          "estimate": 0.3290708,
+          "low95": 0.05585847,
+          "high95": 0.58310796
+        },
+        "equal_draw_proxy_difference_uC_per_success": {
+          "estimate": 3.9149125,
+          "low95": -97.85851375,
+          "high95": 122.15263185
+        },
+        "equal_draw_proxy_ratio": {
+          "estimate": 1.00329071,
+          "low95": 0.9209412,
+          "high95": 1.10510521
+        },
+        "equal_draw_proxy_change_percent": {
+          "estimate": 0.3290708,
+          "low95": -7.90587951,
+          "high95": 10.51052126
+        }
+      },
+      "P-S": {
+        "group_verification_difference_pp": {
+          "estimate": 1.875,
+          "low95": -6.25,
+          "high95": 10.625
+        },
+        "monitored_uC_per_episode_difference": {
+          "estimate": 10.56752446,
+          "low95": 4.17192846,
+          "high95": 16.88002624
+        },
+        "monitored_difference_uC_per_success": {
+          "estimate": 5.28376223,
+          "low95": 2.08596423,
+          "high95": 8.44001312
+        },
+        "monitored_ratio": {
+          "estimate": 1.00469058,
+          "low95": 1.00184905,
+          "high95": 1.00750321
+        },
+        "monitored_change_percent": {
+          "estimate": 0.46905828,
+          "low95": 0.18490468,
+          "high95": 0.75032069
+        },
+        "equal_draw_proxy_difference_uC_per_success": {
+          "estimate": -17.76236176,
+          "low95": -130.77938997,
+          "high95": 90.09327909
+        },
+        "equal_draw_proxy_ratio": {
+          "estimate": 0.98511869,
+          "low95": 0.89754804,
+          "high95": 1.076435
+        },
+        "equal_draw_proxy_change_percent": {
+          "estimate": -1.48813117,
+          "low95": -10.24519584,
+          "high95": 7.64350028
+        }
+      }
+    }
+  },
+  "conditional_native_id_1": {
+    "admissions": {
+      "O": 10,
+      "OM": 12,
+      "AP": 14
+    },
+    "listeners": 16,
+    "AP_vs_O": {
+      "per_admission_ratio_if_equal_totals": 0.71428571,
+      "reduction_percent_if_equal_totals": 28.57142857,
+      "break_even_ratio_of_total_costs": 1.4,
+      "break_even_increase_percent": 40.0
+    },
+    "AP_vs_OM": {
+      "per_admission_ratio_if_equal_totals": 0.85714286,
+      "reduction_percent_if_equal_totals": 14.28571429,
+      "break_even_ratio_of_total_costs": 1.16666667,
+      "break_even_increase_percent": 16.66666667
+    }
+  }
+}

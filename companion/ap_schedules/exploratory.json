@@ -1,0 +1,28 @@
+{
+  "S-K": {
+    "positive_blocks": 14,
+    "PPK_skip_blocks_16_17_uC": [
+      3.7595999878064834,
+      0.41578674479853595,
+      6.835598990246597
+    ],
+    "four_receivers_percentage_points": [
+      0.0,
+      -8.75,
+      8.125
+    ]
+  },
+  "P-S": {
+    "positive_blocks": 15,
+    "PPK_skip_blocks_16_17_uC": [
+      5.367620086283472,
+      1.7626185890603812,
+      8.867756756382756
+    ],
+    "four_receivers_percentage_points": [
+      1.875,
+      -6.25,
+      10.625
+    ]
+  }
+}
