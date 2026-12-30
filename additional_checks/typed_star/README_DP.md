@@ -1,0 +1,7 @@
+### Independent tree check for O and OM
+
+From `additional_checks`, run `python -B typed_star/verify_dp.py` with Python 3.12 and its standard library. It checks all 216 scores, rebuilds the 204 feasible certificates from individual paths and confirms the 12 exclusions. It reads the two published output files only after solving. The check reuses the placements, label profiles and residual packing calculation in `experiments/verify_star.py`. It requires no compiled enumerator.
+
+For each generator assignment, the tree calculation tracks occupied groups, groups with multiple owners, admissions and seven demand counts. A missing child contributes its hash. A mixed group with both children present needs the parent parity. Ordinary groups with several owners also need the selected leaf hashes. At the leaf level a selected hash and another group's missing sibling can refer to the same item, so the calculation takes the union of their demand masks. A singleton uses the same sibling path under either rule.
+
+For the same state each label profile retains its own minimum number of changes. Extra moves cannot improve the old packing and each costs 46 bytes. The solver maximizes admissions, then minimizes application bytes and then changes. At 201 bytes the old cyclic ordinary assignment alone requires 20 group-item incidences. No item serves three groups. With zero through five common items the private capacities per group are at most 5, 5, 5, 4, 3 and 2. Even counting each common item twice gives at most 19 incidences.

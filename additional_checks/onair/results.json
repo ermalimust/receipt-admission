@@ -1,0 +1,1558 @@
+{
+  "by_method": {
+    "AP": {
+      "ack_due": 64,
+      "complete": 8,
+      "cpp_us": [
+        2395,
+        4058.5,
+        4490
+      ],
+      "errors": 2,
+      "gap_to_write_ns": [
+        31000000,
+        31000000.0,
+        47000000
+      ],
+      "installed": 30,
+      "logical_acks": 58,
+      "mismatch": 4,
+      "new_private": 30,
+      "next": 204,
+      "next_due": 224,
+      "notices_to_movers": 30,
+      "old": 101,
+      "old_due": 128,
+      "old_triggers_at_movers": 32,
+      "other_errors": 0,
+      "pack_ns": [
+        478500,
+        753050.0,
+        869700
+      ],
+      "ready_to_checked_ns": [
+        26403400,
+        29017550.0,
+        40612300
+      ],
+      "rejected": 4,
+      "requests": 30,
+      "responses": 29,
+      "restored": 30,
+      "setup_errors": 2,
+      "solve_ns": [
+        18363700,
+        21771800.0,
+        33332600
+      ],
+      "timely": 305,
+      "transfer_ns": [
+        481674000,
+        484861350.0,
+        490056800
+      ],
+      "unassembled": 43,
+      "valid_notices": 58,
+      "validate_ns": [
+        4992700,
+        7009150.0,
+        8648600
+      ]
+    },
+    "O": {
+      "ack_due": 32,
+      "complete": 12,
+      "cpp_us": [
+        2138,
+        3322.5,
+        3657
+      ],
+      "errors": 0,
+      "gap_to_write_ns": [
+        31000000,
+        31000000.0,
+        47000000
+      ],
+      "installed": 32,
+      "logical_acks": 31,
+      "mismatch": 0,
+      "new_private": 32,
+      "next": 146,
+      "next_due": 160,
+      "notices_to_movers": 32,
+      "old": 121,
+      "old_due": 128,
+      "old_triggers_at_movers": 32,
+      "other_errors": 0,
+      "pack_ns": [
+        342600,
+        521100.0,
+        806100
+      ],
+      "ready_to_checked_ns": [
+        23051000,
+        27232300.0,
+        8358668000
+      ],
+      "rejected": 0,
+      "requests": 32,
+      "responses": 31,
+      "restored": 32,
+      "setup_errors": 0,
+      "solve_ns": [
+        17245800,
+        21053050.0,
+        8353235900
+      ],
+      "timely": 267,
+      "transfer_ns": [
+        481179800,
+        485337400.0,
+        490102100
+      ],
+      "unassembled": 21,
+      "valid_notices": 64,
+      "validate_ns": [
+        2921900,
+        5554400.0,
+        6780000
+      ]
+    },
+    "OM": {
+      "ack_due": 32,
+      "complete": 7,
+      "cpp_us": [
+        9737,
+        11739.5,
+        12759
+      ],
+      "errors": 3,
+      "gap_to_write_ns": [
+        31000000,
+        31500000.0,
+        47000000
+      ],
+      "installed": 28,
+      "logical_acks": 27,
+      "mismatch": 4,
+      "new_private": 28,
+      "next": 147,
+      "next_due": 192,
+      "notices_to_movers": 28,
+      "old": 112,
+      "old_due": 128,
+      "old_triggers_at_movers": 31,
+      "other_errors": 0,
+      "pack_ns": [
+        458500,
+        613600.0,
+        763800
+      ],
+      "ready_to_checked_ns": [
+        27784900,
+        36424600.0,
+        482764700
+      ],
+      "rejected": 4,
+      "requests": 28,
+      "responses": 27,
+      "restored": 28,
+      "setup_errors": 3,
+      "solve_ns": [
+        21440000,
+        29717350.0,
+        475421900
+      ],
+      "timely": 259,
+      "transfer_ns": [
+        481488500,
+        484126350.0,
+        486775500
+      ],
+      "unassembled": 57,
+      "valid_notices": 58,
+      "validate_ns": [
+        5046500,
+        6038950.0,
+        8280200
+      ]
+    },
+    "PR": {
+      "ack_due": 64,
+      "complete": 12,
+      "cpp_us": [
+        2941,
+        3900.5,
+        4323
+      ],
+      "errors": 7,
+      "gap_to_write_ns": [
+        31000000,
+        47000000.0,
+        47000000
+      ],
+      "installed": 32,
+      "logical_acks": 64,
+      "mismatch": 0,
+      "new_private": 32,
+      "next": 192,
+      "next_due": 224,
+      "notices_to_movers": 32,
+      "old": 128,
+      "old_due": 128,
+      "old_triggers_at_movers": 32,
+      "other_errors": 0,
+      "pack_ns": [
+        508500,
+        734600.0,
+        1459400
+      ],
+      "ready_to_checked_ns": [
+        20045000,
+        29467150.0,
+        49608400
+      ],
+      "rejected": 0,
+      "requests": 32,
+      "responses": 32,
+      "restored": 32,
+      "setup_errors": 7,
+      "solve_ns": [
+        14438200,
+        21412850.0,
+        41828900
+      ],
+      "timely": 320,
+      "transfer_ns": [
+        481170500,
+        485390100.0,
+        490135500
+      ],
+      "unassembled": 32,
+      "valid_notices": 64,
+      "validate_ns": [
+        4998000,
+        7077100.0,
+        8370500
+      ]
+    }
+  },
+  "deadlines": {
+    "300": {
+      "late": 0,
+      "latest_local_ms": 154.534,
+      "verified": 241
+    },
+    "400": {
+      "late": 0,
+      "latest_local_ms": 254.046,
+      "verified": 221
+    },
+    "800": {
+      "late": 0,
+      "latest_local_ms": 657.824,
+      "verified": 689
+    }
+  },
+  "descriptive": {
+    "board_wave": {
+      "AP": {
+        "0": {
+          "coincident": 8,
+          "missing": 12,
+          "n": 192,
+          "no_complete_notice": 2,
+          "old_mask": 0,
+          "receipts": {
+            "unassembled": 27,
+            "verified": 101
+          },
+          "status": {
+            "delivered": 180,
+            "failed_null": 8,
+            "neither": 4
+          }
+        },
+        "1": {
+          "coincident": 2,
+          "missing": 3,
+          "n": 252,
+          "no_complete_notice": 2,
+          "old_mask": 4,
+          "receipts": {
+            "rejected": 4,
+            "unassembled": 16,
+            "verified": 204
+          },
+          "status": {
+            "delivered": 249,
+            "neither": 3
+          }
+        }
+      },
+      "O": {
+        "0": {
+          "coincident": 3,
+          "missing": 4,
+          "n": 128,
+          "no_complete_notice": 0,
+          "old_mask": 0,
+          "receipts": {
+            "unassembled": 7,
+            "verified": 121
+          },
+          "status": {
+            "delivered": 124,
+            "neither": 4
+          }
+        },
+        "1": {
+          "coincident": 6,
+          "missing": 7,
+          "n": 256,
+          "no_complete_notice": 0,
+          "old_mask": 0,
+          "receipts": {
+            "unassembled": 14,
+            "verified": 146
+          },
+          "status": {
+            "delivered": 249,
+            "failed_null": 2,
+            "neither": 5
+          }
+        }
+      },
+      "OM": {
+        "0": {
+          "coincident": 8,
+          "missing": 10,
+          "n": 192,
+          "no_complete_notice": 4,
+          "old_mask": 0,
+          "receipts": {
+            "unassembled": 16,
+            "verified": 112
+          },
+          "status": {
+            "delivered": 182,
+            "failed_null": 7,
+            "neither": 3
+          }
+        },
+        "1": {
+          "coincident": 8,
+          "missing": 13,
+          "n": 248,
+          "no_complete_notice": 4,
+          "old_mask": 4,
+          "receipts": {
+            "rejected": 4,
+            "unassembled": 41,
+            "verified": 147
+          },
+          "status": {
+            "delivered": 235,
+            "failed_null": 8,
+            "neither": 5
+          }
+        }
+      },
+      "PR": {
+        "0": {
+          "coincident": 8,
+          "missing": 12,
+          "n": 256,
+          "no_complete_notice": 0,
+          "old_mask": 0,
+          "receipts": {
+            "verified": 128
+          },
+          "status": {
+            "delivered": 244,
+            "failed_null": 1,
+            "neither": 11
+          }
+        },
+        "1": {
+          "coincident": 8,
+          "missing": 9,
+          "n": 256,
+          "no_complete_notice": 0,
+          "old_mask": 0,
+          "receipts": {
+            "unassembled": 32,
+            "verified": 192
+          },
+          "status": {
+            "delivered": 247,
+            "failed_null": 3,
+            "neither": 6
+          }
+        }
+      }
+    },
+    "four_radio_shared_gaps": [
+      {
+        "failed_null": 0,
+        "index": 54,
+        "mode": "PR",
+        "neither": 4,
+        "next": 0,
+        "old": 8,
+        "position": 3,
+        "wave": 0
+      },
+      {
+        "failed_null": 0,
+        "index": 54,
+        "mode": "PR",
+        "neither": 4,
+        "next": 0,
+        "old": 8,
+        "position": 2,
+        "wave": 1
+      },
+      {
+        "failed_null": 4,
+        "index": 46,
+        "mode": "AP",
+        "neither": 0,
+        "next": 10,
+        "old": 0,
+        "position": 2,
+        "wave": 0
+      },
+      {
+        "failed_null": 4,
+        "index": 36,
+        "mode": "OM",
+        "neither": 0,
+        "next": 10,
+        "old": 0,
+        "position": 3,
+        "wave": 0
+      }
+    ],
+    "overall_host_ms": {
+      "cpp_us": [
+        2.138,
+        4.031,
+        12.759
+      ],
+      "gap_to_write_ns": [
+        31.0,
+        31.0,
+        47.0
+      ],
+      "pack_ns": [
+        0.3426,
+        0.62375,
+        1.4594
+      ],
+      "ready_to_checked_ns": [
+        20.045,
+        30.1572,
+        8358.668
+      ],
+      "solve_ns": [
+        14.4382,
+        22.68225,
+        8353.2359
+      ],
+      "transfer_ns": [
+        481.1705,
+        484.8078,
+        490.1355
+      ],
+      "validate_ns": [
+        2.9219,
+        6.44965,
+        8.6486
+      ]
+    },
+    "ready_over_300ms": [
+      {
+        "index": 11,
+        "mode": "O",
+        "ready_to_checked_ns": 2130739800,
+        "solver_kernel_us": 3338,
+        "subprocess_ns": 2125903100
+      },
+      {
+        "index": 13,
+        "mode": "OM",
+        "ready_to_checked_ns": 482764700,
+        "solver_kernel_us": 12420,
+        "subprocess_ns": 475421900
+      },
+      {
+        "index": 21,
+        "mode": "O",
+        "ready_to_checked_ns": 1950020100,
+        "solver_kernel_us": 3549,
+        "subprocess_ns": 1944326100
+      },
+      {
+        "index": 37,
+        "mode": "O",
+        "ready_to_checked_ns": 8358668000,
+        "solver_kernel_us": 2957,
+        "subprocess_ns": 8353235900
+      }
+    ]
+  },
+  "episode_tests": {
+    "AP-O": {
+      "first_only": 1,
+      "p": 0.21875,
+      "second_only": 5,
+      "tied": 10
+    },
+    "AP-OM": {
+      "first_only": 3,
+      "p": 1.0,
+      "second_only": 2,
+      "tied": 11
+    },
+    "PR-AP": {
+      "first_only": 5,
+      "p": 0.21875,
+      "second_only": 1,
+      "tied": 10
+    }
+  },
+  "frame_bytes": {
+    "AP": {
+      "application": 577,
+      "next": [
+        249,
+        17,
+        249,
+        34,
+        249,
+        17
+      ],
+      "nonempty_wire": 641,
+      "with_padding": 651
+    },
+    "O": {
+      "application": 660,
+      "next": [
+        249,
+        17,
+        249,
+        34,
+        249,
+        17
+      ],
+      "nonempty_wire": 708,
+      "with_padding": 723
+    },
+    "OM": {
+      "application": 573,
+      "next": [
+        249,
+        17,
+        249,
+        34,
+        249,
+        17
+      ],
+      "nonempty_wire": 637,
+      "with_padding": 647
+    },
+    "PR": {
+      "application": 1190,
+      "next": [
+        249,
+        17,
+        249,
+        34,
+        249,
+        17
+      ],
+      "nonempty_wire": 1286,
+      "with_padding": 1286
+    },
+    "PR_minus_AP": {
+      "application": 613,
+      "nonempty_wire": 645,
+      "with_padding": 635
+    }
+  },
+  "old_pr_copies": {
+    "moving_shared_both": 29,
+    "moving_shared_first_only": 2,
+    "moving_shared_second_only": 1,
+    "old_boards_requiring_second": 4,
+    "old_receipts_requiring_second": 11,
+    "private_both": 58,
+    "private_first_only": 3,
+    "private_second_only": 3,
+    "second_new_verified": 2,
+    "second_private_seen": 1,
+    "second_valid": 1,
+    "shared_both": 58,
+    "shared_first_only": 4,
+    "shared_second_only": 2
+  },
+  "paired_means95": {
+    "AP-OM_complete": [
+      0.0625,
+      -0.1875,
+      0.3125
+    ],
+    "AP-OM_installed": [
+      0.125,
+      -0.25,
+      0.5
+    ],
+    "AP-OM_new_private": [
+      0.125,
+      -0.25,
+      0.5
+    ],
+    "AP-OM_next": [
+      3.5625,
+      1.4375,
+      5.625
+    ],
+    "AP-OM_notices_to_movers": [
+      0.125,
+      -0.25,
+      0.5
+    ],
+    "AP-OM_old": [
+      -0.6875,
+      -2.5,
+      1.25
+    ],
+    "AP-O_complete": [
+      -0.25,
+      -0.5,
+      0.0
+    ],
+    "AP-O_installed": [
+      -0.125,
+      -0.375,
+      0.0
+    ],
+    "AP-O_new_private": [
+      -0.125,
+      -0.375,
+      0.0
+    ],
+    "AP-O_next": [
+      3.625,
+      2.625,
+      4.5
+    ],
+    "AP-O_notices_to_movers": [
+      -0.125,
+      -0.375,
+      0.0
+    ],
+    "AP-O_old": [
+      -1.25,
+      -2.625,
+      -0.0625
+    ],
+    "PR-AP_complete": [
+      0.25,
+      0.0,
+      0.5
+    ],
+    "PR-AP_installed": [
+      0.125,
+      0.0,
+      0.375
+    ],
+    "PR-AP_new_private": [
+      0.125,
+      0.0,
+      0.375
+    ],
+    "PR-AP_next": [
+      -0.75,
+      -3.125,
+      1.125
+    ],
+    "PR-AP_notices_to_movers": [
+      0.125,
+      0.0,
+      0.375
+    ],
+    "PR-AP_old": [
+      1.6875,
+      0.625,
+      2.9375
+    ]
+  },
+  "retries": 0,
+  "setup_blocks": [
+    1,
+    2,
+    6,
+    8,
+    10,
+    11,
+    12
+  ],
+  "setup_episodes": 10,
+  "traces": {
+    "AP": {
+      "active": 444,
+      "admitted": 352,
+      "common": 10,
+      "delivered": 429,
+      "failed_null": 8,
+      "latest_upper_ms": 655.151,
+      "max_owners": 14,
+      "max_selected_on_board": 6,
+      "missing": 15,
+      "neither": 7,
+      "not_verified": 47,
+      "off_mask": 4,
+      "other_mask": 4,
+      "planned": 448,
+      "rejected": 4,
+      "timely": 305,
+      "unassembled": 43,
+      "verified": 305
+    },
+    "AP_C": {
+      "admitted": 88,
+      "latest_upper_ms": 655.09,
+      "max_owners": 14,
+      "max_selected_on_board": 6,
+      "not_verified": 21,
+      "other_mask": 2,
+      "rejected": 2,
+      "timely": 67,
+      "unassembled": 19,
+      "verified": 67
+    },
+    "AP_E": {
+      "admitted": 88,
+      "latest_upper_ms": 655.151,
+      "max_owners": 14,
+      "max_selected_on_board": 6,
+      "not_verified": 8,
+      "other_mask": 2,
+      "rejected": 2,
+      "timely": 80,
+      "unassembled": 6,
+      "verified": 80
+    },
+    "AP_F": {
+      "admitted": 88,
+      "latest_upper_ms": 655.12,
+      "max_owners": 14,
+      "max_selected_on_board": 6,
+      "not_verified": 8,
+      "other_mask": 0,
+      "timely": 80,
+      "unassembled": 8,
+      "verified": 80
+    },
+    "AP_G": {
+      "admitted": 88,
+      "latest_upper_ms": 655.12,
+      "max_owners": 14,
+      "max_selected_on_board": 6,
+      "not_verified": 10,
+      "other_mask": 0,
+      "timely": 78,
+      "unassembled": 10,
+      "verified": 78
+    },
+    "C_pos0": {
+      "active": 63,
+      "common": 4,
+      "delivered": 56,
+      "failed_null": 3,
+      "missing": 7,
+      "neither": 4,
+      "off_mask": 1,
+      "planned": 64
+    },
+    "C_pos1": {
+      "active": 47,
+      "common": 0,
+      "delivered": 47,
+      "missing": 0,
+      "off_mask": 1,
+      "planned": 48
+    },
+    "C_pos2": {
+      "active": 128,
+      "common": 6,
+      "delivered": 119,
+      "failed_null": 1,
+      "missing": 9,
+      "neither": 8,
+      "off_mask": 0,
+      "planned": 128
+    },
+    "C_pos3": {
+      "active": 112,
+      "common": 2,
+      "delivered": 107,
+      "failed_null": 3,
+      "missing": 5,
+      "neither": 2,
+      "off_mask": 0,
+      "planned": 112
+    },
+    "C_pos4": {
+      "active": 63,
+      "common": 1,
+      "delivered": 57,
+      "failed_null": 2,
+      "missing": 6,
+      "neither": 4,
+      "off_mask": 1,
+      "planned": 64
+    },
+    "C_pos5": {
+      "active": 31,
+      "common": 1,
+      "delivered": 30,
+      "failed_null": 1,
+      "missing": 1,
+      "off_mask": 1,
+      "planned": 32
+    },
+    "E_pos0": {
+      "active": 62,
+      "common": 2,
+      "delivered": 58,
+      "failed_null": 2,
+      "missing": 4,
+      "neither": 2,
+      "off_mask": 2,
+      "planned": 64
+    },
+    "E_pos1": {
+      "active": 46,
+      "common": 1,
+      "delivered": 45,
+      "missing": 1,
+      "neither": 1,
+      "off_mask": 2,
+      "planned": 48
+    },
+    "E_pos2": {
+      "active": 128,
+      "common": 5,
+      "delivered": 123,
+      "failed_null": 1,
+      "missing": 5,
+      "neither": 4,
+      "off_mask": 0,
+      "planned": 128
+    },
+    "E_pos3": {
+      "active": 112,
+      "common": 2,
+      "delivered": 110,
+      "failed_null": 1,
+      "missing": 2,
+      "neither": 1,
+      "off_mask": 0,
+      "planned": 112
+    },
+    "E_pos4": {
+      "active": 64,
+      "common": 4,
+      "delivered": 60,
+      "failed_null": 1,
+      "missing": 4,
+      "neither": 3,
+      "off_mask": 0,
+      "planned": 64
+    },
+    "E_pos5": {
+      "active": 32,
+      "common": 0,
+      "delivered": 32,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 32
+    },
+    "F_pos0": {
+      "active": 63,
+      "common": 2,
+      "delivered": 61,
+      "failed_null": 1,
+      "missing": 2,
+      "neither": 1,
+      "off_mask": 1,
+      "planned": 64
+    },
+    "F_pos1": {
+      "active": 47,
+      "common": 1,
+      "delivered": 46,
+      "missing": 1,
+      "neither": 1,
+      "off_mask": 1,
+      "planned": 48
+    },
+    "F_pos2": {
+      "active": 128,
+      "common": 2,
+      "delivered": 126,
+      "failed_null": 1,
+      "missing": 2,
+      "neither": 1,
+      "off_mask": 0,
+      "planned": 128
+    },
+    "F_pos3": {
+      "active": 112,
+      "common": 2,
+      "delivered": 110,
+      "failed_null": 1,
+      "missing": 2,
+      "neither": 1,
+      "off_mask": 0,
+      "planned": 112
+    },
+    "F_pos4": {
+      "active": 64,
+      "common": 3,
+      "delivered": 61,
+      "missing": 3,
+      "neither": 3,
+      "off_mask": 0,
+      "planned": 64
+    },
+    "F_pos5": {
+      "active": 32,
+      "common": 1,
+      "delivered": 31,
+      "failed_null": 1,
+      "missing": 1,
+      "off_mask": 0,
+      "planned": 32
+    },
+    "G_pos0": {
+      "active": 63,
+      "common": 5,
+      "delivered": 58,
+      "failed_null": 4,
+      "missing": 5,
+      "neither": 1,
+      "off_mask": 1,
+      "planned": 64
+    },
+    "G_pos1": {
+      "active": 47,
+      "common": 0,
+      "delivered": 46,
+      "failed_null": 1,
+      "missing": 1,
+      "off_mask": 1,
+      "planned": 48
+    },
+    "G_pos2": {
+      "active": 128,
+      "common": 4,
+      "delivered": 124,
+      "failed_null": 1,
+      "missing": 4,
+      "neither": 3,
+      "off_mask": 0,
+      "planned": 128
+    },
+    "G_pos3": {
+      "active": 112,
+      "common": 2,
+      "delivered": 110,
+      "failed_null": 1,
+      "missing": 2,
+      "neither": 1,
+      "off_mask": 0,
+      "planned": 112
+    },
+    "G_pos4": {
+      "active": 64,
+      "common": 1,
+      "delivered": 62,
+      "failed_null": 2,
+      "missing": 2,
+      "off_mask": 0,
+      "planned": 64
+    },
+    "G_pos5": {
+      "active": 32,
+      "common": 0,
+      "delivered": 31,
+      "failed_null": 1,
+      "missing": 1,
+      "off_mask": 0,
+      "planned": 32
+    },
+    "O": {
+      "active": 384,
+      "admitted": 288,
+      "common": 9,
+      "delivered": 373,
+      "failed_null": 2,
+      "latest_upper_ms": 657.824,
+      "max_owners": 16,
+      "max_selected_on_board": 6,
+      "missing": 11,
+      "neither": 9,
+      "not_verified": 21,
+      "off_mask": 0,
+      "other_mask": 0,
+      "planned": 384,
+      "timely": 267,
+      "unassembled": 21,
+      "verified": 267
+    },
+    "OM": {
+      "active": 440,
+      "admitted": 320,
+      "common": 16,
+      "delivered": 417,
+      "failed_null": 15,
+      "latest_upper_ms": 655.181,
+      "max_owners": 16,
+      "max_selected_on_board": 6,
+      "missing": 23,
+      "neither": 8,
+      "not_verified": 61,
+      "off_mask": 8,
+      "other_mask": 4,
+      "planned": 448,
+      "rejected": 4,
+      "timely": 259,
+      "unassembled": 57,
+      "verified": 259
+    },
+    "OM_C": {
+      "admitted": 80,
+      "latest_upper_ms": 655.151,
+      "max_owners": 16,
+      "max_selected_on_board": 6,
+      "not_verified": 26,
+      "other_mask": 1,
+      "rejected": 1,
+      "timely": 54,
+      "unassembled": 25,
+      "verified": 54
+    },
+    "OM_E": {
+      "admitted": 80,
+      "latest_upper_ms": 655.181,
+      "max_owners": 16,
+      "max_selected_on_board": 6,
+      "not_verified": 5,
+      "other_mask": 1,
+      "rejected": 1,
+      "timely": 75,
+      "unassembled": 4,
+      "verified": 75
+    },
+    "OM_F": {
+      "admitted": 80,
+      "latest_upper_ms": 655.12,
+      "max_owners": 16,
+      "max_selected_on_board": 6,
+      "not_verified": 13,
+      "other_mask": 1,
+      "rejected": 1,
+      "timely": 67,
+      "unassembled": 12,
+      "verified": 67
+    },
+    "OM_G": {
+      "admitted": 80,
+      "latest_upper_ms": 655.151,
+      "max_owners": 16,
+      "max_selected_on_board": 6,
+      "not_verified": 17,
+      "other_mask": 1,
+      "rejected": 1,
+      "timely": 63,
+      "unassembled": 16,
+      "verified": 63
+    },
+    "O_C": {
+      "admitted": 72,
+      "latest_upper_ms": 657.794,
+      "max_owners": 16,
+      "max_selected_on_board": 6,
+      "not_verified": 11,
+      "other_mask": 0,
+      "timely": 61,
+      "unassembled": 11,
+      "verified": 61
+    },
+    "O_E": {
+      "admitted": 72,
+      "latest_upper_ms": 657.824,
+      "max_owners": 16,
+      "max_selected_on_board": 6,
+      "not_verified": 3,
+      "other_mask": 0,
+      "timely": 69,
+      "unassembled": 3,
+      "verified": 69
+    },
+    "O_F": {
+      "admitted": 72,
+      "latest_upper_ms": 657.794,
+      "max_owners": 16,
+      "max_selected_on_board": 6,
+      "not_verified": 3,
+      "other_mask": 0,
+      "timely": 69,
+      "unassembled": 3,
+      "verified": 69
+    },
+    "O_G": {
+      "admitted": 72,
+      "latest_upper_ms": 657.763,
+      "max_owners": 16,
+      "max_selected_on_board": 6,
+      "not_verified": 4,
+      "other_mask": 0,
+      "timely": 68,
+      "unassembled": 4,
+      "verified": 68
+    },
+    "PR": {
+      "active": 512,
+      "admitted": 352,
+      "common": 16,
+      "delivered": 491,
+      "failed_null": 4,
+      "latest_upper_ms": 654.132,
+      "max_owners": 14,
+      "max_selected_on_board": 6,
+      "missing": 21,
+      "neither": 17,
+      "not_verified": 32,
+      "off_mask": 0,
+      "other_mask": 0,
+      "planned": 512,
+      "timely": 320,
+      "unassembled": 32,
+      "verified": 320
+    },
+    "PR_C": {
+      "admitted": 88,
+      "latest_upper_ms": 654.071,
+      "max_owners": 14,
+      "max_selected_on_board": 6,
+      "not_verified": 12,
+      "other_mask": 0,
+      "timely": 76,
+      "unassembled": 12,
+      "verified": 76
+    },
+    "PR_E": {
+      "admitted": 88,
+      "latest_upper_ms": 654.132,
+      "max_owners": 14,
+      "max_selected_on_board": 6,
+      "not_verified": 8,
+      "other_mask": 0,
+      "timely": 80,
+      "unassembled": 8,
+      "verified": 80
+    },
+    "PR_F": {
+      "admitted": 88,
+      "latest_upper_ms": 654.071,
+      "max_owners": 14,
+      "max_selected_on_board": 6,
+      "not_verified": 6,
+      "other_mask": 0,
+      "timely": 82,
+      "unassembled": 6,
+      "verified": 82
+    },
+    "PR_G": {
+      "admitted": 88,
+      "latest_upper_ms": 654.071,
+      "max_owners": 14,
+      "max_selected_on_board": 6,
+      "not_verified": 6,
+      "other_mask": 0,
+      "timely": 82,
+      "unassembled": 6,
+      "verified": 82
+    },
+    "all": {
+      "active": 1780,
+      "admitted": 1312,
+      "common": 51,
+      "delivered": 1710,
+      "failed_null": 29,
+      "latest_upper_ms": 657.824,
+      "max_owners": 16,
+      "max_selected_on_board": 6,
+      "missing": 70,
+      "neither": 41,
+      "not_verified": 161,
+      "off_mask": 12,
+      "other_mask": 8,
+      "planned": 1792,
+      "rejected": 8,
+      "timely": 1151,
+      "unassembled": 153,
+      "verified": 1151
+    },
+    "board_C": {
+      "active": 444,
+      "admitted": 328,
+      "common": 14,
+      "delivered": 416,
+      "failed_null": 10,
+      "latest_upper_ms": 657.794,
+      "max_owners": 16,
+      "max_selected_on_board": 6,
+      "missing": 28,
+      "neither": 18,
+      "not_verified": 70,
+      "off_mask": 4,
+      "other_mask": 3,
+      "planned": 448,
+      "received_median_dBm": -60.0,
+      "rejected": 3,
+      "timely": 258,
+      "unassembled": 67,
+      "verified": 258
+    },
+    "board_E": {
+      "active": 444,
+      "admitted": 328,
+      "common": 14,
+      "delivered": 428,
+      "failed_null": 5,
+      "latest_upper_ms": 657.824,
+      "max_owners": 16,
+      "max_selected_on_board": 6,
+      "missing": 16,
+      "neither": 11,
+      "not_verified": 24,
+      "off_mask": 4,
+      "other_mask": 3,
+      "planned": 448,
+      "received_median_dBm": -52.0,
+      "rejected": 3,
+      "timely": 304,
+      "unassembled": 21,
+      "verified": 304
+    },
+    "board_F": {
+      "active": 446,
+      "admitted": 328,
+      "common": 11,
+      "delivered": 435,
+      "failed_null": 4,
+      "latest_upper_ms": 657.794,
+      "max_owners": 16,
+      "max_selected_on_board": 6,
+      "missing": 11,
+      "neither": 7,
+      "not_verified": 30,
+      "off_mask": 2,
+      "other_mask": 1,
+      "planned": 448,
+      "received_median_dBm": -44,
+      "rejected": 1,
+      "timely": 298,
+      "unassembled": 29,
+      "verified": 298
+    },
+    "board_G": {
+      "active": 446,
+      "admitted": 328,
+      "common": 12,
+      "delivered": 431,
+      "failed_null": 10,
+      "latest_upper_ms": 657.763,
+      "max_owners": 16,
+      "max_selected_on_board": 6,
+      "missing": 15,
+      "neither": 5,
+      "not_verified": 37,
+      "off_mask": 2,
+      "other_mask": 1,
+      "planned": 448,
+      "received_median_dBm": -57,
+      "rejected": 1,
+      "timely": 291,
+      "unassembled": 36,
+      "verified": 291
+    },
+    "changes": {
+      "installed": 122,
+      "n": 128,
+      "private_seen": 122,
+      "requested": 122,
+      "trigger": 127,
+      "valid": 122
+    },
+    "due_300": {
+      "admitted": 256,
+      "latest_upper_ms": 154.534,
+      "max_owners": 16,
+      "max_selected_on_board": 4,
+      "not_verified": 15,
+      "other_mask": 0,
+      "timely": 241,
+      "unassembled": 15,
+      "verified": 241
+    },
+    "due_400": {
+      "admitted": 256,
+      "latest_upper_ms": 254.046,
+      "max_owners": 14,
+      "max_selected_on_board": 4,
+      "not_verified": 35,
+      "other_mask": 0,
+      "timely": 221,
+      "unassembled": 35,
+      "verified": 221
+    },
+    "due_800": {
+      "admitted": 800,
+      "latest_upper_ms": 657.824,
+      "max_owners": 16,
+      "max_selected_on_board": 6,
+      "not_verified": 111,
+      "other_mask": 8,
+      "rejected": 8,
+      "timely": 689,
+      "unassembled": 103,
+      "verified": 689
+    },
+    "events": {
+      "affected": 38,
+      "multiple": 19
+    },
+    "pos_0": {
+      "active": 251,
+      "common": 13,
+      "delivered": 233,
+      "failed_null": 10,
+      "missing": 18,
+      "neither": 8,
+      "off_mask": 5,
+      "planned": 256
+    },
+    "pos_1": {
+      "active": 187,
+      "common": 2,
+      "delivered": 184,
+      "failed_null": 1,
+      "missing": 3,
+      "neither": 2,
+      "off_mask": 5,
+      "planned": 192
+    },
+    "pos_2": {
+      "active": 512,
+      "common": 17,
+      "delivered": 492,
+      "failed_null": 4,
+      "missing": 20,
+      "neither": 16,
+      "off_mask": 0,
+      "planned": 512
+    },
+    "pos_3": {
+      "active": 448,
+      "common": 8,
+      "delivered": 437,
+      "failed_null": 6,
+      "missing": 11,
+      "neither": 5,
+      "off_mask": 0,
+      "planned": 448
+    },
+    "pos_4": {
+      "active": 255,
+      "common": 9,
+      "delivered": 240,
+      "failed_null": 5,
+      "missing": 15,
+      "neither": 10,
+      "off_mask": 1,
+      "planned": 256
+    },
+    "pos_5": {
+      "active": 127,
+      "common": 2,
+      "delivered": 124,
+      "failed_null": 3,
+      "missing": 3,
+      "off_mask": 1,
+      "planned": 128
+    },
+    "triggers": {
+      "lost": 2,
+      "n": 512
+    },
+    "w0_pos0": {
+      "active": 96,
+      "common": 2,
+      "delivered": 91,
+      "failed_null": 3,
+      "missing": 5,
+      "neither": 2,
+      "off_mask": 0,
+      "planned": 96
+    },
+    "w0_pos1": {
+      "active": 32,
+      "common": 2,
+      "delivered": 29,
+      "failed_null": 1,
+      "missing": 3,
+      "neither": 2,
+      "off_mask": 0,
+      "planned": 32
+    },
+    "w0_pos2": {
+      "active": 256,
+      "common": 6,
+      "delivered": 248,
+      "failed_null": 4,
+      "missing": 8,
+      "neither": 4,
+      "off_mask": 0,
+      "planned": 256
+    },
+    "w0_pos3": {
+      "active": 192,
+      "common": 8,
+      "delivered": 182,
+      "failed_null": 5,
+      "missing": 10,
+      "neither": 5,
+      "off_mask": 0,
+      "planned": 192
+    },
+    "w0_pos4": {
+      "active": 160,
+      "common": 9,
+      "delivered": 148,
+      "failed_null": 3,
+      "missing": 12,
+      "neither": 9,
+      "off_mask": 0,
+      "planned": 160
+    },
+    "w0_pos5": {
+      "active": 32,
+      "common": 0,
+      "delivered": 32,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 32
+    },
+    "w1_pos0": {
+      "active": 155,
+      "common": 11,
+      "delivered": 142,
+      "failed_null": 7,
+      "missing": 13,
+      "neither": 6,
+      "off_mask": 5,
+      "planned": 160
+    },
+    "w1_pos1": {
+      "active": 155,
+      "common": 0,
+      "delivered": 155,
+      "missing": 0,
+      "off_mask": 5,
+      "planned": 160
+    },
+    "w1_pos2": {
+      "active": 256,
+      "common": 11,
+      "delivered": 244,
+      "missing": 12,
+      "neither": 12,
+      "off_mask": 0,
+      "planned": 256
+    },
+    "w1_pos3": {
+      "active": 256,
+      "common": 0,
+      "delivered": 255,
+      "failed_null": 1,
+      "missing": 1,
+      "off_mask": 0,
+      "planned": 256
+    },
+    "w1_pos4": {
+      "active": 95,
+      "common": 0,
+      "delivered": 92,
+      "failed_null": 2,
+      "missing": 3,
+      "neither": 1,
+      "off_mask": 1,
+      "planned": 96
+    },
+    "w1_pos5": {
+      "active": 95,
+      "common": 2,
+      "delivered": 92,
+      "failed_null": 3,
+      "missing": 3,
+      "off_mask": 1,
+      "planned": 96
+    },
+    "wave_0": {
+      "active": 768,
+      "admitted": 512,
+      "common": 27,
+      "delivered": 730,
+      "failed_null": 16,
+      "latest_upper_ms": 254.046,
+      "max_owners": 16,
+      "max_selected_on_board": 4,
+      "missing": 38,
+      "neither": 22,
+      "not_verified": 50,
+      "off_mask": 0,
+      "other_mask": 0,
+      "planned": 768,
+      "timely": 462,
+      "unassembled": 50,
+      "verified": 462
+    },
+    "wave_1": {
+      "active": 1012,
+      "admitted": 800,
+      "common": 24,
+      "delivered": 980,
+      "failed_null": 13,
+      "latest_upper_ms": 657.824,
+      "max_owners": 16,
+      "max_selected_on_board": 6,
+      "missing": 32,
+      "neither": 19,
+      "not_verified": 111,
+      "off_mask": 12,
+      "other_mask": 8,
+      "planned": 1024,
+      "rejected": 8,
+      "timely": 689,
+      "unassembled": 103,
+      "verified": 689
+    }
+  }
+}

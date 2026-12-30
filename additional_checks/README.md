@@ -4,18 +4,20 @@ These files accompany *Proof Sharing and Receipt Admission for Duty-Cycled IoT D
 
 ## Start here
 
-Use Python 3.12 with assertions enabled. This first check needs only the standard library and these extracted files. It verifies every item listed in SHA256SUMS, recomputes the permutation statistics, and checks the reported totals against the tables and certificates. It also reconstructs grouped radio outcomes, paired intervals, local deadline checks and missing reports. The main 24-block test and the later diagnostic have different logging and remain separate.
+Use Python 3.12 with assertions enabled. This first check needs only the standard library and these extracted files. It verifies every item listed in SHA256SUMS, recomputes the permutation statistics, and checks the reported totals against the tables and certificates. It also reconstructs grouped radio outcomes, paired intervals, local deadline checks and missing reports. For ID 1 the 24-block and eight-block series have distinct logging. Both are reported separately and pooled for a delivery sensitivity calculation. ID 41 has its own 16 blocks and four separate commissioning episodes.
 
 ~~~sh
 python -B check.py
 ~~~
 
-For the following optional rebuilds, set REPO to the local directory containing archives/ and verify.py in the public repository. Keep its ZIP volumes compressed. Running check.py with --repo REPO repeats the device record joins, notice protection analysis and timing sweep. To rerun the enumeration and independent comparisons too, build three programs in the current directory with C++17.
+For the following optional rebuilds, set REPO to the local directory containing archives/ and verify.py in the public repository. Keep its ZIP volumes compressed. Running check.py with --repo REPO repeats the device record joins, notice protection analysis and timing sweep. To rerun the enumeration and independent comparisons too, build five programs in the current directory with C++17.
 
 ~~~sh
 c++ -std=c++17 -O3 experiments/capacity.cpp -o capacity
 c++ -std=c++17 -O3 experiments/feedback.cpp -o feedback
 c++ -std=c++17 -O3 experiments/star.cpp -o star
+c++ -std=c++17 -O3 typed_star/enumerate.cpp -o enumerate
+c++ -std=c++17 -O3 onair/planner.cpp -o planner
 python -B check.py --repo REPO --bin-dir .
 ~~~
 
@@ -25,9 +27,11 @@ A Visual Studio x64 developer prompt accepts these equivalent compiler commands.
 cl /nologo /O2 /EHsc /std:c++17 experiments\capacity.cpp
 cl /nologo /O2 /EHsc /std:c++17 experiments\feedback.cpp
 cl /nologo /O2 /EHsc /std:c++17 experiments\star.cpp
+cl /nologo /O2 /EHsc /std:c++17 typed_star\enumerate.cpp
+cl /nologo /O2 /EHsc /std:c++17 onair\planner.cpp
 ~~~
 
-For the optional packet checks use the Python packages in Archive 9. The tested versions were opentimestamps 0.4.5, python-bitcoinlib 0.12.2 and pycryptodomex 3.24.0. No radio, private logs, device keys or blockchain connection are required. The following command includes all previous checks plus the full-context ID 1 software and radio replays and native packet comparisons for the notice and timing experiments.
+For the optional packet checks use the Python packages in Archive 9. The tested versions were opentimestamps 0.4.5, python-bitcoinlib 0.12.2 and pycryptodomex 3.24.0. No radio, private logs, device keys or blockchain connection are required. The following command includes all previous checks plus live-plan reconstruction for the recorded ID 41 profiles, full-context ID 1 and ID 41 software and radio replays and native packet comparisons for the notice and timing experiments.
 
 ~~~sh
 python -B check.py --repo REPO --bin-dir . --native
@@ -45,6 +49,10 @@ For a fast check of the combined copy schedules, run `python -B protection/repla
 | VII-A6, S8-C | experiments/feedback.csv | Largest new service under each limit on individual reports |
 | VII-F, S8-C | experiments/grouped_id1.json | Individual verification from a shared class stream in software |
 | VIII-A, S20-I | experiments/star.csv, star_certificates.json, benchmark_star.csv | A pair of policies for each three-group input |
+| VIII-A, S20-I | [typed_star](typed_star/README_DP.md) | O and OM, including 12 infeasible settings and 204 independently checked optima |
+| S17-I | [protection_audit](protection_audit/README.md) | Exact burst probabilities, shared-position comparisons and the 39 incomplete notices |
+| S23-F, S24-E | [pooled](pooled/README.md) | All 32 matched ID 1 blocks, with joint and stratified resampling |
+| VII-F, S23-G, Table IX(d) | [onair](onair/README.md) | 64 ID 41 episodes in matched blocks, with four separate commissioning runs |
 | VII-F, S23-F, Table IX(b) | radio/episodes.jsonl, by_episode.csv, comparison.json | One experiment per format within each of 24 matched blocks. See [radio/README.md](radio/README.md) for timestamps, frame fields and counting rules. |
 | VII-F, S23-F | [id1](id1/README.md) | Local deadlines, missing positions and the separate diagnostic with controller reports |
 | VII-F, S23-E, S24, S25 | [loss_audit](loss_audit/README.md) | Receiver and wave indicators for the swaps, equal-load tests, AP schedules and fixed groups |
@@ -82,4 +90,4 @@ python -B experiments/benchmark_star.py --binary ./star --output local_times.csv
 
 ### Interpreting failures
 
-The 199 evaluable swaps used provisioned roots. Missing fragments are observations from those records. The alternative layouts for notice protection and the timing sweep instead replay complete plans on stored checkpoints in software. A higher number of timely individual receipts can coexist with fewer episodes meeting every deadline. Keep the marginal, all-receipt and acknowledgment denominators separate.
+The 199 evaluable swaps used provisioned roots. Missing fragments are observations from those records. The alternative layouts for both-wave protection and the timing sweep use full plans on stored checkpoints in software. The ID 41 board test compares protection of all three old frames against plain AP without copies. The comparison with old private copies alone belongs to the software replay. A higher number of timely individual receipts can coexist with fewer episodes meeting every deadline. Keep the marginal, all-receipt and acknowledgment denominators separate.

@@ -151,6 +151,7 @@ def rerun(args):
     run('loss_audit/check.py','--repo',repo)
     run('numerics/check.py','--repo',repo)
     run('protection/replay.py','--repo',repo)
+    run('protection_audit/audit.py','--repo',repo)
     run('logs/check_notices.py','--repo',repo)
     run('logs/notice_replay.py','--repo',repo)
     run('timing/timing_sweep.py','--repo',repo)
@@ -162,10 +163,14 @@ def rerun(args):
         run('experiments/crosscheck.py','--repo',repo)
         run('experiments/star.py','--binary',exe('star'))
         run('experiments/verify_star.py')
+        run('typed_star/solve.py','--binary',exe('enumerate'))
+        if args.native:
+            run('onair/plan.py','--repo',repo,'--binary',exe('planner'))
     if args.native:
         run('experiments/grouped_id1.py','--repo',repo,'--check')
         run('radio/replay.py','--repo',repo)
         run('id1/validate.py','--repo',repo)
+        run('onair/replay41.py','--repo',repo)
         run('protection/replay.py','--repo',repo,'--native','--jobs','2')
         run('logs/notice_replay.py','--repo',repo,'--native')
         run('timing/verify_native.py','--repo',repo)
@@ -186,8 +191,12 @@ if __name__=='__main__':
     plans()
     network()
     subprocess.run([sys.executable,'-B',str(ROOT/'radio/summary.py')],check=True)
-    for name in ('loss_audit/check.py','numerics/check.py','id1/positions.py','id1/validate.py'):
+    for name in ('loss_audit/check.py','numerics/check.py','id1/positions.py','id1/validate.py',
+                 'typed_star/solve.py','typed_star/verify_dp.py','onair/results41.py'):
         subprocess.run([sys.executable,'-B',str(ROOT/name)],check=True)
+    pooled=json.loads(subprocess.check_output([sys.executable,'-B',str(ROOT/'pooled/check.py')]))
+    assert pooled==data('pooled/results.json')
+    print('Verified ID 1 results and paired 32-block intervals.')
     if args.repo:
         rerun(args)
     print('All requested checks passed.')
