@@ -52,7 +52,7 @@ For a fast check of the combined copy schedules, run `python -B protection/repla
 | VIII-A, S20-I | [typed_star](typed_star/README_DP.md) | O and OM, including 12 infeasible settings and 204 independently checked optima |
 | S17-I | [protection_audit](protection_audit/README.md) | Exact burst probabilities, shared-position comparisons and the 39 incomplete notices |
 | S23-F, S24-E | [pooled](pooled/README.md) | All 32 matched ID 1 blocks, with joint and stratified resampling |
-| VII-F, S23-G, Table IX(d) | [onair](onair/README.md) | 64 ID 41 episodes in matched blocks, with four separate commissioning runs |
+| VII-F, S23-G, Table IX(d) | [onair](onair/README.md) | 64 formal episodes and four commissioning runs. The [secondary checks](onair/paired_service.py) separate recipients, old obligations, private fragments and filler costs |
 | VII-F, S23-F, Table IX(b) | radio/episodes.jsonl, by_episode.csv, comparison.json | One experiment per format within each of 24 matched blocks. See [radio/README.md](radio/README.md) for timestamps, frame fields and counting rules. |
 | VII-F, S23-F | [id1](id1/README.md) | Local deadlines, missing positions and the separate diagnostic with controller reports |
 | VII-F, S23-E, S24, S25 | [loss_audit](loss_audit/README.md) | Receiver and wave indicators for the swaps, equal-load tests, AP schedules and fixed groups |

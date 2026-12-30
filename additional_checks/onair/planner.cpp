@@ -55,7 +55,7 @@ Set prune(Set& v) {
 int pop(unsigned x) {int q=0;for(;x;x&=x-1)++q;return q;}
 // One deterministic witness per retained state. Hash and parity types
 // remain distinct. Empty and singleton cohorts use the "S" ordinary role.
-// A single active group could serve at most seven (< all reported optima).
+// At N=32, A=135, B=235, one active group can serve at most eight (Section S7-D).
 Set tree(const char* z,int n,int start,char x,char y) {
     if(n==1) {
         unsigned bit=1u<<start;

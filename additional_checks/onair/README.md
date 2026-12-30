@@ -40,3 +40,11 @@ The gateway is distinct from receiver roles 0 through 3 (C, E, F, G). Timestamps
 At 235 body bytes the unprotected AP old frames take 163, 251 and 163 application bytes including the frame headers. PR sends 181, 233 and 181 twice. This adds 613 application bytes. With the 16-byte fragment wrapper it adds 645 bytes on nonempty data packets, or 635 counting the two five-byte padding packets displaced by PR. The control position and next wave are unchanged. The comparison in Section S17-I uses a different baseline that already repeats private frames.
 
 The radio comparison uses a stored order R. The separately generated 2,048 orders establish how often the same admission counts occur. These are delivery and computation observations without current measurements.
+
+## Recipient and obligation checks
+
+Run `python -B paired_service.py` in this folder. The top-level additional checks also run it. The script uses the released events and profile assignments. It matches transmitted and received bytes at each position, identifies the owners of verified receipts, and checks the recomputed totals against [paired_service.json](paired_service.json).
+
+The primary comparisons in [the design](protocol.md) are unchanged. The following breakdowns are post hoc. All 16 blocks enter the old-obligation calculation. An episode contributes its new verifications when all eight old obligations verified, and zero otherwise. This scoring rule leaves all on-board verdicts intact. An owner belongs to the common set when both OM and AP admitted that owner. For a mover, seeing one private fragment, receiving both, and receiving all required data are distinct outcomes. The paired intervals use 100,000 whole-block resamples with seed 61041.
+
+The ID 41 solver reads the input of the archived simulation and may select a different tied optimum. The on-air masks and expected frame digests are fixed by profile. To inspect the radio outcomes use the witness in this directory. The ID 1 packet-duration sensitivity counts five additional bytes for each transmitted filler. Fixed listening uses the same time in either calculation.

@@ -192,7 +192,7 @@ if __name__=='__main__':
     network()
     subprocess.run([sys.executable,'-B',str(ROOT/'radio/summary.py')],check=True)
     for name in ('loss_audit/check.py','numerics/check.py','id1/positions.py','id1/validate.py',
-                 'typed_star/solve.py','typed_star/verify_dp.py','onair/results41.py'):
+                 'typed_star/solve.py','typed_star/verify_dp.py','onair/results41.py','onair/paired_service.py'):
         subprocess.run([sys.executable,'-B',str(ROOT/name)],check=True)
     pooled=json.loads(subprocess.check_output([sys.executable,'-B',str(ROOT/'pooled/check.py')]))
     assert pooled==data('pooled/results.json')

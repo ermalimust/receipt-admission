@@ -1,0 +1,96 @@
+{
+  "ID41": {
+    "movers": {
+      "scheduled": 128,
+      "valid_notice": 122,
+      "any_private": 122,
+      "both_private": 114,
+      "all_data": 109,
+      "tail_only": 7
+    },
+    "second_copy_dependence": {
+      "private": 7,
+      "receiver_episodes": 4,
+      "shared": 4
+    },
+    "common_and_extra": {
+      "AP": 174,
+      "OM": 147,
+      "extra_AP": 30
+    },
+    "same_radio_common": {
+      "AP": 159,
+      "OM": 136
+    },
+    "all_old_episodes": {
+      "O": 14,
+      "OM": 13,
+      "AP": 10,
+      "PR": 16
+    },
+    "verified_new": {
+      "O": 146,
+      "OM": 147,
+      "AP": 204,
+      "PR": 192
+    },
+    "verified_both": {
+      "O": 267,
+      "OM": 259,
+      "AP": 305,
+      "PR": 320
+    },
+    "new_with_all_old": {
+      "O": 132,
+      "OM": 121,
+      "AP": 124,
+      "PR": 192
+    },
+    "paired_mean_and_95_percent_interval": {
+      "AP_minus_OM_common": [
+        1.6875,
+        -0.375,
+        3.6875
+      ],
+      "PR_minus_AP_combined": [
+        0.9375,
+        -1.3125,
+        3.1875
+      ],
+      "PR_minus_AP_new_with_all_old": [
+        4.25,
+        1.375,
+        7.375
+      ]
+    }
+  },
+  "ID1": {
+    "movers": {
+      "scheduled": 192,
+      "valid_notice": 174,
+      "any_private": 174,
+      "both_private": 168,
+      "all_data": 163,
+      "tail_only": 4
+    },
+    "packet_time_model": {
+      "OM": {
+        "filler_count": 16,
+        "base_uJ_per_success": 68.44283870967743,
+        "with_filler_uJ_per_success": 68.7291182795699
+      },
+      "AP": {
+        "filler_count": 16,
+        "base_uJ_per_success": 60.19579184952978,
+        "with_filler_uJ_per_success": 60.44617429467085
+      },
+      "O": {
+        "filler_count": 32,
+        "base_uJ_per_success": 72.23687191011237,
+        "with_filler_uJ_per_success": 72.83516404494384
+      },
+      "AP_reduction_vs_O_percent_base_uJ_per_success": 16.668883552385616,
+      "AP_reduction_vs_O_percent_with_filler_uJ_per_success": 17.009627029367593
+    }
+  }
+}
