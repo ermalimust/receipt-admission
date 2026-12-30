@@ -134,7 +134,7 @@ def times(a):
             return x
         u=filt('uniform',1);base=filt('ap',1)
         s23.append([n,int(round(float(u[0]['next_allowance_ms']))),'%.2f'%float(base[0]['next_allowance_ms'])]+[service(p,'migrate_q') for p in (u,base,filt('ap',2))])
-    print('VI, S21, S22, S23: 252 executions, 126 planner pairs, 80 allowance records.')
+    print('VII, S21, S22, S23: 252 executions, 126 planner pairs, 80 allowance records.')
     return vi,s21,s22,s23
 def dynamic(a,b):
     rows=a.rows('dynamic/metrics/episodes.csv');cuts=a.rows('dynamic/metrics/certificate_latencies.csv')
@@ -199,7 +199,7 @@ def calculate():
     for a in z.values():a.inventory()
     out={}
     out['S10']=trials(z[1])
-    out['VI'],out['S21'],out['S22'],out['S23']=times(z[3])
+    out['VII'],out['S21'],out['S22'],out['S23']=times(z[3])
     out['S11'],out['S12']=dynamic(z[4],z[5])
     out['timing_controls']=timing_control(z[7])
     extra(z)

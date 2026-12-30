@@ -2,9 +2,19 @@
 
 This repository contains de-identified evidence for receipt admission under fixed blockchain commitments and duty-cycled listening schedules. It covers all ten numbered evidence archives, plus the charge, scheduling and radio checks. The files support two distinct questions. How many requests fit the reserved frames? How many receipts did the receivers actually verify?
 
+## Radio logs and robustness checks
+
+The [additional checks](additional_checks/README.md) include the 2,048 [record orders](additional_checks/experiments/orders.csv), [per-order results](additional_checks/experiments/service.csv), [ID 1 receiver events](additional_checks/radio/README.md), and the [separate receiver diagnostic](additional_checks/id1/README.md). They also cover [missing inputs by board and position](additional_checks/loss_audit/README.md), [protection in both waves](additional_checks/protection/README.md), and the [reply budget and conditional energy model](additional_checks/numerics/README.md). The original evidence volumes are unchanged.
+
+With Python 3.12, the following command checks the extra data offline. It reads the local files, leaving hardware and network connections unused.
+
+~~~sh
+python -B additional_checks/check.py
+~~~
+
 ## Start here
 
-Download the repository as a ZIP and extract the outer ZIP, or clone it. Keep the numbered archive files compressed. The full download is about 358 MB in decimal units. Use Python 3.10 or later from this directory. The first command uses the standard library only and requires no network or boards.
+Download the repository as a ZIP and extract the outer ZIP, or clone it. Keep the numbered archive files compressed. The full download is about 365 MB in decimal units. Use Python 3.10 or later from this directory. The first command uses the standard library only and requires no network or boards.
 
 ~~~sh
 python -B verify.py
@@ -25,12 +35,13 @@ See [the archive index](ARCHIVES.md) for paths and [the machine-readable manifes
 
 | Result | Public evidence | What to check |
 |---|---|---|
-| Main Table VI | 03, performance/metrics/all_runs.csv | Six native cases, three repeats and two engines. Use the median of the three paired time ratios for speedup. |
+| Main Table VII | 03, performance/metrics/all_runs.csv | Six native cases, three repeats and two engines. Use the median of the three paired time ratios for speedup. |
 | Table S10 | 01, two_board | Pair 288 receiver decisions with final gateway replies, check 684 fragments and use the 36 positive trials for timing. |
 | Table S11 | 04, dynamic/metrics | Eight episodes and 66 completed jobs. Latency starts with each job. |
 | Table S12 | 05, dynamic/metrics | Eight boundary episodes with a 12 s candidate cutoff. Keep both zero-admission conditions. |
-| Tables S21 and S22 | 03, performance | Six native stage rows and 18 controlled profiles. Across the two studies the 252 executions form 126 matched pairs, including the runs in Table VI. |
+| Tables S21 and S22 | 03, performance | Six native stage rows and 18 controlled profiles. Across the two studies the 252 executions form 126 matched pairs, including the runs in Table VII. |
 | Table S23 | 03, timing/metrics/all_cases.csv | Six native and ten synthetic conditions under five allowance settings. The table reports synthetic cases. |
+| Table IX(b), Section S23-F | additional_checks/radio and additional_checks/id1 | Reconstruct each wave by radio. The diagnostic, main trial and commissioning series remain separate. |
 | Additional Benchmark Records H5 | 01, planning_phase/outputs/formal_v1 | 108 runs, 432 budget observations and 767 candidates. |
 | Section S17 | 07, inputs/seed_metrics.csv | Compare four inputs on 300 common seeds. The 10,800 nominal comparisons share inputs and seeds. |
 | Sections S23–S25 | 06, 09, 10 and companion folders | Distinguish verified receipts, acknowledgments, measured one-board charge and modeled cost per admission. |

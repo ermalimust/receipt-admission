@@ -1,0 +1,85 @@
+# Additional checks for receipt admission
+
+These files accompany *Proof Sharing and Receipt Admission for Duty-Cycled IoT Devices Under Fixed Blockchain Commitments*. They are distributed both as a self-contained set of extra checks and in [the public repository](https://github.com/ermalimust/receipt-admission). The ten numbered archives are unchanged from the [first release](https://github.com/ermalimust/receipt-admission/tree/805593d3a1a0d6ad407ada7ace8140ea3a8ed7f7). Paths below start in the directory containing check.py.
+
+## Start here
+
+Use Python 3.12 with assertions enabled. This first check needs only the standard library and these extracted files. It verifies every item listed in SHA256SUMS, recomputes the permutation statistics, and checks the reported totals against the tables and certificates. It also reconstructs grouped radio outcomes, paired intervals, local deadline checks and missing reports. The main 24-block test and the later diagnostic have different logging and remain separate.
+
+~~~sh
+python -B check.py
+~~~
+
+For the following optional rebuilds, set REPO to the local directory containing archives/ and verify.py in the public repository. Keep its ZIP volumes compressed. Running check.py with --repo REPO repeats the device record joins, notice protection analysis and timing sweep. To rerun the enumeration and independent comparisons too, build three programs in the current directory with C++17.
+
+~~~sh
+c++ -std=c++17 -O3 experiments/capacity.cpp -o capacity
+c++ -std=c++17 -O3 experiments/feedback.cpp -o feedback
+c++ -std=c++17 -O3 experiments/star.cpp -o star
+python -B check.py --repo REPO --bin-dir .
+~~~
+
+A Visual Studio x64 developer prompt accepts these equivalent compiler commands.
+
+~~~text
+cl /nologo /O2 /EHsc /std:c++17 experiments\capacity.cpp
+cl /nologo /O2 /EHsc /std:c++17 experiments\feedback.cpp
+cl /nologo /O2 /EHsc /std:c++17 experiments\star.cpp
+~~~
+
+For the optional packet checks use the Python packages in Archive 9. The tested versions were opentimestamps 0.4.5, python-bitcoinlib 0.12.2 and pycryptodomex 3.24.0. No radio, private logs, device keys or blockchain connection are required. The following command includes all previous checks plus the full-context ID 1 software and radio replays and native packet comparisons for the notice and timing experiments.
+
+~~~sh
+python -B check.py --repo REPO --bin-dir . --native
+~~~
+
+If the tools are installed elsewhere, pass their common directory to --bin-dir. The scripts compare generated output with the attached records. For independent checks see logs/README.md and timing/README.md. These files describe the channel assumptions, timing grid and denominators.
+
+For a fast check of the combined copy schedules, run `python -B protection/replay.py --repo REPO`. This is also included in `check.py --repo REPO`. The optional `--native` workflow compares 36,000 replays from five layouts against the original decoder and validates the radio evidence with the archived local fixtures.
+
+## Which files support each result?
+
+| Paper | Evidence | Unit |
+|---|---|---|
+| VII-A3, S9-A | experiments/orders.csv, service.csv, distribution.csv | The same permutation across formats and settings |
+| VII-A6, S8-C | experiments/feedback.csv | Largest new service under each limit on individual reports |
+| VII-F, S8-C | experiments/grouped_id1.json | Individual verification from a shared class stream in software |
+| VIII-A, S20-I | experiments/star.csv, star_certificates.json, benchmark_star.csv | A pair of policies for each three-group input |
+| VII-F, S23-F, Table IX(b) | radio/episodes.jsonl, by_episode.csv, comparison.json | One experiment per format within each of 24 matched blocks. See [radio/README.md](radio/README.md) for timestamps, frame fields and counting rules. |
+| VII-F, S23-F | [id1](id1/README.md) | Local deadlines, missing positions and the separate diagnostic with controller reports |
+| VII-F, S23-E, S24, S25 | [loss_audit](loss_audit/README.md) | Receiver and wave indicators for the swaps, equal-load tests, AP schedules and fixed groups |
+| VII-G2, S9-A, S22, S24-E | [numerics](numerics/README.md) | Reply-slot budget, common orders, grouped outcomes and radio-energy projections |
+| VII-D, S17-I | [protection](protection/README.md) | Paired protection strategies across both waves |
+| VII-F, S23-E | logs/check_notices.json | One physical receiver in one evaluated swap |
+| VII-D, S17-I | logs/notice_replay.json | Four workloads for each of 300 common seeds |
+| VII-D, S17-J, Fig. S3 | timing/timing_sweep.csv and timing_sweep.pdf | Common-seed timing and loss sensitivity |
+
+### Paired orders
+
+The first Python shuffle with seed 20261113 reproduces J in Fig. 5. The next 2,048 are distinct. Entry i in a row of orders.csv assigns owner i to its next leaf. M is 16 or 32. P repeats 0011, H separates halves and S repeats 0001. M = 32 uses P. A is the context length in bytes, B the body budget in bytes. Eight old receipts remain due. The old labels follow the same pattern over the first eight owners. Policy keep fixes labels and allow permits up to eight moves including retention.
+
+Each service.csv row reports the largest new service for ordinary (O), ordinary/mixed (OM) and all-parity (AP). A value of -1 marks an infeasible earlier wave. A value of zero means the earlier wave fits. The solver optimizes admission without a separate byte cap on the sum over frames. Per-frame limits apply. distribution.csv includes every feasible comparison. A gap is AP minus the reference on that draw. The 5th, 50th and 95th percentiles use nearest ranks. sum_reference and sum_AP are totals. gap_counts records exact multiplicities. Fixed-input gains in main Table V retain their original denominators.
+
+permutations.py checks all 588 fixed-order entries in Archive 9, then compares the new output. crosscheck.py compares 1,824 further entries with the archived Python solver, the first twelve shuffles at 201, 217 and 235 bytes plus shuffles 2 and 9 at 450 bytes. The 131,072 rows share the same orders and must not be pooled as independent draws.
+
+### Feedback and owner verification
+
+feedback.cpp visits 3^16 assignments including deferral, checks old and new frame packing and records maxima through sixteen changes. In this case all owners are eligible to retain their labels. Limits beyond eight only relax a packing constraint. The radio profile reserves eight individual responses.
+
+grouped_id1.py uses the public owner inputs, selected plans and native verifier in Archives 1 and 9. The two digits of each class give its old and new labels. The check reconstructs each owner's proof from its two received frames and own record, tests missing inputs and an incorrect record, and counts confirmations separately. Removing gateway confirmations leaves the published plan in force. These are software outcomes with logical acknowledgments. They provide no measurement of a physical radio, simultaneous replies or actual processing delays.
+
+### Three-group AP star
+
+P, B and R denote prefix, bit reversal and the original fixed permutation. Initial groups repeat 001122 (pairs), 012 (cyclic) or 000112 (skew). The order of the twelve owners is fixed in each run. Each admitted owner takes one of three labels. A hyphen in assignment means deferred. Requiring all three groups to receive new service sets require_all to 1. Results maximize q and then minimize application bytes across the two waves. total_bytes includes 20 uploads of 85 bytes, frame bodies and envelopes, and 46 bytes per mover. The common notice costs zero for retention or min(65, 61 + changes) bytes otherwise.
+
+star.cpp visits 4^12 choices per order. star.py checks concrete placements. verify_star.py independently solves by merging demand sets up the tree and tries every shared context prefix. The two methods agree on service and minimum bytes for the 108 settings. This calculation uses a nine-position, 550-ms event. The four-receiver ring in S25 has fixed subscriptions and a different calendar.
+
+To measure the complete enumeration again, run the command below with star.exe on Windows or ./star on a Unix-like platform. Choose a new output filename. The timed command includes program startup, the three orders, packing, comparison with the certificates and process exit. It excludes the independent tree solver. Reported peak working sets are separate process high-water marks. On platforms other than Windows those fields remain empty. The published batch was measured serially on Windows 11, Core i7-12700H, Python 3.12.14, x64 MSVC 14.44 with /O2. Timings vary between runs.
+
+~~~sh
+python -B experiments/benchmark_star.py --binary ./star --output local_times.csv
+~~~
+
+### Interpreting failures
+
+The 199 evaluable swaps used provisioned roots. Missing fragments are observations from those records. The alternative layouts for notice protection and the timing sweep instead replay complete plans on stored checkpoints in software. A higher number of timely individual receipts can coexist with fewer episodes meeting every deadline. Keep the marginal, all-receipt and acknowledgment denominators separate.

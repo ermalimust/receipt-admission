@@ -1,0 +1,28 @@
+{
+  "gateway_placement": "suspended",
+  "receivers": [
+    {
+      "id": 0,
+      "distance_cm": 40,
+      "placement": "desktop"
+    },
+    {
+      "id": 1,
+      "distance_cm": 10,
+      "placement": "suspended"
+    },
+    {
+      "id": 2,
+      "distance_cm": 20,
+      "placement": "suspended"
+    },
+    {
+      "id": 3,
+      "distance_cm": 50,
+      "placement": "suspended"
+    }
+  ],
+  "power": "USB only",
+  "obstruction": "unreported",
+  "source": "Operator-reported distances in centimetres. Positions held fixed."
+}

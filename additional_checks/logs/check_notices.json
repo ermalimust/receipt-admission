@@ -1,0 +1,133 @@
+{
+  "board_observations": {
+    "counts": {
+      "confirmed": 727,
+      "new": 718,
+      "notices": 757,
+      "observations": 796,
+      "old": 733,
+      "queued": 743,
+      "requests": 757,
+      "triggers": 781
+    },
+    "missing_inputs": {
+      "after_request_both": 3,
+      "after_request_private_only": 5,
+      "after_request_shared_only": 31,
+      "gap": 22,
+      "position_2": 19,
+      "position_3": 20,
+      "rx_failed": 17
+    },
+    "no_request": {
+      "episodes": 18,
+      "multiple": 11,
+      "next_old_private": 35,
+      "next_shared": 33,
+      "old_private": 38,
+      "trigger": 38
+    },
+    "paths": {
+      "confirmed": {
+        "new": 690,
+        "old": 704,
+        "receivers": 727,
+        "trigger": 727
+      },
+      "missing_notice": {
+        "new": 0,
+        "old": 0,
+        "receivers": 39,
+        "trigger": 38
+      },
+      "missing_trigger": {
+        "new": 14,
+        "old": 14,
+        "receivers": 14,
+        "trigger": 0
+      },
+      "queued_unconfirmed": {
+        "new": 14,
+        "old": 15,
+        "receivers": 16,
+        "trigger": 16
+      }
+    },
+    "setup": {
+      "complete": {
+        "AP": 77,
+        "O": 70
+      },
+      "complete_without_recovery": {
+        "AP": 45,
+        "O": 40
+      },
+      "flagged_episodes": 43,
+      "pairs": 99,
+      "pairs_with_recovery": 39,
+      "pairs_without_recovery": 60,
+      "recoveries": 50
+    },
+    "subsets": {
+      "AP": {
+        "missing_new": 38,
+        "n": 396,
+        "no_request": 19
+      },
+      "O": {
+        "missing_new": 40,
+        "n": 400,
+        "no_request": 20
+      },
+      "pairs_without_recovery": {
+        "missing_new": 56,
+        "n": 480,
+        "no_request": 31
+      }
+    }
+  },
+  "software_faults": {
+    "ack_loss": {
+      "confirmed": 5,
+      "device_2_ack": "ERASED",
+      "install_us": 375000,
+      "next_completed": 14,
+      "old_completed": 8
+    },
+    "late_ack": {
+      "confirmed": 5,
+      "device_2_ack": "PROCESSING_LATE",
+      "install_us": 375000,
+      "next_completed": 14,
+      "old_completed": 8
+    },
+    "late_controller": {
+      "confirmed": 6,
+      "device_2_ack": "CONFIRMED",
+      "install_us": 400001,
+      "next_completed": 13,
+      "old_completed": 8
+    },
+    "late_verification": {
+      "confirmed": 6,
+      "device_2_ack": "CONFIRMED",
+      "install_us": 375000,
+      "next_completed": 14,
+      "old_completed": 7
+    },
+    "notice_loss": {
+      "confirmed": 5,
+      "device_2_ack": "NO_NOTICE",
+      "install_us": null,
+      "next_completed": 13,
+      "old_completed": 7
+    },
+    "trigger_loss": {
+      "confirmed": 5,
+      "device_2_ack": "TRIGGER_NOT_RECEIVED",
+      "install_us": 375000,
+      "next_completed": 14,
+      "old_completed": 8
+    }
+  }
+}

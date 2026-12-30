@@ -1,0 +1,363 @@
+{
+  "commissioning": [
+    {
+      "ack_due": 4,
+      "block": 1,
+      "complete": 0,
+      "errors": 0,
+      "index": 1,
+      "installed": 2,
+      "logical_acks": 4,
+      "mode": "O",
+      "new_private": 2,
+      "next": 10,
+      "next_due": 10,
+      "old": 4,
+      "old_due": 8,
+      "responses": 2,
+      "restored": 2,
+      "rotation": 0,
+      "stage": "smoke",
+      "valid_notices": 4
+    },
+    {
+      "ack_due": 4,
+      "block": 1,
+      "complete": 1,
+      "errors": 0,
+      "index": 2,
+      "installed": 2,
+      "logical_acks": 2,
+      "mode": "OM",
+      "new_private": 2,
+      "next": 12,
+      "next_due": 12,
+      "old": 8,
+      "old_due": 8,
+      "responses": 1,
+      "restored": 2,
+      "rotation": 0,
+      "stage": "smoke",
+      "valid_notices": 4
+    },
+    {
+      "ack_due": 6,
+      "block": 1,
+      "complete": 1,
+      "errors": 0,
+      "index": 3,
+      "installed": 2,
+      "logical_acks": 6,
+      "mode": "AP",
+      "new_private": 2,
+      "next": 14,
+      "next_due": 14,
+      "old": 8,
+      "old_due": 8,
+      "responses": 2,
+      "restored": 2,
+      "rotation": 0,
+      "stage": "smoke",
+      "valid_notices": 4
+    }
+  ],
+  "contrasts": {
+    "AP-O": {
+      "deltas": [
+        4,
+        -2,
+        4,
+        4,
+        4,
+        0,
+        8,
+        4,
+        4,
+        2,
+        4,
+        0,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        0,
+        6,
+        6,
+        8
+      ],
+      "hi": 4.583333333333333,
+      "lo": 2.75,
+      "mean": 3.6666666666666665,
+      "wins_ties_losses": [
+        20,
+        3,
+        1
+      ]
+    },
+    "AP-OM": {
+      "deltas": [
+        2,
+        -6,
+        2,
+        2,
+        2,
+        -2,
+        6,
+        2,
+        2,
+        0,
+        6,
+        6,
+        12,
+        6,
+        2,
+        2,
+        10,
+        2,
+        2,
+        0,
+        -6,
+        4,
+        4,
+        4
+      ],
+      "hi": 4.25,
+      "lo": 1.0833333333333333,
+      "mean": 2.6666666666666665,
+      "wins_ties_losses": [
+        19,
+        2,
+        3
+      ]
+    },
+    "OM-O": {
+      "deltas": [
+        2,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        -2,
+        -6,
+        -8,
+        -2,
+        2,
+        2,
+        -6,
+        2,
+        2,
+        4,
+        6,
+        2,
+        2,
+        4
+      ],
+      "hi": 2.25,
+      "lo": -0.4166666666666667,
+      "mean": 1.0,
+      "wins_ties_losses": [
+        19,
+        0,
+        5
+      ]
+    }
+  },
+  "coverage": {
+    "AP": {
+      "ack_due": 144,
+      "ack_records": 136,
+      "next_due": 336,
+      "next_mean": 12.75,
+      "old_due": 192,
+      "rssi_median": -58,
+      "total_mean": 20.083333333333332
+    },
+    "O": {
+      "ack_due": 96,
+      "ack_records": 84,
+      "next_due": 240,
+      "next_mean": 9.083333333333334,
+      "old_due": 192,
+      "rssi_median": -57,
+      "total_mean": 16.25
+    },
+    "OM": {
+      "ack_due": 96,
+      "ack_records": 78,
+      "next_due": 288,
+      "next_mean": 10.083333333333334,
+      "old_due": 192,
+      "rssi_median": -58.0,
+      "total_mean": 17.083333333333332
+    }
+  },
+  "formal": {
+    "AP": {
+      "ack_all_incomplete": 5,
+      "ack_missing_complete": 1,
+      "ack_queued": 45,
+      "ack_received": 45,
+      "all_next": 18,
+      "all_old": 20,
+      "attempts": 488,
+      "both": 17,
+      "change_due": 48,
+      "complete_ack_set": 21,
+      "groups_with_misses": 12,
+      "install_requested": 46,
+      "installed": 46,
+      "missing_new": 30,
+      "missing_old": 16,
+      "missing_shared_0": 12,
+      "missing_shared_1": 20,
+      "mover_missed_notice": 2,
+      "new": 306,
+      "new_misses_after_missing_notice": 6,
+      "new_misses_without_request": 6,
+      "new_private": 46,
+      "notice_ok": 90,
+      "occupied_groups": 144,
+      "old": 176,
+      "partially_successful_groups": 0,
+      "rejected": 6,
+      "restore": 46,
+      "runs": 24
+    },
+    "O": {
+      "ack_all_incomplete": 3,
+      "ack_missing_complete": 0,
+      "ack_queued": 42,
+      "ack_received": 42,
+      "all_next": 17,
+      "all_old": 20,
+      "attempts": 396,
+      "both": 16,
+      "change_due": 48,
+      "complete_ack_set": 19,
+      "groups_with_misses": 18,
+      "install_requested": 43,
+      "installed": 43,
+      "missing_new": 22,
+      "missing_old": 20,
+      "missing_shared_0": 14,
+      "missing_shared_1": 8,
+      "mover_missed_notice": 5,
+      "new": 218,
+      "new_misses_after_missing_notice": 10,
+      "new_misses_without_request": 10,
+      "new_private": 43,
+      "notice_ok": 88,
+      "occupied_groups": 168,
+      "old": 172,
+      "partially_successful_groups": 0,
+      "rejected": 6,
+      "restore": 43,
+      "runs": 24
+    },
+    "OM": {
+      "ack_all_incomplete": 6,
+      "ack_missing_complete": 2,
+      "ack_queued": 40,
+      "ack_received": 39,
+      "all_next": 14,
+      "all_old": 18,
+      "attempts": 418,
+      "both": 13,
+      "change_due": 48,
+      "complete_ack_set": 17,
+      "groups_with_misses": 27,
+      "install_requested": 42,
+      "installed": 42,
+      "missing_new": 46,
+      "missing_old": 24,
+      "missing_shared_0": 20,
+      "missing_shared_1": 20,
+      "mover_missed_notice": 6,
+      "new": 242,
+      "new_misses_after_missing_notice": 12,
+      "new_misses_without_request": 12,
+      "new_private": 42,
+      "notice_ok": 86,
+      "occupied_groups": 168,
+      "old": 168,
+      "partially_successful_groups": 0,
+      "rejected": 8,
+      "restore": 42,
+      "runs": 24
+    }
+  },
+  "replay_times": {
+    "AP": [
+      {
+        "checks": 176,
+        "max_batch_us": 3204.3457,
+        "median_us": 732.4219
+      },
+      {
+        "checks": 312,
+        "max_batch_us": 3997.8027,
+        "median_us": 915.5273
+      }
+    ],
+    "O": [
+      {
+        "checks": 172,
+        "max_batch_us": 3875.7324,
+        "median_us": 915.5273
+      },
+      {
+        "checks": 224,
+        "max_batch_us": 5035.4004,
+        "median_us": 1190.1855
+      }
+    ],
+    "OM": [
+      {
+        "checks": 168,
+        "max_batch_us": 3204.3457,
+        "median_us": 732.4219
+      },
+      {
+        "checks": 250,
+        "max_batch_us": 3997.8027,
+        "median_us": 946.0449
+      }
+    ]
+  },
+  "setup_sensitivity": {
+    "blocks_omitted": [
+      4,
+      8,
+      13,
+      20,
+      24
+    ],
+    "blocks_remaining": 19,
+    "mean_differences": {
+      "AP-O": 3.3684210526315788,
+      "AP-OM": 2.3157894736842106
+    },
+    "next_counts": {
+      "AP": 240,
+      "O": 176,
+      "OM": 196
+    },
+    "pre_service_retries": [
+      10,
+      11,
+      23,
+      38,
+      58,
+      71
+    ]
+  }
+}

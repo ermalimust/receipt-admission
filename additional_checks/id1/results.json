@@ -1,0 +1,1951 @@
+{
+  "diagnostic_formal": {
+    "AP": {
+      "active": 218,
+      "admitted": 176,
+      "common": 0,
+      "delivered": 212,
+      "failed_null": 1,
+      "latest_upper_ms": 655.181,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "missing": 6,
+      "neither": 5,
+      "not_verified": 20,
+      "off_mask": 6,
+      "other_mask": 10,
+      "planned": 224,
+      "rejected": 2,
+      "timely": 156,
+      "unassembled": 18,
+      "verified": 156
+    },
+    "AP_C": {
+      "admitted": 44,
+      "latest_upper_ms": 655.12,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "not_verified": 10,
+      "other_mask": 6,
+      "rejected": 2,
+      "timely": 34,
+      "unassembled": 8,
+      "verified": 34
+    },
+    "AP_E": {
+      "admitted": 44,
+      "latest_upper_ms": 655.181,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "timely": 44,
+      "verified": 44
+    },
+    "AP_F": {
+      "admitted": 44,
+      "latest_upper_ms": 655.059,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "not_verified": 10,
+      "other_mask": 4,
+      "timely": 34,
+      "unassembled": 10,
+      "verified": 34
+    },
+    "AP_G": {
+      "admitted": 44,
+      "latest_upper_ms": 655.09,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "timely": 44,
+      "verified": 44
+    },
+    "C_pos0": {
+      "active": 23,
+      "common": 0,
+      "delivered": 23,
+      "missing": 0,
+      "off_mask": 1,
+      "planned": 24
+    },
+    "C_pos1": {
+      "active": 13,
+      "common": 0,
+      "delivered": 13,
+      "missing": 0,
+      "off_mask": 1,
+      "planned": 14
+    },
+    "C_pos2": {
+      "active": 48,
+      "common": 0,
+      "delivered": 46,
+      "missing": 2,
+      "neither": 2,
+      "off_mask": 0,
+      "planned": 48
+    },
+    "C_pos3": {
+      "active": 40,
+      "common": 1,
+      "delivered": 38,
+      "failed_null": 1,
+      "missing": 2,
+      "neither": 1,
+      "off_mask": 0,
+      "planned": 40
+    },
+    "C_pos4": {
+      "active": 23,
+      "common": 0,
+      "delivered": 23,
+      "missing": 0,
+      "off_mask": 1,
+      "planned": 24
+    },
+    "C_pos5": {
+      "active": 9,
+      "common": 0,
+      "delivered": 9,
+      "missing": 0,
+      "off_mask": 1,
+      "planned": 10
+    },
+    "E_pos0": {
+      "active": 24,
+      "common": 0,
+      "delivered": 24,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 24
+    },
+    "E_pos1": {
+      "active": 14,
+      "common": 0,
+      "delivered": 14,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 14
+    },
+    "E_pos2": {
+      "active": 48,
+      "common": 0,
+      "delivered": 48,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 48
+    },
+    "E_pos3": {
+      "active": 40,
+      "common": 1,
+      "delivered": 39,
+      "failed_null": 1,
+      "missing": 1,
+      "off_mask": 0,
+      "planned": 40
+    },
+    "E_pos4": {
+      "active": 24,
+      "common": 0,
+      "delivered": 24,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 24
+    },
+    "E_pos5": {
+      "active": 10,
+      "common": 0,
+      "delivered": 10,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 10
+    },
+    "F_pos0": {
+      "active": 22,
+      "common": 0,
+      "delivered": 22,
+      "missing": 0,
+      "off_mask": 2,
+      "planned": 24
+    },
+    "F_pos1": {
+      "active": 12,
+      "common": 0,
+      "delivered": 12,
+      "missing": 0,
+      "off_mask": 2,
+      "planned": 14
+    },
+    "F_pos2": {
+      "active": 48,
+      "common": 0,
+      "delivered": 47,
+      "missing": 1,
+      "neither": 1,
+      "off_mask": 0,
+      "planned": 48
+    },
+    "F_pos3": {
+      "active": 40,
+      "common": 1,
+      "delivered": 38,
+      "failed_null": 1,
+      "missing": 2,
+      "neither": 1,
+      "off_mask": 0,
+      "planned": 40
+    },
+    "F_pos4": {
+      "active": 24,
+      "common": 0,
+      "delivered": 24,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 24
+    },
+    "F_pos5": {
+      "active": 10,
+      "common": 0,
+      "delivered": 9,
+      "failed_null": 1,
+      "missing": 1,
+      "off_mask": 0,
+      "planned": 10
+    },
+    "G_pos0": {
+      "active": 23,
+      "common": 0,
+      "delivered": 23,
+      "missing": 0,
+      "off_mask": 1,
+      "planned": 24
+    },
+    "G_pos1": {
+      "active": 13,
+      "common": 0,
+      "delivered": 13,
+      "missing": 0,
+      "off_mask": 1,
+      "planned": 14
+    },
+    "G_pos2": {
+      "active": 48,
+      "common": 0,
+      "delivered": 48,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 48
+    },
+    "G_pos3": {
+      "active": 40,
+      "common": 1,
+      "delivered": 39,
+      "failed_null": 1,
+      "missing": 1,
+      "off_mask": 0,
+      "planned": 40
+    },
+    "G_pos4": {
+      "active": 24,
+      "common": 0,
+      "delivered": 24,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 24
+    },
+    "G_pos5": {
+      "active": 10,
+      "common": 0,
+      "delivered": 10,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 10
+    },
+    "O": {
+      "active": 192,
+      "admitted": 144,
+      "common": 0,
+      "delivered": 192,
+      "latest_upper_ms": 652.673,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 192,
+      "timely": 144,
+      "verified": 144
+    },
+    "OM": {
+      "active": 220,
+      "admitted": 160,
+      "common": 4,
+      "delivered": 216,
+      "failed_null": 4,
+      "latest_upper_ms": 655.151,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 4,
+      "not_verified": 12,
+      "off_mask": 4,
+      "other_mask": 4,
+      "planned": 224,
+      "rejected": 4,
+      "timely": 148,
+      "unassembled": 8,
+      "verified": 148
+    },
+    "OM_C": {
+      "admitted": 40,
+      "latest_upper_ms": 655.059,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "timely": 40,
+      "verified": 40
+    },
+    "OM_E": {
+      "admitted": 40,
+      "latest_upper_ms": 655.151,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "not_verified": 4,
+      "other_mask": 0,
+      "timely": 36,
+      "unassembled": 4,
+      "verified": 36
+    },
+    "OM_F": {
+      "admitted": 40,
+      "latest_upper_ms": 655.059,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "not_verified": 4,
+      "other_mask": 2,
+      "rejected": 2,
+      "timely": 36,
+      "unassembled": 2,
+      "verified": 36
+    },
+    "OM_G": {
+      "admitted": 40,
+      "latest_upper_ms": 655.12,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "not_verified": 4,
+      "other_mask": 2,
+      "rejected": 2,
+      "timely": 36,
+      "unassembled": 2,
+      "verified": 36
+    },
+    "O_C": {
+      "admitted": 36,
+      "latest_upper_ms": 652.575,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "timely": 36,
+      "verified": 36
+    },
+    "O_E": {
+      "admitted": 36,
+      "latest_upper_ms": 652.673,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "timely": 36,
+      "verified": 36
+    },
+    "O_F": {
+      "admitted": 36,
+      "latest_upper_ms": 652.551,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "timely": 36,
+      "verified": 36
+    },
+    "O_G": {
+      "admitted": 36,
+      "latest_upper_ms": 652.551,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "timely": 36,
+      "verified": 36
+    },
+    "all": {
+      "active": 630,
+      "admitted": 480,
+      "common": 4,
+      "delivered": 620,
+      "failed_null": 5,
+      "latest_upper_ms": 655.181,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 10,
+      "neither": 5,
+      "not_verified": 32,
+      "off_mask": 10,
+      "other_mask": 14,
+      "planned": 640,
+      "rejected": 6,
+      "timely": 448,
+      "unassembled": 26,
+      "verified": 448
+    },
+    "board_C": {
+      "active": 156,
+      "admitted": 120,
+      "common": 1,
+      "delivered": 152,
+      "failed_null": 1,
+      "latest_upper_ms": 655.12,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 4,
+      "neither": 3,
+      "not_verified": 10,
+      "off_mask": 4,
+      "other_mask": 6,
+      "planned": 160,
+      "received_median_dBm": -61.0,
+      "rejected": 2,
+      "timely": 110,
+      "unassembled": 8,
+      "verified": 110
+    },
+    "board_E": {
+      "active": 160,
+      "admitted": 120,
+      "common": 1,
+      "delivered": 159,
+      "failed_null": 1,
+      "latest_upper_ms": 655.181,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 1,
+      "not_verified": 4,
+      "off_mask": 0,
+      "other_mask": 0,
+      "planned": 160,
+      "received_median_dBm": -52,
+      "timely": 116,
+      "unassembled": 4,
+      "verified": 116
+    },
+    "board_F": {
+      "active": 156,
+      "admitted": 120,
+      "common": 1,
+      "delivered": 152,
+      "failed_null": 2,
+      "latest_upper_ms": 655.059,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 4,
+      "neither": 2,
+      "not_verified": 14,
+      "off_mask": 4,
+      "other_mask": 6,
+      "planned": 160,
+      "received_median_dBm": -62.0,
+      "rejected": 2,
+      "timely": 106,
+      "unassembled": 12,
+      "verified": 106
+    },
+    "board_G": {
+      "active": 158,
+      "admitted": 120,
+      "common": 1,
+      "delivered": 157,
+      "failed_null": 1,
+      "latest_upper_ms": 655.12,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 1,
+      "not_verified": 4,
+      "off_mask": 2,
+      "other_mask": 2,
+      "planned": 160,
+      "received_median_dBm": -63,
+      "rejected": 2,
+      "timely": 116,
+      "unassembled": 2,
+      "verified": 116
+    },
+    "changes": {
+      "installed": 43,
+      "n": 48,
+      "private_seen": 43,
+      "requested": 43,
+      "trigger": 46,
+      "valid": 43
+    },
+    "due_300": {
+      "admitted": 96,
+      "latest_upper_ms": 154.29,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "not_verified": 4,
+      "other_mask": 0,
+      "timely": 92,
+      "unassembled": 4,
+      "verified": 92
+    },
+    "due_400": {
+      "admitted": 96,
+      "latest_upper_ms": 205.078,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "not_verified": 12,
+      "other_mask": 0,
+      "timely": 84,
+      "unassembled": 12,
+      "verified": 84
+    },
+    "due_800": {
+      "admitted": 288,
+      "latest_upper_ms": 655.181,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "not_verified": 16,
+      "other_mask": 14,
+      "rejected": 6,
+      "timely": 272,
+      "unassembled": 10,
+      "verified": 272
+    },
+    "events": {
+      "affected": 7,
+      "multiple": 1
+    },
+    "pos_0": {
+      "active": 92,
+      "common": 0,
+      "delivered": 92,
+      "missing": 0,
+      "off_mask": 4,
+      "planned": 96
+    },
+    "pos_1": {
+      "active": 52,
+      "common": 0,
+      "delivered": 52,
+      "missing": 0,
+      "off_mask": 4,
+      "planned": 56
+    },
+    "pos_2": {
+      "active": 192,
+      "common": 0,
+      "delivered": 189,
+      "missing": 3,
+      "neither": 3,
+      "off_mask": 0,
+      "planned": 192
+    },
+    "pos_3": {
+      "active": 160,
+      "common": 4,
+      "delivered": 154,
+      "failed_null": 4,
+      "missing": 6,
+      "neither": 2,
+      "off_mask": 0,
+      "planned": 160
+    },
+    "pos_4": {
+      "active": 95,
+      "common": 0,
+      "delivered": 95,
+      "missing": 0,
+      "off_mask": 1,
+      "planned": 96
+    },
+    "pos_5": {
+      "active": 39,
+      "common": 0,
+      "delivered": 38,
+      "failed_null": 1,
+      "missing": 1,
+      "off_mask": 1,
+      "planned": 40
+    },
+    "triggers": {
+      "lost": 3,
+      "n": 192
+    },
+    "w0_pos0": {
+      "active": 40,
+      "common": 0,
+      "delivered": 40,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 40
+    },
+    "w0_pos2": {
+      "active": 96,
+      "common": 0,
+      "delivered": 94,
+      "missing": 2,
+      "neither": 2,
+      "off_mask": 0,
+      "planned": 96
+    },
+    "w0_pos3": {
+      "active": 64,
+      "common": 4,
+      "delivered": 58,
+      "failed_null": 4,
+      "missing": 6,
+      "neither": 2,
+      "off_mask": 0,
+      "planned": 64
+    },
+    "w0_pos4": {
+      "active": 56,
+      "common": 0,
+      "delivered": 56,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 56
+    },
+    "w1_pos0": {
+      "active": 52,
+      "common": 0,
+      "delivered": 52,
+      "missing": 0,
+      "off_mask": 4,
+      "planned": 56
+    },
+    "w1_pos1": {
+      "active": 52,
+      "common": 0,
+      "delivered": 52,
+      "missing": 0,
+      "off_mask": 4,
+      "planned": 56
+    },
+    "w1_pos2": {
+      "active": 96,
+      "common": 0,
+      "delivered": 95,
+      "missing": 1,
+      "neither": 1,
+      "off_mask": 0,
+      "planned": 96
+    },
+    "w1_pos3": {
+      "active": 96,
+      "common": 0,
+      "delivered": 96,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 96
+    },
+    "w1_pos4": {
+      "active": 39,
+      "common": 0,
+      "delivered": 39,
+      "missing": 0,
+      "off_mask": 1,
+      "planned": 40
+    },
+    "w1_pos5": {
+      "active": 39,
+      "common": 0,
+      "delivered": 38,
+      "failed_null": 1,
+      "missing": 1,
+      "off_mask": 1,
+      "planned": 40
+    },
+    "wave_0": {
+      "active": 256,
+      "admitted": 192,
+      "common": 4,
+      "delivered": 248,
+      "failed_null": 4,
+      "latest_upper_ms": 205.078,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 8,
+      "neither": 4,
+      "not_verified": 16,
+      "off_mask": 0,
+      "other_mask": 0,
+      "planned": 256,
+      "timely": 176,
+      "unassembled": 16,
+      "verified": 176
+    },
+    "wave_1": {
+      "active": 374,
+      "admitted": 288,
+      "common": 0,
+      "delivered": 372,
+      "failed_null": 1,
+      "latest_upper_ms": 655.181,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 2,
+      "neither": 1,
+      "not_verified": 16,
+      "off_mask": 10,
+      "other_mask": 14,
+      "planned": 384,
+      "rejected": 6,
+      "timely": 272,
+      "unassembled": 10,
+      "verified": 272
+    }
+  },
+  "diagnostic_smoke": {
+    "AP": {
+      "active": 28,
+      "admitted": 22,
+      "common": 0,
+      "delivered": 28,
+      "latest_upper_ms": 655.059,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 28,
+      "timely": 22,
+      "verified": 22
+    },
+    "AP_C": {
+      "admitted": 8,
+      "latest_upper_ms": 554.62,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "timely": 8,
+      "verified": 8
+    },
+    "AP_E": {
+      "admitted": 2,
+      "latest_upper_ms": 652.734,
+      "max_owners": 2,
+      "max_selected_on_board": 2,
+      "timely": 2,
+      "verified": 2
+    },
+    "AP_F": {
+      "admitted": 8,
+      "latest_upper_ms": 555.175,
+      "max_owners": 4,
+      "max_selected_on_board": 4,
+      "timely": 8,
+      "verified": 8
+    },
+    "AP_G": {
+      "admitted": 4,
+      "latest_upper_ms": 655.059,
+      "max_owners": 4,
+      "max_selected_on_board": 4,
+      "timely": 4,
+      "verified": 4
+    },
+    "C_pos0": {
+      "active": 6,
+      "common": 0,
+      "delivered": 6,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 6
+    },
+    "C_pos1": {
+      "active": 3,
+      "common": 0,
+      "delivered": 3,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 3
+    },
+    "C_pos2": {
+      "active": 6,
+      "common": 0,
+      "delivered": 6,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 6
+    },
+    "C_pos3": {
+      "active": 5,
+      "common": 0,
+      "delivered": 5,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 5
+    },
+    "E_pos0": {
+      "active": 3,
+      "common": 0,
+      "delivered": 3,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 3
+    },
+    "E_pos1": {
+      "active": 1,
+      "common": 0,
+      "delivered": 1,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 1
+    },
+    "E_pos2": {
+      "active": 6,
+      "common": 0,
+      "delivered": 6,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 6
+    },
+    "E_pos3": {
+      "active": 5,
+      "common": 0,
+      "delivered": 5,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 5
+    },
+    "E_pos4": {
+      "active": 3,
+      "common": 0,
+      "delivered": 3,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 3
+    },
+    "E_pos5": {
+      "active": 2,
+      "common": 0,
+      "delivered": 2,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 2
+    },
+    "F_pos0": {
+      "active": 3,
+      "common": 0,
+      "delivered": 3,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 3
+    },
+    "F_pos1": {
+      "active": 3,
+      "common": 0,
+      "delivered": 3,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 3
+    },
+    "F_pos2": {
+      "active": 6,
+      "common": 0,
+      "delivered": 6,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 6
+    },
+    "F_pos3": {
+      "active": 5,
+      "common": 0,
+      "delivered": 5,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 5
+    },
+    "F_pos4": {
+      "active": 3,
+      "common": 0,
+      "delivered": 3,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 3
+    },
+    "G_pos2": {
+      "active": 6,
+      "common": 0,
+      "delivered": 6,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 6
+    },
+    "G_pos3": {
+      "active": 5,
+      "common": 0,
+      "delivered": 5,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 5
+    },
+    "G_pos4": {
+      "active": 6,
+      "common": 0,
+      "delivered": 6,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 6
+    },
+    "G_pos5": {
+      "active": 3,
+      "common": 0,
+      "delivered": 3,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 3
+    },
+    "O": {
+      "active": 24,
+      "admitted": 18,
+      "common": 0,
+      "delivered": 24,
+      "latest_upper_ms": 652.612,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 24,
+      "timely": 18,
+      "verified": 18
+    },
+    "OM": {
+      "active": 28,
+      "admitted": 20,
+      "common": 0,
+      "delivered": 28,
+      "latest_upper_ms": 655.09,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 28,
+      "timely": 20,
+      "verified": 20
+    },
+    "OM_C": {
+      "admitted": 8,
+      "latest_upper_ms": 554.528,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "timely": 8,
+      "verified": 8
+    },
+    "OM_E": {
+      "admitted": 4,
+      "latest_upper_ms": 553.283,
+      "max_owners": 2,
+      "max_selected_on_board": 2,
+      "timely": 4,
+      "verified": 4
+    },
+    "OM_F": {
+      "admitted": 4,
+      "latest_upper_ms": 553.253,
+      "max_owners": 2,
+      "max_selected_on_board": 2,
+      "timely": 4,
+      "verified": 4
+    },
+    "OM_G": {
+      "admitted": 4,
+      "latest_upper_ms": 655.09,
+      "max_owners": 4,
+      "max_selected_on_board": 4,
+      "timely": 4,
+      "verified": 4
+    },
+    "O_C": {
+      "admitted": 8,
+      "latest_upper_ms": 555.352,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "timely": 8,
+      "verified": 8
+    },
+    "O_E": {
+      "admitted": 2,
+      "latest_upper_ms": 652.612,
+      "max_owners": 2,
+      "max_selected_on_board": 2,
+      "timely": 2,
+      "verified": 2
+    },
+    "O_F": {
+      "admitted": 4,
+      "latest_upper_ms": 552.996,
+      "max_owners": 2,
+      "max_selected_on_board": 2,
+      "timely": 4,
+      "verified": 4
+    },
+    "O_G": {
+      "admitted": 4,
+      "latest_upper_ms": 652.514,
+      "max_owners": 6,
+      "max_selected_on_board": 2,
+      "timely": 4,
+      "verified": 4
+    },
+    "all": {
+      "active": 80,
+      "admitted": 60,
+      "common": 0,
+      "delivered": 80,
+      "latest_upper_ms": 655.09,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 80,
+      "timely": 60,
+      "verified": 60
+    },
+    "board_C": {
+      "active": 20,
+      "admitted": 24,
+      "common": 0,
+      "delivered": 20,
+      "latest_upper_ms": 555.352,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 20,
+      "received_median_dBm": -57.0,
+      "timely": 24,
+      "verified": 24
+    },
+    "board_E": {
+      "active": 20,
+      "admitted": 8,
+      "common": 0,
+      "delivered": 20,
+      "latest_upper_ms": 652.734,
+      "max_owners": 2,
+      "max_selected_on_board": 2,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 20,
+      "received_median_dBm": -55.0,
+      "timely": 8,
+      "verified": 8
+    },
+    "board_F": {
+      "active": 20,
+      "admitted": 16,
+      "common": 0,
+      "delivered": 20,
+      "latest_upper_ms": 555.175,
+      "max_owners": 4,
+      "max_selected_on_board": 4,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 20,
+      "received_median_dBm": -59.5,
+      "timely": 16,
+      "verified": 16
+    },
+    "board_G": {
+      "active": 20,
+      "admitted": 12,
+      "common": 0,
+      "delivered": 20,
+      "latest_upper_ms": 655.09,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 20,
+      "received_median_dBm": -62.0,
+      "timely": 12,
+      "verified": 12
+    },
+    "changes": {
+      "installed": 6,
+      "n": 6,
+      "private_seen": 6,
+      "requested": 6,
+      "trigger": 6,
+      "valid": 6
+    },
+    "due_300": {
+      "admitted": 12,
+      "latest_upper_ms": 154.29,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "timely": 12,
+      "verified": 12
+    },
+    "due_400": {
+      "admitted": 12,
+      "latest_upper_ms": 204.986,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "timely": 12,
+      "verified": 12
+    },
+    "due_800": {
+      "admitted": 36,
+      "latest_upper_ms": 655.09,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "timely": 36,
+      "verified": 36
+    },
+    "events": {
+      "affected": 0,
+      "multiple": 0
+    },
+    "pos_0": {
+      "active": 12,
+      "common": 0,
+      "delivered": 12,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 12
+    },
+    "pos_1": {
+      "active": 7,
+      "common": 0,
+      "delivered": 7,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 7
+    },
+    "pos_2": {
+      "active": 24,
+      "common": 0,
+      "delivered": 24,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 24
+    },
+    "pos_3": {
+      "active": 20,
+      "common": 0,
+      "delivered": 20,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 20
+    },
+    "pos_4": {
+      "active": 12,
+      "common": 0,
+      "delivered": 12,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 12
+    },
+    "pos_5": {
+      "active": 5,
+      "common": 0,
+      "delivered": 5,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 5
+    },
+    "triggers": {
+      "lost": 4,
+      "n": 24
+    },
+    "w0_pos0": {
+      "active": 5,
+      "common": 0,
+      "delivered": 5,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 5
+    },
+    "w0_pos2": {
+      "active": 12,
+      "common": 0,
+      "delivered": 12,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 12
+    },
+    "w0_pos3": {
+      "active": 8,
+      "common": 0,
+      "delivered": 8,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 8
+    },
+    "w0_pos4": {
+      "active": 7,
+      "common": 0,
+      "delivered": 7,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 7
+    },
+    "w1_pos0": {
+      "active": 7,
+      "common": 0,
+      "delivered": 7,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 7
+    },
+    "w1_pos1": {
+      "active": 7,
+      "common": 0,
+      "delivered": 7,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 7
+    },
+    "w1_pos2": {
+      "active": 12,
+      "common": 0,
+      "delivered": 12,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 12
+    },
+    "w1_pos3": {
+      "active": 12,
+      "common": 0,
+      "delivered": 12,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 12
+    },
+    "w1_pos4": {
+      "active": 5,
+      "common": 0,
+      "delivered": 5,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 5
+    },
+    "w1_pos5": {
+      "active": 5,
+      "common": 0,
+      "delivered": 5,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 5
+    },
+    "wave_0": {
+      "active": 32,
+      "admitted": 24,
+      "common": 0,
+      "delivered": 32,
+      "latest_upper_ms": 204.986,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 32,
+      "timely": 24,
+      "verified": 24
+    },
+    "wave_1": {
+      "active": 48,
+      "admitted": 36,
+      "common": 0,
+      "delivered": 48,
+      "latest_upper_ms": 655.09,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 0,
+      "off_mask": 0,
+      "planned": 48,
+      "timely": 36,
+      "verified": 36
+    }
+  },
+  "original": {
+    "AP": {
+      "active": 668,
+      "admitted": 528,
+      "common": 9,
+      "latest_upper_ms": 655.181,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "missing": 17,
+      "no_trace": 668,
+      "not_verified": 46,
+      "off_mask": 4,
+      "other_mask": 6,
+      "planned": 672,
+      "rejected": 6,
+      "timely": 482,
+      "unassembled": 40,
+      "verified": 482
+    },
+    "AP_C": {
+      "admitted": 132,
+      "latest_upper_ms": 655.09,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "not_verified": 14,
+      "other_mask": 6,
+      "rejected": 6,
+      "timely": 118,
+      "unassembled": 8,
+      "verified": 118
+    },
+    "AP_E": {
+      "admitted": 132,
+      "latest_upper_ms": 655.181,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "not_verified": 4,
+      "other_mask": 0,
+      "timely": 128,
+      "unassembled": 4,
+      "verified": 128
+    },
+    "AP_F": {
+      "admitted": 132,
+      "latest_upper_ms": 655.151,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "not_verified": 4,
+      "other_mask": 0,
+      "timely": 128,
+      "unassembled": 4,
+      "verified": 128
+    },
+    "AP_G": {
+      "admitted": 132,
+      "latest_upper_ms": 655.181,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "not_verified": 24,
+      "other_mask": 0,
+      "timely": 108,
+      "unassembled": 24,
+      "verified": 108
+    },
+    "C_pos0": {
+      "active": 70,
+      "common": 1,
+      "missing": 1,
+      "no_trace": 70,
+      "off_mask": 2,
+      "planned": 72
+    },
+    "C_pos1": {
+      "active": 40,
+      "common": 0,
+      "missing": 0,
+      "no_trace": 40,
+      "off_mask": 2,
+      "planned": 42
+    },
+    "C_pos2": {
+      "active": 144,
+      "common": 4,
+      "missing": 8,
+      "no_trace": 144,
+      "off_mask": 0,
+      "planned": 144
+    },
+    "C_pos3": {
+      "active": 120,
+      "common": 4,
+      "missing": 4,
+      "no_trace": 120,
+      "off_mask": 0,
+      "planned": 120
+    },
+    "C_pos4": {
+      "active": 71,
+      "common": 3,
+      "missing": 4,
+      "no_trace": 71,
+      "off_mask": 1,
+      "planned": 72
+    },
+    "C_pos5": {
+      "active": 29,
+      "common": 0,
+      "missing": 0,
+      "no_trace": 29,
+      "off_mask": 1,
+      "planned": 30
+    },
+    "E_pos0": {
+      "active": 71,
+      "common": 1,
+      "missing": 1,
+      "no_trace": 71,
+      "off_mask": 1,
+      "planned": 72
+    },
+    "E_pos1": {
+      "active": 41,
+      "common": 1,
+      "missing": 1,
+      "no_trace": 41,
+      "off_mask": 1,
+      "planned": 42
+    },
+    "E_pos2": {
+      "active": 144,
+      "common": 0,
+      "missing": 0,
+      "no_trace": 144,
+      "off_mask": 0,
+      "planned": 144
+    },
+    "E_pos3": {
+      "active": 120,
+      "common": 1,
+      "missing": 1,
+      "no_trace": 120,
+      "off_mask": 0,
+      "planned": 120
+    },
+    "E_pos4": {
+      "active": 72,
+      "common": 1,
+      "missing": 1,
+      "no_trace": 72,
+      "off_mask": 0,
+      "planned": 72
+    },
+    "E_pos5": {
+      "active": 30,
+      "common": 0,
+      "missing": 0,
+      "no_trace": 30,
+      "off_mask": 0,
+      "planned": 30
+    },
+    "F_pos0": {
+      "active": 70,
+      "common": 1,
+      "missing": 1,
+      "no_trace": 70,
+      "off_mask": 2,
+      "planned": 72
+    },
+    "F_pos1": {
+      "active": 40,
+      "common": 0,
+      "missing": 0,
+      "no_trace": 40,
+      "off_mask": 2,
+      "planned": 42
+    },
+    "F_pos2": {
+      "active": 144,
+      "common": 5,
+      "missing": 5,
+      "no_trace": 144,
+      "off_mask": 0,
+      "planned": 144
+    },
+    "F_pos3": {
+      "active": 120,
+      "common": 3,
+      "missing": 3,
+      "no_trace": 120,
+      "off_mask": 0,
+      "planned": 120
+    },
+    "F_pos4": {
+      "active": 71,
+      "common": 1,
+      "missing": 2,
+      "no_trace": 71,
+      "off_mask": 1,
+      "planned": 72
+    },
+    "F_pos5": {
+      "active": 29,
+      "common": 0,
+      "missing": 0,
+      "no_trace": 29,
+      "off_mask": 1,
+      "planned": 30
+    },
+    "G_pos0": {
+      "active": 67,
+      "common": 2,
+      "missing": 6,
+      "no_trace": 67,
+      "off_mask": 5,
+      "planned": 72
+    },
+    "G_pos1": {
+      "active": 37,
+      "common": 1,
+      "missing": 1,
+      "no_trace": 37,
+      "off_mask": 5,
+      "planned": 42
+    },
+    "G_pos2": {
+      "active": 144,
+      "common": 5,
+      "missing": 10,
+      "no_trace": 144,
+      "off_mask": 0,
+      "planned": 144
+    },
+    "G_pos3": {
+      "active": 120,
+      "common": 4,
+      "missing": 11,
+      "no_trace": 120,
+      "off_mask": 0,
+      "planned": 120
+    },
+    "G_pos4": {
+      "active": 71,
+      "common": 2,
+      "missing": 3,
+      "no_trace": 71,
+      "off_mask": 1,
+      "planned": 72
+    },
+    "G_pos5": {
+      "active": 29,
+      "common": 0,
+      "missing": 0,
+      "no_trace": 29,
+      "off_mask": 1,
+      "planned": 30
+    },
+    "O": {
+      "active": 566,
+      "admitted": 432,
+      "common": 12,
+      "latest_upper_ms": 652.642,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "missing": 20,
+      "no_trace": 566,
+      "not_verified": 42,
+      "off_mask": 10,
+      "other_mask": 10,
+      "planned": 576,
+      "rejected": 6,
+      "timely": 390,
+      "unassembled": 36,
+      "verified": 390
+    },
+    "OM": {
+      "active": 660,
+      "admitted": 480,
+      "common": 19,
+      "latest_upper_ms": 655.212,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 26,
+      "no_trace": 660,
+      "not_verified": 70,
+      "off_mask": 12,
+      "other_mask": 12,
+      "planned": 672,
+      "rejected": 8,
+      "timely": 410,
+      "unassembled": 62,
+      "verified": 410
+    },
+    "OM_C": {
+      "admitted": 120,
+      "latest_upper_ms": 655.12,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "not_verified": 14,
+      "other_mask": 2,
+      "timely": 106,
+      "unassembled": 14,
+      "verified": 106
+    },
+    "OM_E": {
+      "admitted": 120,
+      "latest_upper_ms": 655.212,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "not_verified": 8,
+      "other_mask": 2,
+      "rejected": 2,
+      "timely": 112,
+      "unassembled": 6,
+      "verified": 112
+    },
+    "OM_F": {
+      "admitted": 120,
+      "latest_upper_ms": 655.181,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "not_verified": 12,
+      "other_mask": 2,
+      "rejected": 2,
+      "timely": 108,
+      "unassembled": 10,
+      "verified": 108
+    },
+    "OM_G": {
+      "admitted": 120,
+      "latest_upper_ms": 655.212,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "not_verified": 36,
+      "other_mask": 6,
+      "rejected": 4,
+      "timely": 84,
+      "unassembled": 32,
+      "verified": 84
+    },
+    "O_C": {
+      "admitted": 108,
+      "latest_upper_ms": 652.581,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "not_verified": 10,
+      "other_mask": 0,
+      "timely": 98,
+      "unassembled": 10,
+      "verified": 98
+    },
+    "O_E": {
+      "admitted": 108,
+      "latest_upper_ms": 652.636,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "timely": 108,
+      "verified": 108
+    },
+    "O_F": {
+      "admitted": 108,
+      "latest_upper_ms": 652.642,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "not_verified": 10,
+      "other_mask": 4,
+      "rejected": 4,
+      "timely": 98,
+      "unassembled": 6,
+      "verified": 98
+    },
+    "O_G": {
+      "admitted": 108,
+      "latest_upper_ms": 652.642,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "not_verified": 22,
+      "other_mask": 6,
+      "rejected": 2,
+      "timely": 86,
+      "unassembled": 20,
+      "verified": 86
+    },
+    "all": {
+      "active": 1894,
+      "admitted": 1440,
+      "common": 40,
+      "latest_upper_ms": 655.212,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 63,
+      "no_trace": 1894,
+      "not_verified": 158,
+      "off_mask": 26,
+      "other_mask": 28,
+      "planned": 1920,
+      "rejected": 20,
+      "timely": 1282,
+      "unassembled": 138,
+      "verified": 1282
+    },
+    "board_C": {
+      "active": 474,
+      "admitted": 360,
+      "common": 12,
+      "latest_upper_ms": 655.12,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 17,
+      "no_trace": 474,
+      "not_verified": 38,
+      "off_mask": 6,
+      "other_mask": 8,
+      "planned": 480,
+      "received_median_dBm": -63,
+      "rejected": 6,
+      "timely": 322,
+      "unassembled": 32,
+      "verified": 322
+    },
+    "board_E": {
+      "active": 478,
+      "admitted": 360,
+      "common": 4,
+      "latest_upper_ms": 655.212,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 4,
+      "no_trace": 478,
+      "not_verified": 12,
+      "off_mask": 2,
+      "other_mask": 2,
+      "planned": 480,
+      "received_median_dBm": -49.0,
+      "rejected": 2,
+      "timely": 348,
+      "unassembled": 10,
+      "verified": 348
+    },
+    "board_F": {
+      "active": 474,
+      "admitted": 360,
+      "common": 10,
+      "latest_upper_ms": 655.181,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 11,
+      "no_trace": 474,
+      "not_verified": 26,
+      "off_mask": 6,
+      "other_mask": 6,
+      "planned": 480,
+      "received_median_dBm": -53,
+      "rejected": 6,
+      "timely": 334,
+      "unassembled": 20,
+      "verified": 334
+    },
+    "board_G": {
+      "active": 468,
+      "admitted": 360,
+      "common": 14,
+      "latest_upper_ms": 655.212,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 31,
+      "no_trace": 468,
+      "not_verified": 82,
+      "off_mask": 12,
+      "other_mask": 12,
+      "planned": 480,
+      "received_median_dBm": -69,
+      "rejected": 6,
+      "timely": 278,
+      "unassembled": 76,
+      "verified": 278
+    },
+    "changes": {
+      "installed": 131,
+      "n": 144,
+      "private_seen": 131,
+      "requested": 131,
+      "trigger": 139,
+      "valid": 131
+    },
+    "due_300": {
+      "admitted": 288,
+      "latest_upper_ms": 154.26,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "not_verified": 24,
+      "other_mask": 0,
+      "timely": 264,
+      "unassembled": 24,
+      "verified": 264
+    },
+    "due_400": {
+      "admitted": 288,
+      "latest_upper_ms": 205.047,
+      "max_owners": 6,
+      "max_selected_on_board": 4,
+      "not_verified": 36,
+      "other_mask": 0,
+      "timely": 252,
+      "unassembled": 36,
+      "verified": 252
+    },
+    "due_800": {
+      "admitted": 864,
+      "latest_upper_ms": 655.212,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "not_verified": 98,
+      "other_mask": 28,
+      "rejected": 20,
+      "timely": 766,
+      "unassembled": 78,
+      "verified": 766
+    },
+    "events": {
+      "affected": 38,
+      "multiple": 15
+    },
+    "pos_0": {
+      "active": 278,
+      "common": 5,
+      "missing": 9,
+      "no_trace": 278,
+      "off_mask": 10,
+      "planned": 288
+    },
+    "pos_1": {
+      "active": 158,
+      "common": 2,
+      "missing": 2,
+      "no_trace": 158,
+      "off_mask": 10,
+      "planned": 168
+    },
+    "pos_2": {
+      "active": 576,
+      "common": 14,
+      "missing": 23,
+      "no_trace": 576,
+      "off_mask": 0,
+      "planned": 576
+    },
+    "pos_3": {
+      "active": 480,
+      "common": 12,
+      "missing": 19,
+      "no_trace": 480,
+      "off_mask": 0,
+      "planned": 480
+    },
+    "pos_4": {
+      "active": 285,
+      "common": 7,
+      "missing": 10,
+      "no_trace": 285,
+      "off_mask": 3,
+      "planned": 288
+    },
+    "pos_5": {
+      "active": 117,
+      "common": 0,
+      "missing": 0,
+      "no_trace": 117,
+      "off_mask": 3,
+      "planned": 120
+    },
+    "triggers": {
+      "lost": 13,
+      "n": 576
+    },
+    "w0_pos0": {
+      "active": 120,
+      "common": 2,
+      "missing": 3,
+      "no_trace": 120,
+      "off_mask": 0,
+      "planned": 120
+    },
+    "w0_pos2": {
+      "active": 288,
+      "common": 9,
+      "missing": 14,
+      "no_trace": 288,
+      "off_mask": 0,
+      "planned": 288
+    },
+    "w0_pos3": {
+      "active": 192,
+      "common": 7,
+      "missing": 10,
+      "no_trace": 192,
+      "off_mask": 0,
+      "planned": 192
+    },
+    "w0_pos4": {
+      "active": 168,
+      "common": 5,
+      "missing": 6,
+      "no_trace": 168,
+      "off_mask": 0,
+      "planned": 168
+    },
+    "w1_pos0": {
+      "active": 158,
+      "common": 3,
+      "missing": 6,
+      "no_trace": 158,
+      "off_mask": 10,
+      "planned": 168
+    },
+    "w1_pos1": {
+      "active": 158,
+      "common": 2,
+      "missing": 2,
+      "no_trace": 158,
+      "off_mask": 10,
+      "planned": 168
+    },
+    "w1_pos2": {
+      "active": 288,
+      "common": 5,
+      "missing": 9,
+      "no_trace": 288,
+      "off_mask": 0,
+      "planned": 288
+    },
+    "w1_pos3": {
+      "active": 288,
+      "common": 5,
+      "missing": 9,
+      "no_trace": 288,
+      "off_mask": 0,
+      "planned": 288
+    },
+    "w1_pos4": {
+      "active": 117,
+      "common": 2,
+      "missing": 4,
+      "no_trace": 117,
+      "off_mask": 3,
+      "planned": 120
+    },
+    "w1_pos5": {
+      "active": 117,
+      "common": 0,
+      "missing": 0,
+      "no_trace": 117,
+      "off_mask": 3,
+      "planned": 120
+    },
+    "wave_0": {
+      "active": 768,
+      "admitted": 576,
+      "common": 23,
+      "latest_upper_ms": 205.047,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 33,
+      "no_trace": 768,
+      "not_verified": 60,
+      "off_mask": 0,
+      "other_mask": 0,
+      "planned": 768,
+      "timely": 516,
+      "unassembled": 60,
+      "verified": 516
+    },
+    "wave_1": {
+      "active": 1126,
+      "admitted": 864,
+      "common": 17,
+      "latest_upper_ms": 655.212,
+      "max_owners": 8,
+      "max_selected_on_board": 4,
+      "missing": 30,
+      "no_trace": 1126,
+      "not_verified": 98,
+      "off_mask": 26,
+      "other_mask": 28,
+      "planned": 1152,
+      "rejected": 20,
+      "timely": 766,
+      "unassembled": 78,
+      "verified": 766
+    }
+  }
+}

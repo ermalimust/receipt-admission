@@ -1,5 +1,7 @@
 # Archive index
 
+The [additional checks](additional_checks/README.md) supplement all ten archives. Their own checksum list and the root manifest cover the same copies of the receiver records, permutation data and robustness checks.
+
 The ten numbers are stable across the paper, supplement and public release. Volumes are separate ordinary ZIP files. Extract volumes with the same number into one folder if you need to inspect them. The root verification script reads ZIP entries directly. The checksums in index.json and SHA256SUMS cover this edition.
 
 | No. | Evidence | Files |

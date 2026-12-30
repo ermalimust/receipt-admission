@@ -1,0 +1,913 @@
+{
+  "p": 0.15,
+  "seeds": [
+    202611140000,
+    202611140299
+  ],
+  "per_channel": 1200,
+  "old_receipts": 9600,
+  "next_receipts": 16800,
+  "changes": 5100,
+  "plans": {
+    "1": {
+      "changed": 6,
+      "budgets": {
+        "original": {
+          "down": 1294,
+          "upload": 2040,
+          "carrier": 1660,
+          "old_slots": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "old_lengths": [
+            162,
+            251,
+            162
+          ]
+        },
+        "private": {
+          "down": 1618,
+          "upload": 2040,
+          "carrier": 2016,
+          "old_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_lengths": [
+            162,
+            251,
+            162
+          ]
+        },
+        "shift": {
+          "down": 1312,
+          "upload": 2040,
+          "carrier": 1662,
+          "old_slots": [
+            0,
+            2,
+            4
+          ],
+          "old_lengths": [
+            180,
+            233,
+            180
+          ]
+        },
+        "shared": {
+          "down": 1545,
+          "upload": 2040,
+          "carrier": 1911,
+          "old_slots": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "old_lengths": [
+            180,
+            233,
+            180
+          ]
+        },
+        "both": {
+          "down": 1905,
+          "upload": 2040,
+          "carrier": 2303,
+          "old_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_lengths": [
+            180,
+            233,
+            180
+          ]
+        }
+      }
+    },
+    "37": {
+      "changed": 6,
+      "budgets": {
+        "original": {
+          "down": 1300,
+          "upload": 3400,
+          "carrier": 1666,
+          "old_slots": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "old_lengths": [
+            165,
+            251,
+            165
+          ]
+        },
+        "private": {
+          "down": 1630,
+          "upload": 3400,
+          "carrier": 2028,
+          "old_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_lengths": [
+            165,
+            251,
+            165
+          ]
+        },
+        "shift": {
+          "down": 1318,
+          "upload": 3400,
+          "carrier": 1668,
+          "old_slots": [
+            0,
+            2,
+            4
+          ],
+          "old_lengths": [
+            183,
+            233,
+            183
+          ]
+        },
+        "shared": {
+          "down": 1551,
+          "upload": 3400,
+          "carrier": 1917,
+          "old_slots": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "old_lengths": [
+            183,
+            233,
+            183
+          ]
+        },
+        "both": {
+          "down": 1917,
+          "upload": 3400,
+          "carrier": 2315,
+          "old_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_lengths": [
+            183,
+            233,
+            183
+          ]
+        }
+      }
+    },
+    "39": {
+      "changed": 1,
+      "budgets": {
+        "original": {
+          "down": 1290,
+          "upload": 3400,
+          "carrier": 1656,
+          "old_slots": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "old_lengths": [
+            160,
+            251,
+            160
+          ]
+        },
+        "private": {
+          "down": 1610,
+          "upload": 3400,
+          "carrier": 2008,
+          "old_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_lengths": [
+            160,
+            251,
+            160
+          ]
+        },
+        "shift": {
+          "down": 1308,
+          "upload": 3400,
+          "carrier": 1658,
+          "old_slots": [
+            0,
+            2,
+            4
+          ],
+          "old_lengths": [
+            178,
+            233,
+            178
+          ]
+        },
+        "shared": {
+          "down": 1541,
+          "upload": 3400,
+          "carrier": 1907,
+          "old_slots": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "old_lengths": [
+            178,
+            233,
+            178
+          ]
+        },
+        "both": {
+          "down": 1897,
+          "upload": 3400,
+          "carrier": 2295,
+          "old_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_lengths": [
+            178,
+            233,
+            178
+          ]
+        }
+      }
+    },
+    "41": {
+      "changed": 4,
+      "budgets": {
+        "original": {
+          "down": 1296,
+          "upload": 3400,
+          "carrier": 1662,
+          "old_slots": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "old_lengths": [
+            163,
+            251,
+            163
+          ]
+        },
+        "private": {
+          "down": 1622,
+          "upload": 3400,
+          "carrier": 2020,
+          "old_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_lengths": [
+            163,
+            251,
+            163
+          ]
+        },
+        "shift": {
+          "down": 1314,
+          "upload": 3400,
+          "carrier": 1664,
+          "old_slots": [
+            0,
+            2,
+            4
+          ],
+          "old_lengths": [
+            181,
+            233,
+            181
+          ]
+        },
+        "shared": {
+          "down": 1547,
+          "upload": 3400,
+          "carrier": 1913,
+          "old_slots": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "old_lengths": [
+            181,
+            233,
+            181
+          ]
+        },
+        "both": {
+          "down": 1909,
+          "upload": 3400,
+          "carrier": 2307,
+          "old_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_lengths": [
+            181,
+            233,
+            181
+          ]
+        }
+      }
+    }
+  },
+  "results": {
+    "iid": {
+      "totals": {
+        "original": {
+          "old_completed": 5704,
+          "new_completed": 8139,
+          "all_promises_success": 0,
+          "notice_received": 3660,
+          "ack_attempted": 3114,
+          "ack_confirmed": 2660,
+          "total_application_bytes": 5369244,
+          "abstract_carrier_bytes": 2220522
+        },
+        "private": {
+          "old_completed": 6604,
+          "new_completed": 8139,
+          "all_promises_success": 0,
+          "notice_received": 3660,
+          "ack_attempted": 3114,
+          "ack_confirmed": 2660,
+          "total_application_bytes": 5759244,
+          "abstract_carrier_bytes": 2648922
+        },
+        "shift": {
+          "old_completed": 6776,
+          "new_completed": 8462,
+          "all_promises_success": 0,
+          "notice_received": 4325,
+          "ack_attempted": 3672,
+          "ack_confirmed": 3143,
+          "total_application_bytes": 5416512,
+          "abstract_carrier_bytes": 2263656
+        },
+        "shared": {
+          "old_completed": 7900,
+          "new_completed": 8774,
+          "all_promises_success": 0,
+          "notice_received": 4972,
+          "ack_attempted": 4234,
+          "ack_confirmed": 3604,
+          "total_application_bytes": 5721964,
+          "abstract_carrier_bytes": 2603482
+        },
+        "both": {
+          "old_completed": 9132,
+          "new_completed": 8774,
+          "all_promises_success": 0,
+          "notice_received": 4972,
+          "ack_attempted": 4234,
+          "ack_confirmed": 3604,
+          "total_application_bytes": 6155164,
+          "abstract_carrier_bytes": 3075082
+        }
+      },
+      "paired_per_episode_mean_lo_hi": {
+        "shared_minus_private": {
+          "old_completed": [
+            1.08,
+            0.906352,
+            1.253648
+          ],
+          "new_completed": [
+            0.529167,
+            0.476079,
+            0.582255
+          ],
+          "all_promises_success": [
+            0,
+            0.0,
+            0.0
+          ],
+          "notice_received": [
+            1.093333,
+            1.018678,
+            1.167988
+          ],
+          "ack_attempted": [
+            0.933333,
+            0.861334,
+            1.005332
+          ],
+          "ack_confirmed": [
+            0.786667,
+            0.718391,
+            0.854943
+          ],
+          "total_application_bytes": [
+            -31.066667,
+            -34.378627,
+            -27.754706
+          ],
+          "abstract_carrier_bytes": [
+            -37.866667,
+            -43.122604,
+            -32.61073
+          ]
+        },
+        "shared_minus_shift": {
+          "old_completed": [
+            0.936667,
+            0.840532,
+            1.032802
+          ],
+          "new_completed": [
+            0.26,
+            0.2213,
+            0.2987
+          ],
+          "all_promises_success": [
+            0,
+            0.0,
+            0.0
+          ],
+          "notice_received": [
+            0.539167,
+            0.480641,
+            0.597692
+          ],
+          "ack_attempted": [
+            0.468333,
+            0.414339,
+            0.522328
+          ],
+          "ack_confirmed": [
+            0.384167,
+            0.335232,
+            0.433101
+          ],
+          "total_application_bytes": [
+            254.543333,
+            252.059578,
+            257.027089
+          ],
+          "abstract_carrier_bytes": [
+            283.188333,
+            279.246721,
+            287.129945
+          ]
+        },
+        "both_minus_private": {
+          "old_completed": [
+            2.106667,
+            1.969927,
+            2.243407
+          ],
+          "new_completed": [
+            0.529167,
+            0.476079,
+            0.582255
+          ],
+          "all_promises_success": [
+            0,
+            0.0,
+            0.0
+          ],
+          "notice_received": [
+            1.093333,
+            1.018678,
+            1.167988
+          ],
+          "ack_attempted": [
+            0.933333,
+            0.861334,
+            1.005332
+          ],
+          "ack_confirmed": [
+            0.786667,
+            0.718391,
+            0.854943
+          ],
+          "total_application_bytes": [
+            329.933333,
+            326.621373,
+            333.245294
+          ],
+          "abstract_carrier_bytes": [
+            355.133333,
+            349.877396,
+            360.38927
+          ]
+        }
+      }
+    },
+    "burst": {
+      "totals": {
+        "original": {
+          "old_completed": 7296,
+          "new_completed": 11713,
+          "all_promises_success": 0,
+          "notice_received": 4082,
+          "ack_attempted": 3675,
+          "ack_confirmed": 3675,
+          "total_application_bytes": 5395050,
+          "abstract_carrier_bytes": 2261475
+        },
+        "private": {
+          "old_completed": 7540,
+          "new_completed": 11713,
+          "all_promises_success": 2,
+          "notice_received": 4082,
+          "ack_attempted": 3675,
+          "ack_confirmed": 3675,
+          "total_application_bytes": 5785050,
+          "abstract_carrier_bytes": 2689875
+        },
+        "shift": {
+          "old_completed": 7564,
+          "new_completed": 11840,
+          "all_promises_success": 0,
+          "notice_received": 4271,
+          "ack_attempted": 3786,
+          "ack_confirmed": 3786,
+          "total_application_bytes": 5421756,
+          "abstract_carrier_bytes": 2271978
+        },
+        "shared": {
+          "old_completed": 7764,
+          "new_completed": 11964,
+          "all_promises_success": 2,
+          "notice_received": 4452,
+          "ack_attempted": 3954,
+          "ack_confirmed": 3954,
+          "total_application_bytes": 5709084,
+          "abstract_carrier_bytes": 2583042
+        },
+        "both": {
+          "old_completed": 8076,
+          "new_completed": 11964,
+          "all_promises_success": 4,
+          "notice_received": 4452,
+          "ack_attempted": 3954,
+          "ack_confirmed": 3954,
+          "total_application_bytes": 6142284,
+          "abstract_carrier_bytes": 3054642
+        }
+      },
+      "paired_per_episode_mean_lo_hi": {
+        "shared_minus_private": {
+          "old_completed": [
+            0.186667,
+            0.098006,
+            0.275328
+          ],
+          "new_completed": [
+            0.209167,
+            0.175359,
+            0.242974
+          ],
+          "all_promises_success": [
+            0.0,
+            -0.004627,
+            0.004627
+          ],
+          "notice_received": [
+            0.308333,
+            0.263122,
+            0.353545
+          ],
+          "ack_attempted": [
+            0.2325,
+            0.192241,
+            0.272759
+          ],
+          "ack_confirmed": [
+            0.2325,
+            0.192241,
+            0.272759
+          ],
+          "total_application_bytes": [
+            -63.305,
+            -65.156934,
+            -61.453066
+          ],
+          "abstract_carrier_bytes": [
+            -89.0275,
+            -91.966439,
+            -86.088561
+          ]
+        },
+        "shared_minus_shift": {
+          "old_completed": [
+            0.166667,
+            0.119627,
+            0.213706
+          ],
+          "new_completed": [
+            0.103333,
+            0.078806,
+            0.12786
+          ],
+          "all_promises_success": [
+            0.001667,
+            -0.0016,
+            0.004933
+          ],
+          "notice_received": [
+            0.150833,
+            0.118202,
+            0.183464
+          ],
+          "ack_attempted": [
+            0.14,
+            0.109048,
+            0.170952
+          ],
+          "ack_confirmed": [
+            0.14,
+            0.109048,
+            0.170952
+          ],
+          "total_application_bytes": [
+            239.44,
+            238.016194,
+            240.863806
+          ],
+          "abstract_carrier_bytes": [
+            259.22,
+            256.960483,
+            261.479517
+          ]
+        },
+        "both_minus_private": {
+          "old_completed": [
+            0.446667,
+            0.37434,
+            0.518994
+          ],
+          "new_completed": [
+            0.209167,
+            0.175359,
+            0.242974
+          ],
+          "all_promises_success": [
+            0.001667,
+            -0.0016,
+            0.004933
+          ],
+          "notice_received": [
+            0.308333,
+            0.263122,
+            0.353545
+          ],
+          "ack_attempted": [
+            0.2325,
+            0.192241,
+            0.272759
+          ],
+          "ack_confirmed": [
+            0.2325,
+            0.192241,
+            0.272759
+          ],
+          "total_application_bytes": [
+            297.695,
+            295.843066,
+            299.546934
+          ],
+          "abstract_carrier_bytes": [
+            303.9725,
+            301.033561,
+            306.911439
+          ]
+        }
+      }
+    },
+    "shared": {
+      "totals": {
+        "original": {
+          "old_completed": 7168,
+          "new_completed": 12212,
+          "all_promises_success": 580,
+          "notice_received": 4148,
+          "ack_attempted": 3655,
+          "ack_confirmed": 3655,
+          "total_application_bytes": 5394130,
+          "abstract_carrier_bytes": 2260015
+        },
+        "private": {
+          "old_completed": 7504,
+          "new_completed": 12212,
+          "all_promises_success": 648,
+          "notice_received": 4148,
+          "ack_attempted": 3655,
+          "ack_confirmed": 3655,
+          "total_application_bytes": 5784130,
+          "abstract_carrier_bytes": 2688415
+        },
+        "shift": {
+          "old_completed": 7328,
+          "new_completed": 12280,
+          "all_promises_success": 588,
+          "notice_received": 4284,
+          "ack_attempted": 3689,
+          "ack_confirmed": 3689,
+          "total_application_bytes": 5417294,
+          "abstract_carrier_bytes": 2264897
+        },
+        "shared": {
+          "old_completed": 7456,
+          "new_completed": 12352,
+          "all_promises_success": 596,
+          "notice_received": 4403,
+          "ack_attempted": 3791,
+          "ack_confirmed": 3791,
+          "total_application_bytes": 5701586,
+          "abstract_carrier_bytes": 2571143
+        },
+        "both": {
+          "old_completed": 7808,
+          "new_completed": 12352,
+          "all_promises_success": 668,
+          "notice_received": 4403,
+          "ack_attempted": 3791,
+          "ack_confirmed": 3791,
+          "total_application_bytes": 6134786,
+          "abstract_carrier_bytes": 3042743
+        }
+      },
+      "paired_per_episode_mean_lo_hi": {
+        "shared_minus_private": {
+          "old_completed": [
+            -0.04,
+            -0.219403,
+            0.139403
+          ],
+          "new_completed": [
+            0.116667,
+            0.042941,
+            0.190392
+          ],
+          "all_promises_success": [
+            -0.043333,
+            -0.072918,
+            -0.013749
+          ],
+          "notice_received": [
+            0.2125,
+            0.107508,
+            0.317492
+          ],
+          "ack_attempted": [
+            0.113333,
+            0.035722,
+            0.190945
+          ],
+          "ack_confirmed": [
+            0.113333,
+            0.035722,
+            0.190945
+          ],
+          "total_application_bytes": [
+            -68.786667,
+            -72.356783,
+            -65.21655
+          ],
+          "abstract_carrier_bytes": [
+            -97.726667,
+            -103.392287,
+            -92.061047
+          ]
+        },
+        "shared_minus_shift": {
+          "old_completed": [
+            0.106667,
+            0.016797,
+            0.196537
+          ],
+          "new_completed": [
+            0.06,
+            0.007271,
+            0.112729
+          ],
+          "all_promises_success": [
+            0.006667,
+            -0.002557,
+            0.015891
+          ],
+          "notice_received": [
+            0.099167,
+            0.026444,
+            0.17189
+          ],
+          "ack_attempted": [
+            0.085,
+            0.017557,
+            0.152443
+          ],
+          "ack_confirmed": [
+            0.085,
+            0.017557,
+            0.152443
+          ],
+          "total_application_bytes": [
+            236.91,
+            233.807618,
+            240.012382
+          ],
+          "abstract_carrier_bytes": [
+            255.205,
+            250.281655,
+            260.128345
+          ]
+        },
+        "both_minus_private": {
+          "old_completed": [
+            0.253333,
+            0.115322,
+            0.391345
+          ],
+          "new_completed": [
+            0.116667,
+            0.042941,
+            0.190392
+          ],
+          "all_promises_success": [
+            0.016667,
+            0.002156,
+            0.031178
+          ],
+          "notice_received": [
+            0.2125,
+            0.107508,
+            0.317492
+          ],
+          "ack_attempted": [
+            0.113333,
+            0.035722,
+            0.190945
+          ],
+          "ack_confirmed": [
+            0.113333,
+            0.035722,
+            0.190945
+          ],
+          "total_application_bytes": [
+            292.213333,
+            288.643217,
+            295.78345
+          ],
+          "abstract_carrier_bytes": [
+            295.273333,
+            289.607713,
+            300.938953
+          ]
+        }
+      }
+    }
+  }
+}
