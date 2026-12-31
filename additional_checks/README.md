@@ -4,7 +4,7 @@ These files accompany *Proof Sharing and Receipt Admission for Duty-Cycled IoT D
 
 ## Start here
 
-Use Python 3.12 with assertions enabled. This first check needs only the standard library and these extracted files. It verifies every item listed in SHA256SUMS, recomputes the permutation statistics, and checks the reported totals against the tables and certificates. It also reconstructs grouped radio outcomes, paired intervals, local deadline checks and missing reports. For ID 1 the 24-block and eight-block series have distinct logging. Both are reported separately and pooled for a delivery sensitivity calculation. ID 41 has its own 16 blocks and four separate commissioning episodes.
+Use Python 3.12 with assertions enabled. This first check needs only the standard library and these extracted files. It verifies every item listed in SHA256SUMS, recomputes the permutation statistics, and checks the reported totals against the tables and certificates. It also reconstructs grouped radio outcomes, paired intervals, local deadline checks and missing reports. For ID 1 the 24-block and eight-block series have distinct logging. Both are reported separately and pooled for a delivery sensitivity calculation. The ID 41 trial at 235 bytes has sixteen blocks plus four commissioning episodes. A separate 236-byte session has twenty-four blocks plus six commissioning episodes. See [boundary236](boundary236/README.md) for file definitions, the optional C++ scheduling check and a command that reconstructs the one-fragment comparison.
 
 ~~~sh
 python -B check.py
@@ -31,7 +31,7 @@ cl /nologo /O2 /EHsc /std:c++17 typed_star\enumerate.cpp
 cl /nologo /O2 /EHsc /std:c++17 onair\planner.cpp
 ~~~
 
-For the optional packet checks use the Python packages in Archive 9. The tested versions were opentimestamps 0.4.5, python-bitcoinlib 0.12.2 and pycryptodomex 3.24.0. No radio, private logs, device keys or blockchain connection are required. The following command includes all previous checks plus live-plan reconstruction for the recorded ID 41 profiles, full-context ID 1 and ID 41 software and radio replays and native packet comparisons for the notice and timing experiments.
+For the optional packet checks use the Python packages in Archive 9. The tested versions were opentimestamps 0.4.5, python-bitcoinlib 0.12.2 and pycryptodomex 3.24.0. No radio, private logs, device keys or blockchain connection are required. The following command includes all previous checks plus live-plan reconstruction for the 235-byte ID 41 profiles, full-context ID 1 and 235-byte ID 41 software and radio replays and native packet comparisons for the notice and timing experiments.
 
 ~~~sh
 python -B check.py --repo REPO --bin-dir . --native
@@ -45,18 +45,19 @@ For a fast check of the combined copy schedules, run `python -B protection/repla
 
 | Paper | Evidence | Unit |
 |---|---|---|
-| VII-A3, S9-A | experiments/orders.csv, service.csv, distribution.csv | The same permutation across formats and settings |
-| VII-A6, S8-C | experiments/feedback.csv | Largest new service under each limit on individual reports |
-| VII-F, S8-C | experiments/grouped_id1.json | Individual verification from a shared class stream in software |
-| VIII-A, S20-I | experiments/star.csv, star_certificates.json, benchmark_star.csv | A pair of policies for each three-group input |
-| VIII-A, S20-I | [typed_star](typed_star/README_DP.md) | O and OM, including 12 infeasible settings and 204 independently checked optima |
+| VII-A, S9-A | experiments/orders.csv, service.csv, distribution.csv | The same permutation across formats and settings |
+| IV-B, S8-C | experiments/feedback.csv | Largest new service under each limit on individual reports |
+| S8-C | experiments/grouped_id1.json | Individual verification from a shared class stream in software |
+| VIII-B, S20-I | experiments/star.csv, star_certificates.json, benchmark_star.csv | A pair of policies for each three-group input |
+| VIII-B, S20-I | [typed_star](typed_star/README_DP.md) | O and OM, including 12 infeasible settings and 204 independently checked optima |
 | S17-I | [protection_audit](protection_audit/README.md) | Exact burst probabilities, shared-position comparisons and the 39 incomplete notices |
 | S23-F, S24-E | [pooled](pooled/README.md) | All 32 matched ID 1 blocks, with joint and stratified resampling |
-| VII-F, S23-G, Table IX(d) | [onair](onair/README.md) | 64 formal episodes and four commissioning runs. The [secondary checks](onair/paired_service.py) separate recipients, old obligations, private fragments and filler costs |
-| VII-F, S23-F, Table IX(b) | radio/episodes.jsonl, by_episode.csv, comparison.json | One experiment per format within each of 24 matched blocks. See [radio/README.md](radio/README.md) for timestamps, frame fields and counting rules. |
-| VII-F, S23-F | [id1](id1/README.md) | Local deadlines, missing positions and the separate diagnostic with controller reports |
-| VII-F, S23-E, S24, S25 | [loss_audit](loss_audit/README.md) | Receiver and wave indicators for the swaps, equal-load tests, AP schedules and fixed groups |
-| VII-G2, S9-A, S22, S24-E | [numerics](numerics/README.md) | Reply-slot budget, common orders, grouped outcomes and radio-energy projections |
+| VII-A, VII-E, S9-A, S23-H | [boundary236](boundary236/README.md) | Counts on eighteen inputs and nine layouts, 144 formal episodes and six commissioning summaries |
+| VII-E, S23-G, Table IX(a) | [onair](onair/README.md) | 64 formal episodes and four commissioning runs. The [secondary checks](onair/paired_service.py) separate recipients, old obligations, private fragments and filler costs |
+| S23-F, first series | radio/episodes.jsonl, by_episode.csv, comparison.json | One experiment per format within each of 24 matched blocks. See [radio/README.md](radio/README.md) for timestamps, frame fields and counting rules. |
+| S23-F, diagnostic | [id1](id1/README.md) | Local deadlines, missing positions and the separate diagnostic with controller reports |
+| S23-E, S24, S25 | [loss_audit](loss_audit/README.md) | Receiver and wave indicators for the swaps, equal-load tests, AP schedules and fixed groups |
+| VIII-A, S9-A, S22, S24-E | [numerics](numerics/README.md) | Reply-slot budget, common orders, grouped outcomes and radio-energy projections |
 | VII-D, S17-I | [protection](protection/README.md) | Paired protection strategies across both waves |
 | VII-F, S23-E | logs/check_notices.json | One physical receiver in one evaluated swap |
 | VII-D, S17-I | logs/notice_replay.json | Four workloads for each of 300 common seeds |
@@ -64,7 +65,7 @@ For a fast check of the combined copy schedules, run `python -B protection/repla
 
 ### Paired orders
 
-The first Python shuffle with seed 20261113 reproduces J in Fig. 5. The next 2,048 are distinct. Entry i in a row of orders.csv assigns owner i to its next leaf. M is 16 or 32. P repeats 0011, H separates halves and S repeats 0001. M = 32 uses P. A is the context length in bytes, B the body budget in bytes. Eight old receipts remain due. The old labels follow the same pattern over the first eight owners. Policy keep fixes labels and allow permits up to eight moves including retention.
+The first Python shuffle with seed 20261113 reproduces J in Fig. S4. The next 2,048 are distinct. Entry i in a row of orders.csv assigns owner i to its next leaf. M is 16 or 32. P repeats 0011, H separates halves and S repeats 0001. M = 32 uses P. A is the context length in bytes, B the body budget in bytes. Eight old receipts remain due. The old labels follow the same pattern over the first eight owners. Policy keep fixes labels and allow permits up to eight moves including retention.
 
 Each service.csv row reports the largest new service for ordinary (O), ordinary/mixed (OM) and all-parity (AP). A value of -1 marks an infeasible earlier wave. A value of zero means the earlier wave fits. The solver optimizes admission without a separate byte cap on the sum over frames. Per-frame limits apply. distribution.csv includes every feasible comparison. A gap is AP minus the reference on that draw. The 5th, 50th and 95th percentiles use nearest ranks. sum_reference and sum_AP are totals. gap_counts records exact multiplicities. Fixed-input gains in main Table V retain their original denominators.
 
@@ -90,4 +91,4 @@ python -B experiments/benchmark_star.py --binary ./star --output local_times.csv
 
 ### Interpreting failures
 
-The 199 evaluable swaps used provisioned roots. Missing fragments are observations from those records. The alternative layouts for both-wave protection and the timing sweep use full plans on stored checkpoints in software. The ID 41 board test compares protection of all three old frames against plain AP without copies. The comparison with old private copies alone belongs to the software replay. A higher number of timely individual receipts can coexist with fewer episodes meeting every deadline. Keep the marginal, all-receipt and acknowledgment denominators separate.
+The 199 evaluable swaps used provisioned roots. Missing fragments are observations from those records. The alternative layouts for both-wave protection and the timing sweep use full plans on stored checkpoints in software. The first ID 41 trial changes both the placement and repetition of old AP frames. In the second trial each format keeps its old placement fixed and varies repetition alone. The comparison with old private copies alone belongs to the software replay. A higher number of timely individual receipts can coexist with fewer episodes meeting every deadline. Keep the marginal, all-receipt and acknowledgment denominators separate.

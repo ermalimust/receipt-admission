@@ -1,0 +1,382 @@
+{
+  "table": {
+    "217/all/keep": {
+      "O": 97,
+      "OM": 118,
+      "AP": 126,
+      "n": 18,
+      "incO": 29.89690721649485,
+      "incOM": 6.779661016949157,
+      "ties": 12,
+      "chg": 4
+    },
+    "217/all/allow": {
+      "O": 98,
+      "OM": 125,
+      "AP": 138,
+      "n": 18,
+      "incO": 40.816326530612244,
+      "incOM": 10.40000000000001,
+      "ties": 10,
+      "chg": 4
+    },
+    "217/135/keep": {
+      "O": 76,
+      "OM": 86,
+      "AP": 94,
+      "n": 12,
+      "incO": 23.684210526315795,
+      "incOM": 9.302325581395344,
+      "ties": 6,
+      "chg": 4
+    },
+    "217/135/allow": {
+      "O": 77,
+      "OM": 93,
+      "AP": 106,
+      "n": 12,
+      "incO": 37.66233766233766,
+      "incOM": 13.978494623655923,
+      "ties": 4,
+      "chg": 4
+    },
+    "217/215/keep": {
+      "O": 21,
+      "OM": 32,
+      "AP": 32,
+      "n": 6,
+      "incO": 52.38095238095237,
+      "incOM": 0.0,
+      "ties": 6,
+      "chg": 0
+    },
+    "217/215/allow": {
+      "O": 21,
+      "OM": 32,
+      "AP": 32,
+      "n": 6,
+      "incO": 52.38095238095237,
+      "incOM": 0.0,
+      "ties": 6,
+      "chg": 0
+    },
+    "235/all/keep": {
+      "O": 116,
+      "OM": 140,
+      "AP": 149,
+      "n": 18,
+      "incO": 28.44827586206897,
+      "incOM": 6.428571428571428,
+      "ties": 11,
+      "chg": 9
+    },
+    "235/all/allow": {
+      "O": 123,
+      "OM": 164,
+      "AP": 182,
+      "n": 18,
+      "incO": 47.967479674796756,
+      "incOM": 10.97560975609757,
+      "ties": 6,
+      "chg": 9
+    },
+    "235/135/keep": {
+      "O": 85,
+      "OM": 98,
+      "AP": 107,
+      "n": 12,
+      "incO": 25.882352941176467,
+      "incOM": 9.183673469387754,
+      "ties": 5,
+      "chg": 8
+    },
+    "235/135/allow": {
+      "O": 92,
+      "OM": 120,
+      "AP": 138,
+      "n": 12,
+      "incO": 50.0,
+      "incOM": 14.999999999999991,
+      "ties": 0,
+      "chg": 8
+    },
+    "235/215/keep": {
+      "O": 31,
+      "OM": 42,
+      "AP": 42,
+      "n": 6,
+      "incO": 35.48387096774193,
+      "incOM": 0.0,
+      "ties": 6,
+      "chg": 1
+    },
+    "235/215/allow": {
+      "O": 31,
+      "OM": 44,
+      "AP": 44,
+      "n": 6,
+      "incO": 41.93548387096775,
+      "incOM": 0.0,
+      "ties": 6,
+      "chg": 1
+    },
+    "450/all/keep": {
+      "O": 325,
+      "OM": 349,
+      "AP": 355,
+      "n": 18,
+      "incO": 9.23076923076922,
+      "incOM": 1.7191977077363862,
+      "ties": 14,
+      "chg": 7
+    },
+    "450/all/allow": {
+      "O": 355,
+      "OM": 372,
+      "AP": 380,
+      "n": 18,
+      "incO": 7.042253521126751,
+      "incOM": 2.1505376344086002,
+      "ties": 15,
+      "chg": 7
+    },
+    "450/135/keep": {
+      "O": 213,
+      "OM": 225,
+      "AP": 227,
+      "n": 12,
+      "incO": 6.572769953051649,
+      "incOM": 0.8888888888888946,
+      "ties": 11,
+      "chg": 5
+    },
+    "450/135/allow": {
+      "O": 231,
+      "OM": 238,
+      "AP": 240,
+      "n": 12,
+      "incO": 3.8961038961038863,
+      "incOM": 0.8403361344537785,
+      "ties": 11,
+      "chg": 5
+    },
+    "450/215/keep": {
+      "O": 112,
+      "OM": 124,
+      "AP": 128,
+      "n": 6,
+      "incO": 14.28571428571428,
+      "incOM": 3.2258064516129004,
+      "ties": 3,
+      "chg": 2
+    },
+    "450/215/allow": {
+      "O": 124,
+      "OM": 134,
+      "AP": 140,
+      "n": 6,
+      "incO": 12.903225806451623,
+      "incOM": 4.477611940298498,
+      "ties": 4,
+      "chg": 2
+    }
+  },
+  "orders": {
+    "217/16/P": {
+      "tot": [
+        13445,
+        16230,
+        17391
+      ],
+      "delta": {
+        "0": 893,
+        "1": 1149,
+        "2": 6
+      },
+      "gain": 7.153419593345656
+    },
+    "217/16/H": {
+      "tot": [
+        10354,
+        12479,
+        13072
+      ],
+      "delta": {
+        "1": 593,
+        "0": 1455
+      },
+      "gain": 4.751983331997756
+    },
+    "217/16/S": {
+      "tot": [
+        10093,
+        12370,
+        12851
+      ],
+      "delta": {
+        "0": 1567,
+        "1": 481
+      },
+      "gain": 3.888439773645924
+    },
+    "217/32/P": {
+      "tot": [
+        16384,
+        20480,
+        24576
+      ],
+      "delta": {
+        "2": 2048
+      },
+      "gain": 19.999999999999996
+    },
+    "235/16/P": {
+      "tot": [
+        15249,
+        17968,
+        19131
+      ],
+      "delta": {
+        "0": 887,
+        "1": 1159,
+        "2": 2
+      },
+      "gain": 6.472617987533402
+    },
+    "235/16/H": {
+      "tot": [
+        12163,
+        17968,
+        19131
+      ],
+      "delta": {
+        "0": 887,
+        "1": 1159,
+        "2": 2
+      },
+      "gain": 6.472617987533402
+    },
+    "235/16/S": {
+      "tot": [
+        11935,
+        17968,
+        19131
+      ],
+      "delta": {
+        "0": 887,
+        "1": 1159,
+        "2": 2
+      },
+      "gain": 6.472617987533402
+    },
+    "235/32/P": {
+      "tot": [
+        20480,
+        24576,
+        28672
+      ],
+      "delta": {
+        "2": 2048
+      },
+      "gain": 16.666666666666675
+    }
+  },
+  "ordering": [
+    {
+      "design": "distinct24_B217",
+      "domain": "common",
+      "N": "18",
+      "family": "O",
+      "order": "sorted_slots",
+      "fixed_keep": "97",
+      "fixed_allow": "98",
+      "sorted_keep": "103",
+      "beat_allow": "4",
+      "equal_allow": "14",
+      "below_allow": "0",
+      "beat_keep": "5",
+      "equal_keep": "13",
+      "below_keep": "0"
+    },
+    {
+      "design": "distinct24_B217",
+      "domain": "common",
+      "N": "18",
+      "family": "O",
+      "order": "sorted_prefix",
+      "fixed_keep": "97",
+      "fixed_allow": "98",
+      "sorted_keep": "120",
+      "beat_allow": "9",
+      "equal_allow": "9",
+      "below_allow": "0",
+      "beat_keep": "9",
+      "equal_keep": "9",
+      "below_keep": "0"
+    },
+    {
+      "design": "distinct24_B217",
+      "domain": "common",
+      "N": "18",
+      "family": "OM",
+      "order": "sorted_slots",
+      "fixed_keep": "118",
+      "fixed_allow": "125",
+      "sorted_keep": "141",
+      "beat_allow": "8",
+      "equal_allow": "9",
+      "below_allow": "1",
+      "beat_keep": "12",
+      "equal_keep": "6",
+      "below_keep": "0"
+    },
+    {
+      "design": "distinct24_B217",
+      "domain": "common",
+      "N": "18",
+      "family": "OM",
+      "order": "sorted_prefix",
+      "fixed_keep": "118",
+      "fixed_allow": "125",
+      "sorted_keep": "168",
+      "beat_allow": "12",
+      "equal_allow": "6",
+      "below_allow": "0",
+      "beat_keep": "15",
+      "equal_keep": "3",
+      "below_keep": "0"
+    },
+    {
+      "design": "distinct24_B217",
+      "domain": "common",
+      "N": "18",
+      "family": "AP",
+      "order": "sorted_slots",
+      "fixed_keep": "126",
+      "fixed_allow": "138",
+      "sorted_keep": "147",
+      "beat_allow": "8",
+      "equal_allow": "5",
+      "below_allow": "5",
+      "beat_keep": "10",
+      "equal_keep": "6",
+      "below_keep": "2"
+    },
+    {
+      "design": "distinct24_B217",
+      "domain": "common",
+      "N": "18",
+      "family": "AP",
+      "order": "sorted_prefix",
+      "fixed_keep": "126",
+      "fixed_allow": "138",
+      "sorted_keep": "180",
+      "beat_allow": "12",
+      "equal_allow": "3",
+      "below_allow": "3",
+      "beat_keep": "14",
+      "equal_keep": "3",
+      "below_keep": "1"
+    }
+  ]
+}

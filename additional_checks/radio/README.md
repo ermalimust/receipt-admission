@@ -1,6 +1,6 @@
 # Full-context radio test for ID 1
 
-Section S23-F and Table IX(b) use one stored ID 1 plan per format and a single test site. Each of 24 blocks contains an ordinary (O), mixed (OM) and all-parity (AP) episode. `protocol.md` records the design before collection. The three commissioning runs have stage `smoke` and are reported separately. The primary outcome counts verified next-wave receipts per episode. Paired intervals resample the 24 entire blocks. Co-hosted owners share a receiver and can lose a fragment together.
+Section S23-F uses one stored ID 1 plan per format and a single test site. Each of 24 blocks contains an ordinary (O), mixed (OM) and all-parity (AP) episode. `protocol.md` records the design before collection. The three commissioning runs have stage `smoke` and are reported separately. The primary outcome counts verified next-wave receipts per episode. Paired intervals resample the 24 entire blocks. Co-hosted owners share a receiver and can lose a fragment together.
 
 ## Reproduce the table
 

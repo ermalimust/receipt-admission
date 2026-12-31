@@ -6,7 +6,7 @@ This repository contains de-identified evidence for receipt admission under fixe
 
 The [additional checks](additional_checks/README.md) include the 2,048 [record orders](additional_checks/experiments/orders.csv), [per-order results](additional_checks/experiments/service.csv), [ID 1 receiver events](additional_checks/radio/README.md), and the [separate receiver diagnostic](additional_checks/id1/README.md). They also cover [missing inputs by board and position](additional_checks/loss_audit/README.md), [protection in both waves](additional_checks/protection/README.md), and the [reply budget and conditional energy model](additional_checks/numerics/README.md). The original evidence volumes are unchanged.
 
-[ID 41](additional_checks/onair/README.md) connects host planning and frame transfer to four radios. It compares O, OM, AP and AP with old-frame protection over 16 matched blocks. Four commissioning episodes are separate. [The paired analysis](additional_checks/pooled/README.md) pools the two ID 1 series for an energy sensitivity calculation. Other checks cover [shared bursts and notice reception](additional_checks/protection_audit/README.md) and [all three formats on the star](additional_checks/typed_star/README_DP.md).
+The two ID 41 trials connect planning and gateway transfer to four radios. At [235 bytes](additional_checks/onair/README.md), 16 matched blocks compared O, OM, AP and AP with old-frame protection. At [236 bytes](additional_checks/boundary236/README.md), 24 matched blocks compared each of the three formats with and without repeats using the same old placement within a format. The four and six commissioning episodes are separate from the formal comparisons. [The paired analysis](additional_checks/pooled/README.md) pools the two ID 1 series for an energy sensitivity calculation. Other checks cover [shared bursts and notice reception](additional_checks/protection_audit/README.md) and [all three formats on the star](additional_checks/typed_star/README_DP.md).
 
 With Python 3.12, the following command checks the extra data offline. It reads the local files, leaving hardware and network connections unused.
 
@@ -43,8 +43,10 @@ See [the archive index](ARCHIVES.md) for paths and [the machine-readable manifes
 | Table S12 | 05, dynamic/metrics | Eight boundary episodes with a 12 s candidate cutoff. Keep both zero-admission conditions. |
 | Tables S21 and S22 | 03, performance | Six native stage rows and 18 controlled profiles. Across the two studies the 252 executions form 126 matched pairs, including the runs in Table VII. |
 | Table S23 | 03, timing/metrics/all_cases.csv | Six native and ten synthetic conditions under five allowance settings. The table reports synthetic cases. |
-| Table IX(b–c), Sections S23-F and S24-E | additional_checks/radio, id1 and pooled | Separate and pooled results for the two ID 1 series. |
-| Table IX(d), Section S23-G | additional_checks/onair | ID 41 board outcomes, local deadlines, reports, old copies and matched-block analysis. |
+| Sections S23-F and S24-E | additional_checks/radio, id1 and pooled | Separate and pooled results for the two ID 1 series. |
+| Table IX(a), Section S23-G | additional_checks/onair | The 235-byte outcomes and the post hoc comparison of old obligations and new recipients. |
+| Table IX(b), Section S23-H | additional_checks/boundary236 | The separate 236-byte trial, radio assignments, scheduled copies and paired endpoints. |
+| Tables I, V and VI, Section S9-A | additional_checks/boundary236/matched.py and layouts.py | Recount the eighteen fixed inputs from Archive 9, compare random orders and check frame lengths. |
 | Sections S17-I and S20-I | additional_checks/protection_audit and typed_star | Shared paths, notice gaps and three-group O and OM certificates. |
 | Additional Benchmark Records H5 | 01, planning_phase/outputs/formal_v1 | 108 runs, 432 budget observations and 767 candidates. |
 | Section S17 | 07, inputs/seed_metrics.csv | Compare four inputs on 300 common seeds. The 10,800 nominal comparisons share inputs and seeds. |

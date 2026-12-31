@@ -74,7 +74,7 @@ def make_helpers(tree, chosen, mode):
     return ans
 
 
-def data_frames(wire, source, plan, epoch, context, notice):
+def data_frames(wire, source, plan, epoch, context, notice, frame_limit=251):
     meta=plan['old_plan' if epoch==0 else 'next_plan']
     groups=meta['selected_groups']
     a,b=[make_helpers(source,owners,mode) for owners,mode in zip(groups,meta['ordinary'])]
@@ -97,7 +97,7 @@ def data_frames(wire, source, plan, epoch, context, notice):
         if k==1 and epoch==0:
             chunks.append(notice)
         raw=wire.frame(chunks,epoch,k)
-        assert len(raw)<=251
+        assert len(raw)<=frame_limit
         result.append(raw)
     assert sum(map(len,result))==meta['tx']
     return result
