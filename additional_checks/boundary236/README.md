@@ -1,6 +1,6 @@
 # The same 32 requests at a 236-byte body limit
 
-The gateway schedules eight earlier receipts and 10, 12 or 14 new ones. One trial is a complete two-wave episode. The unit of comparison is a block of six episodes, one for each of three formats with and without a repeat of every old frame. O uses ordinary proofs. OM can choose ordinary or mixed per group. AP uses parity at every required node. PO, PM and PA are their respective repeat conditions (O+, OM+ and AP+ in Table IX). The [design](protocol.md) specifies assignments, endpoints and resampling.
+The gateway schedules eight earlier receipts and 10, 12 or 14 new ones. One trial is a complete two-wave episode. The unit of comparison is a block of six episodes, one for each of three formats with and without a repeat of every old frame. O uses ordinary proofs. OM can choose ordinary or mixed per group. AP uses parity at every required node. PO, PM and PA are their respective repeat conditions (the rows with old frames repeated in Table IX(b)). The [design](protocol.md) specifies assignments, endpoints and resampling.
 
 ## Reproduce the results
 

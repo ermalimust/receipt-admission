@@ -1,0 +1,331 @@
+{
+  "common20": {
+    "AP-OM": {
+      "AP": {
+        "blocks": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "count": 17,
+        "extra_only_shortfall": 0,
+        "on_same_radio18": 18
+      },
+      "OM": {
+        "blocks": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "count": 14,
+        "extra_only_shortfall": 0,
+        "on_same_radio18": 16
+      },
+      "rotations": [
+        12,
+        17,
+        3,
+        28
+      ],
+      "test": {
+        "first_only": 6,
+        "p": 0.5078125,
+        "second_only": 3,
+        "ties": 15
+      }
+    },
+    "PA-PM": {
+      "PA": {
+        "blocks": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "count": 17,
+        "extra_only_shortfall": 1,
+        "on_same_radio18": 17
+      },
+      "PM": {
+        "blocks": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "count": 20,
+        "extra_only_shortfall": 0,
+        "on_same_radio18": 22
+      },
+      "rotations": [
+        14,
+        -8,
+        7,
+        8
+      ],
+      "test": {
+        "first_only": 4,
+        "p": 0.548828125,
+        "second_only": 7,
+        "ties": 13
+      }
+    }
+  },
+  "old_copy_misses": {
+    "PA": {
+      "unassembled": 40
+    },
+    "PM": {
+      "rejected": 1,
+      "unassembled": 12
+    }
+  },
+  "radio": {
+    "C": {
+      "incomplete": 6,
+      "missing": 90,
+      "notices": 72,
+      "positions": 858
+    },
+    "E": {
+      "incomplete": 0,
+      "missing": 8,
+      "notices": 72,
+      "positions": 864
+    },
+    "F": {
+      "incomplete": 0,
+      "missing": 16,
+      "notices": 72,
+      "positions": 864
+    },
+    "G": {
+      "incomplete": 0,
+      "missing": 8,
+      "notices": 72,
+      "positions": 864
+    }
+  },
+  "reduction_percent": {
+    "AP-O": {
+      "observed": 27.40679258943378,
+      "omit_one_rotation": [
+        24.291664649451363,
+        28.80246723877551,
+        27.944882401776262,
+        28.560499496466974
+      ],
+      "percentile95": [
+        16.884249672654928,
+        37.23150206687721
+      ],
+      "scheduled": 18.082384180977506
+    },
+    "AP-OM": {
+      "observed": 8.85066372886769,
+      "omit_one_rotation": [
+        8.656247566185883,
+        5.718892163847256,
+        10.943113080847066,
+        9.970294904469535
+      ],
+      "percentile95": [
+        0.7764205002273594,
+        15.296794905780065
+      ],
+      "scheduled": 8.980426867752778
+    },
+    "PA-PM": {
+      "observed": 4.186978036812706,
+      "omit_one_rotation": [
+        1.8038836015563664,
+        7.559750990820879,
+        3.7505729419220035,
+        3.4939692650589826
+      ],
+      "percentile95": [
+        -4.493649678898648,
+        11.50675753933681
+      ],
+      "scheduled": 8.980426867752778
+    },
+    "PA-PO": {
+      "observed": 15.881501060156777,
+      "omit_one_rotation": [
+        14.731663631603563,
+        19.743852579423283,
+        16.196619544259683,
+        12.671776222560583
+      ],
+      "percentile95": [
+        8.042886200296163,
+        22.237625563101837
+      ],
+      "scheduled": 18.082384180977506
+    }
+  },
+  "resamples": 100000,
+  "seed": 63041,
+  "summary": {
+    "AP": {
+      "complete": 17,
+      "logical_replies": 4,
+      "new": 304,
+      "old": 187,
+      "per_scheduled_uJ": 250.2074181818182,
+      "per_verified_uJ": 269.06215234215887,
+      "receive_uJ": 5491.200000000001,
+      "replies_uJ": 13.363199999999999,
+      "scheduled": 22,
+      "total_uJ": 5504.5632000000005,
+      "verified": 491
+    },
+    "O": {
+      "complete": 11,
+      "logical_replies": 2,
+      "new": 190,
+      "old": 166,
+      "per_scheduled_uJ": 305.4378666666667,
+      "per_verified_uJ": 370.64370337078657,
+      "receive_uJ": 5491.200000000001,
+      "replies_uJ": 6.6815999999999995,
+      "scheduled": 18,
+      "total_uJ": 5497.881600000001,
+      "verified": 356
+    },
+    "OM": {
+      "complete": 14,
+      "logical_replies": 2,
+      "new": 271,
+      "old": 176,
+      "per_scheduled_uJ": 274.89408000000003,
+      "per_verified_uJ": 295.1882738255034,
+      "receive_uJ": 5491.200000000001,
+      "replies_uJ": 6.6815999999999995,
+      "scheduled": 20,
+      "total_uJ": 5497.881600000001,
+      "verified": 447
+    },
+    "PA": {
+      "complete": 16,
+      "logical_replies": 4,
+      "new": 296,
+      "old": 192,
+      "per_scheduled_uJ": 250.2074181818182,
+      "per_verified_uJ": 270.7162229508197,
+      "receive_uJ": 5491.200000000001,
+      "replies_uJ": 13.363199999999999,
+      "scheduled": 22,
+      "total_uJ": 5504.5632000000005,
+      "verified": 488
+    },
+    "PM": {
+      "complete": 20,
+      "logical_replies": 2,
+      "new": 275,
+      "old": 192,
+      "per_scheduled_uJ": 274.89408000000003,
+      "per_verified_uJ": 282.5463777301928,
+      "receive_uJ": 5491.200000000001,
+      "replies_uJ": 6.6815999999999995,
+      "scheduled": 20,
+      "total_uJ": 5497.881600000001,
+      "verified": 467
+    },
+    "PO": {
+      "complete": 18,
+      "logical_replies": 2,
+      "new": 222,
+      "old": 188,
+      "per_scheduled_uJ": 305.4378666666667,
+      "per_verified_uJ": 321.82721560975614,
+      "receive_uJ": 5491.200000000001,
+      "replies_uJ": 6.6815999999999995,
+      "scheduled": 18,
+      "total_uJ": 5497.881600000001,
+      "verified": 410
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "236": {
+    "body_limit_bytes": 236,
+    "protocol_path": "additional_checks/boundary236/protocol.md",
+    "protocol_sha256": "0aeb9e3e70ab8c36433484e006f2ea3c0d8994ff073ea4137fce5ff5f3ccf9d4",
+    "protocol_commit": "8150748c3c1e4c3fa2ffdc7157aa5e37eafd1fc2",
+    "commit_clock": "2026-12-31T07:23:34.000+00:00",
+    "local_registration_mtime": "2026-12-31T06:09:19.979+00:00",
+    "first_commissioning_intent": "2026-12-31T06:09:20.006653+00:00",
+    "first_formal_intent": "2026-12-31T06:15:17.584792+00:00"
+  },
+  "217": {
+    "body_limit_bytes": 217,
+    "protocol_path": "protocols/delivery217.md",
+    "protocol_sha256": "1ec2233fc7c8fd18e0890dea05cbfe8145e12ea87ca57450cd84ead9e725df3f",
+    "protocol_commit": "96690b45198d317cbecd9b34405f30b81a31f57e",
+    "commit_clock": "2026-12-31T08:26:32.000+00:00",
+    "local_registration_mtime": "2026-12-31T08:38:23.588+00:00",
+    "first_commissioning_intent": "2026-12-31T08:38:23.602266+00:00",
+    "first_formal_intent": "2026-12-31T08:42:03.479182+00:00"
+  }
+}
