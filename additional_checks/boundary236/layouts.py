@@ -60,7 +60,7 @@ def check():
                 h=a[method]['old_body_shift'] if not wave else 0
                 assert [sizes[0]+h,sizes[1]-h,sizes[2]+h]==a[method]['frame_lengths'][wave]
         assert d['charged']==sum(d['old_lengths']+d['next_lengths'])+46*d['u']
-    print('Table VI checked for nine schedules. Only 235 and 236 bytes were run over the air here.')
+    print('Table VI checked for nine schedules. Radio results for OM and AP at 217 bytes are checked separately in boundary217.')
 
 if __name__=='__main__':
     if not __debug__:raise SystemExit('Enable assertions.')

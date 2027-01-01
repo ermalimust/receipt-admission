@@ -48,6 +48,7 @@ See [the archive index](ARCHIVES.md) for paths and [the machine-readable manifes
 | Section S23-G | additional_checks/onair | The 235-byte outcomes and the post hoc comparison of old obligations and new recipients. |
 | Table IX(b), Section S23-H | additional_checks/boundary236 | The separate 236-byte trial, radio assignments, scheduled copies and paired endpoints. |
 | Table X, Sections S23-H and S24-E | additional_checks/paired236 | Common obligations, body limits on 2,048 random orders, design dates and the 236-byte radio model. |
+| Sections VII-E, VII-F, VIII-C, S23-H, S23-I and S24-E | [delivery_costs.py](additional_checks/delivery_costs.py) | Host times including waits, radio roles, copy charges and sensitivity to listening time and common obligations. |
 | Tables I, V and VI, Section S9-A | additional_checks/boundary236/matched.py and layouts.py | Recount the eighteen fixed inputs from Archive 9, compare random orders and check frame lengths. |
 | Sections S17-I and S20-I | additional_checks/protection_audit and typed_star | Shared paths, notice gaps and three-group O and OM certificates. |
 | Additional Benchmark Records H5 | 01, planning_phase/outputs/formal_v1 | 108 runs, 432 budget observations and 767 candidates. |

@@ -582,13 +582,13 @@
   "additional_checks": [
     {
       "path": "additional_checks/README.md",
-      "bytes": 11520,
-      "sha256": "45a23653c6bdbb0b1ae683c8caa53e642b30722ad70568771be8e9826205be93"
+      "bytes": 14866,
+      "sha256": "b30c0b09d153624e39980802e20ba376cfea5cbfab3dfe554071aabf3ed5dfb6"
     },
     {
       "path": "additional_checks/SHA256SUMS",
-      "bytes": 10399,
-      "sha256": "06c0145164a047fa3e7a4bf0dc4d1ce3020ac75d897ede2ba24b5b20c6b2835e"
+      "bytes": 10483,
+      "sha256": "3cb4625b904990a8290d1d9645bd466822dfaf3b1b7e0dc2622d59db7fabd946"
     },
     {
       "path": "additional_checks/boundary217/README.md",
@@ -647,8 +647,8 @@
     },
     {
       "path": "additional_checks/boundary236/README.md",
-      "bytes": 6839,
-      "sha256": "76bb7edf0346483da550ac5415a78b686828ff12334a9f207cc15dbb1dd74b64"
+      "bytes": 7032,
+      "sha256": "80d40f9d182a71accf91031ac3865959ed175ea37f440fdc74d6c7cd462d9837"
     },
     {
       "path": "additional_checks/boundary236/by_episode.csv",
@@ -672,8 +672,8 @@
     },
     {
       "path": "additional_checks/boundary236/layouts.py",
-      "bytes": 3248,
-      "sha256": "d1d8029340cc58e9320ed6805e71b3f58578b916bc206a0e0847d9f963810d8b"
+      "bytes": 3277,
+      "sha256": "b02dcad15307738a46f8d2fdf2b231b7fd615867841eb95b99e8c7d0045f29dd"
     },
     {
       "path": "additional_checks/boundary236/matched.json",
@@ -722,8 +722,13 @@
     },
     {
       "path": "additional_checks/check.py",
-      "bytes": 9959,
-      "sha256": "9e25d3e6499899a29b158af035cd74620c49ab0277e73e2132244255fdfffca7"
+      "bytes": 9979,
+      "sha256": "c5e75a64eb7769f568f602ee5b7484e3d550a7d22a8b899489ccdd35ee737f35"
+    },
+    {
+      "path": "additional_checks/delivery_costs.py",
+      "bytes": 5860,
+      "sha256": "336672d1958f77df394d2ec8fe09f6998bd68eb4bdfdc376d7b551281e770e2a"
     },
     {
       "path": "additional_checks/experiments/benchmark_star.csv",
