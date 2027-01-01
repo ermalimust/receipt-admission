@@ -106,3 +106,28 @@ Positive reductions mean a lower projected cost per verification for the first a
 ### Interpreting failures
 
 The 199 evaluable swaps used provisioned roots. Missing fragments are observations from those records. The alternative layouts for both-wave protection and the timing sweep use full plans on stored checkpoints in software. The first ID 41 trial changes both the placement and repetition of old AP frames. At 236 bytes each format keeps its old placement fixed and varies repetition alone. At 217 bytes both OM and AP can repeat old and new frames. The latter trial uses different sets of new recipients, so only four new obligations are common. The comparison with old private copies alone belongs to the software replay. A higher number of timely individual receipts can coexist with fewer episodes meeting every deadline. Keep the marginal, all-receipt and acknowledgment denominators separate.
+
+## ID 41 shared gaps and alternative plans
+
+Use Python 3.10 or later with assertions enabled. From the repository root run
+
+    python -B additional_checks/review67/shared_misses.py
+    python -B additional_checks/review67/subsets217.py
+    python -B additional_checks/review67/capacity450.py
+
+The first script also works in the standalone supplement. It uses the three public sets
+of episode, position and receipt records. A simultaneous gap means all four radios
+missed the same transmitted position of the new shared frame as recorded at reception.
+A queue record alone cannot establish RF transmission. Commissioning runs are separate.
+The two-sided Fisher comparison is exploratory and pools sessions without accounting for
+blocks or the post hoc choice of one arm. The paired completion checks use discordant blocks.
+At 217 bytes the eleven new AP receipts requiring a shared copy occur in blocks 4, 9 and 17.
+
+The next two scripts also require Archive 9. The first compares the two plans actually
+used at 217 bytes, then searches for alternative plans in both directions. A tied OM
+plan within the twelve selected by AP is feasible offline. No observed outcomes are
+assigned to that alternative. With the optional dependencies described above, add
+--wire to subsets217.py to reconstruct and decode its two waves under complete delivery.
+The capacity check reads analysis/capacity/by_id.csv, capacity.csv, reference_sweep.csv
+and witnesses.json in Archive 9. ID 41 uses order R. The 450-byte comparison is
+offline, and the 18-input totals count each matched input once.

@@ -14,6 +14,8 @@ With Python 3.12, the following command checks the extra data offline. It reads 
 python -B additional_checks/check.py
 ~~~
 
+The [ID 41 checks](additional_checks/README.md#id-41-shared-gaps-and-alternative-plans) trace simultaneous gaps to individual blocks, test both directions of recipient containment at 217 bytes and locate the 450-byte witnesses in Archive 9.
+
 ## Start here
 
 Download the repository as a ZIP and extract the outer ZIP, or clone it. Keep the numbered archive files compressed. The full download is about 365 MB in decimal units. Use Python 3.10 or later from this directory. The first command uses the standard library only and requires no network or boards.

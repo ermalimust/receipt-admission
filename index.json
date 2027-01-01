@@ -582,13 +582,13 @@
   "additional_checks": [
     {
       "path": "additional_checks/README.md",
-      "bytes": 14866,
-      "sha256": "b30c0b09d153624e39980802e20ba376cfea5cbfab3dfe554071aabf3ed5dfb6"
+      "bytes": 16443,
+      "sha256": "e11ce4e68f47ebacd1ceaf75eb0789c4561a9cf3e03d3ca9cafc17e453830bb0"
     },
     {
       "path": "additional_checks/SHA256SUMS",
-      "bytes": 10483,
-      "sha256": "3cb4625b904990a8290d1d9645bd466822dfaf3b1b7e0dc2622d59db7fabd946"
+      "bytes": 10754,
+      "sha256": "4ffb4fe5bed984835f31a51d8ffc7b2dc1dff2867571ce7066bd5ff64b6d982c"
     },
     {
       "path": "additional_checks/boundary217/README.md",
@@ -722,8 +722,8 @@
     },
     {
       "path": "additional_checks/check.py",
-      "bytes": 9979,
-      "sha256": "c5e75a64eb7769f568f602ee5b7484e3d550a7d22a8b899489ccdd35ee737f35"
+      "bytes": 10240,
+      "sha256": "9468c919c831429dc4eb7cb9ee6ef49d260769360c883ac2c5c1e7a2b5d49262"
     },
     {
       "path": "additional_checks/delivery_costs.py",
@@ -1119,6 +1119,21 @@
       "path": "additional_checks/radio/witness.json",
       "bytes": 11661,
       "sha256": "b1d02c1c09b637ee77ed14825e9cb21ef539e5b776a8c2a06ce7f49bc8bbbafe"
+    },
+    {
+      "path": "additional_checks/review67/capacity450.py",
+      "bytes": 2767,
+      "sha256": "fefce90a3e8a43155377d55afa1d01519ed3fd8b36de7fae475bd5b3fb5471fe"
+    },
+    {
+      "path": "additional_checks/review67/shared_misses.py",
+      "bytes": 8877,
+      "sha256": "7fc0cf2083d52761cc8091cf7b75aac992c4eb5b5f7a39a435820c0825ba4e13"
+    },
+    {
+      "path": "additional_checks/review67/subsets217.py",
+      "bytes": 10191,
+      "sha256": "8bc112e092445313e1bff37b94fa8a5761ecd8411b766434e17df3e273d9e7c9"
     },
     {
       "path": "additional_checks/timing/README.md",
