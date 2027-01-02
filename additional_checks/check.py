@@ -195,13 +195,13 @@ if __name__=='__main__':
     for name in ('loss_audit/check.py','numerics/check.py','id1/positions.py','id1/validate.py',
                  'typed_star/solve.py','typed_star/verify_dp.py','onair/results41.py','onair/paired_service.py',
                  'onair/cohort_check.py', 'boundary236/layouts.py', 'boundary236/check.py',
-                 'paired236/check.py','paired236/orders.py','boundary217/check.py','delivery_costs.py','review67/shared_misses.py'):
+                 'paired236/check.py','paired236/orders.py','boundary217/check.py','delivery_costs.py','id41_plans_and_gaps/shared_misses.py'):
         subprocess.run([sys.executable,'-B',str(ROOT/name)],check=True)
     pooled=json.loads(subprocess.check_output([sys.executable,'-B',str(ROOT/'pooled/check.py')]))
     assert pooled==data('pooled/results.json')
     print('Verified ID 1 results and paired 32-block intervals.')
     if args.repo:
-        subprocess.run([sys.executable, '-B', str(ROOT/'review67/capacity450.py'), str(args.repo)], check=True)
-        subprocess.run([sys.executable, '-B', str(ROOT/'review67/subsets217.py'), '--repo', str(args.repo)], check=True)
+        subprocess.run([sys.executable, '-B', str(ROOT/'id41_plans_and_gaps/capacity450.py'), str(args.repo)], check=True)
+        subprocess.run([sys.executable, '-B', str(ROOT/'id41_plans_and_gaps/subsets217.py'), '--repo', str(args.repo)], check=True)
         rerun(args)
     print('All requested checks passed.')

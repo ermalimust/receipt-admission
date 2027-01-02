@@ -582,13 +582,13 @@
   "additional_checks": [
     {
       "path": "additional_checks/README.md",
-      "bytes": 16443,
-      "sha256": "e11ce4e68f47ebacd1ceaf75eb0789c4561a9cf3e03d3ca9cafc17e453830bb0"
+      "bytes": 16656,
+      "sha256": "1b738982d556c0fa44314f94333e679bac84b93db00995a39676a21b6fe7f273"
     },
     {
       "path": "additional_checks/SHA256SUMS",
-      "bytes": 10754,
-      "sha256": "4ffb4fe5bed984835f31a51d8ffc7b2dc1dff2867571ce7066bd5ff64b6d982c"
+      "bytes": 10787,
+      "sha256": "5538f699ac7917808fa38391ac1804a5d39549324615490c8da63a304e66ea6e"
     },
     {
       "path": "additional_checks/boundary217/README.md",
@@ -722,8 +722,8 @@
     },
     {
       "path": "additional_checks/check.py",
-      "bytes": 10240,
-      "sha256": "9468c919c831429dc4eb7cb9ee6ef49d260769360c883ac2c5c1e7a2b5d49262"
+      "bytes": 10273,
+      "sha256": "ad119343cff2985f795df491c84b7580f6d01f1d0fe963ad9fe59047d6cc3a52"
     },
     {
       "path": "additional_checks/delivery_costs.py",
@@ -844,6 +844,21 @@
       "path": "additional_checks/id1/validate.py",
       "bytes": 4545,
       "sha256": "a3ef0833b2c13a1da7e45d84542604d65cbf0e1f4ea245b3a13948071f04b364"
+    },
+    {
+      "path": "additional_checks/id41_plans_and_gaps/capacity450.py",
+      "bytes": 2767,
+      "sha256": "fefce90a3e8a43155377d55afa1d01519ed3fd8b36de7fae475bd5b3fb5471fe"
+    },
+    {
+      "path": "additional_checks/id41_plans_and_gaps/shared_misses.py",
+      "bytes": 8877,
+      "sha256": "7fc0cf2083d52761cc8091cf7b75aac992c4eb5b5f7a39a435820c0825ba4e13"
+    },
+    {
+      "path": "additional_checks/id41_plans_and_gaps/subsets217.py",
+      "bytes": 10191,
+      "sha256": "8bc112e092445313e1bff37b94fa8a5761ecd8411b766434e17df3e273d9e7c9"
     },
     {
       "path": "additional_checks/logs/README.md",
@@ -1119,21 +1134,6 @@
       "path": "additional_checks/radio/witness.json",
       "bytes": 11661,
       "sha256": "b1d02c1c09b637ee77ed14825e9cb21ef539e5b776a8c2a06ce7f49bc8bbbafe"
-    },
-    {
-      "path": "additional_checks/review67/capacity450.py",
-      "bytes": 2767,
-      "sha256": "fefce90a3e8a43155377d55afa1d01519ed3fd8b36de7fae475bd5b3fb5471fe"
-    },
-    {
-      "path": "additional_checks/review67/shared_misses.py",
-      "bytes": 8877,
-      "sha256": "7fc0cf2083d52761cc8091cf7b75aac992c4eb5b5f7a39a435820c0825ba4e13"
-    },
-    {
-      "path": "additional_checks/review67/subsets217.py",
-      "bytes": 10191,
-      "sha256": "8bc112e092445313e1bff37b94fa8a5761ecd8411b766434e17df3e273d9e7c9"
     },
     {
       "path": "additional_checks/timing/README.md",

@@ -111,9 +111,9 @@ The 199 evaluable swaps used provisioned roots. Missing fragments are observatio
 
 Use Python 3.10 or later with assertions enabled. From the repository root run
 
-    python -B additional_checks/review67/shared_misses.py
-    python -B additional_checks/review67/subsets217.py
-    python -B additional_checks/review67/capacity450.py
+    python -B additional_checks/id41_plans_and_gaps/shared_misses.py
+    python -B additional_checks/id41_plans_and_gaps/subsets217.py
+    python -B additional_checks/id41_plans_and_gaps/capacity450.py
 
 The first script also works in the standalone supplement. It uses the three public sets
 of episode, position and receipt records. A simultaneous gap means all four radios
@@ -124,9 +124,12 @@ blocks or the post hoc choice of one arm. The paired completion checks use disco
 At 217 bytes the eleven new AP receipts requiring a shared copy occur in blocks 4, 9 and 17.
 
 The next two scripts also require Archive 9. The first compares the two plans actually
-used at 217 bytes, then searches for alternative plans in both directions. A tied OM
-plan within the twelve selected by AP is feasible offline. No observed outcomes are
-assigned to that alternative. With the optional dependencies described above, add
+used at 217 bytes, then searches for alternative plans in both directions.
+The pretrial protocol fixed the original schedules. The planner uses a fixed
+tie-break (boundary217/planner.cpp). After the trial, enumeration found another
+1,300-byte OM plan serving the AP recipients except owners 1 and 20, the two
+additional movers under AP. The alternative was checked offline only.
+With the optional dependencies described above, add
 --wire to subsets217.py to reconstruct and decode its two waves under complete delivery.
 The capacity check reads analysis/capacity/by_id.csv, capacity.csv, reference_sweep.csv
 and witnesses.json in Archive 9. ID 41 uses order R. The 450-byte comparison is
